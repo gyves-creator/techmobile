@@ -100,6 +100,10 @@ rubriques:
       - Conseil pratique si c'est utile : chemin du réglage (Réglages > Général > Mise à jour logicielle sur iPhone ;
         Paramètres > Système > Mise à jour du système sur la plupart des Android, l'intitulé varie selon les marques).
     flux:
+      - "https://www.bing.com/news/search?q=iPhone%20mise%20%C3%A0%20jour%20iOS&format=rss&setlang=fr-FR&cc=FR"
+      - "https://www.bing.com/news/search?q=Samsung%20One%20UI%20mise%20%C3%A0%20jour&format=rss&setlang=fr-FR&cc=FR"
+      - "https://www.bing.com/news/search?q=Google%20Pixel%20mise%20%C3%A0%20jour&format=rss&setlang=fr-FR&cc=FR"
+      - "https://www.bing.com/news/search?q=correctif%20s%C3%A9curit%C3%A9%20Android&format=rss&setlang=fr-FR&cc=FR"
       - "https://www.bing.com/news/search?q=mise%20%C3%A0%20jour%20iOS&format=rss&setlang=fr-FR&cc=FR"
       - "https://www.bing.com/news/search?q=mise%20%C3%A0%20jour%20Android&format=rss&setlang=fr-FR&cc=FR"
       - https://news.google.com/rss/search?q=%22mise%20%C3%A0%20jour%22%20(iOS%20OR%20Android%20OR%20%22One%20UI%22%20OR%20HyperOS%20OR%20iPhone%20OR%20Pixel)%20when%3A2d&hl=fr&gl=FR&ceid=FR:fr
@@ -120,6 +124,10 @@ rubriques:
       - Termine si c'est utile par les réflexes concrets : ne pas cliquer, transférer un SMS frauduleux au 33700, signaler sur
         cybermalveillance.gouv.fr ou Pharos, faire opposition auprès de sa banque, prévenir son opérateur, changer un mot de passe.
     flux:
+      - "https://www.bing.com/news/search?q=arnaque%20WhatsApp&format=rss&setlang=fr-FR&cc=FR"
+      - "https://www.bing.com/news/search?q=faux%20SMS%20arnaque&format=rss&setlang=fr-FR&cc=FR"
+      - "https://www.bing.com/news/search?q=cybermalveillance%20smartphone&format=rss&setlang=fr-FR&cc=FR"
+      - "https://www.bing.com/news/search?q=fuite%20de%20donn%C3%A9es%20op%C3%A9rateur&format=rss&setlang=fr-FR&cc=FR"
       - "https://www.bing.com/news/search?q=arnaque%20SMS%20smartphone&format=rss&setlang=fr-FR&cc=FR"
       - "https://www.bing.com/news/search?q=hame%C3%A7onnage%20t%C3%A9l%C3%A9phone&format=rss&setlang=fr-FR&cc=FR"
       - "https://www.bing.com/news/search?q=faille%20s%C3%A9curit%C3%A9%20smartphone&format=rss&setlang=fr-FR&cc=FR"
@@ -143,6 +151,11 @@ rubriques:
       - Portabilité : le numéro se conserve grâce au code RIO (3179 depuis la ligne concernée), information stable que tu peux donner.
       - Panne : zone, durée et cause seulement si elles figurent dans les textes.
     flux:
+      - "https://www.bing.com/news/search?q=Free%20Mobile%20forfait&format=rss&setlang=fr-FR&cc=FR"
+      - "https://www.bing.com/news/search?q=Bouygues%20Telecom%20forfait&format=rss&setlang=fr-FR&cc=FR"
+      - "https://www.bing.com/news/search?q=SFR%20forfait%20mobile&format=rss&setlang=fr-FR&cc=FR"
+      - "https://www.bing.com/news/search?q=Orange%20forfait%20mobile&format=rss&setlang=fr-FR&cc=FR"
+      - "https://www.bing.com/news/search?q=panne%20r%C3%A9seau%20mobile&format=rss&setlang=fr-FR&cc=FR"
       - "https://www.bing.com/news/search?q=forfait%20mobile%20op%C3%A9rateur&format=rss&setlang=fr-FR&cc=FR"
       - "https://www.bing.com/news/search?q=Arcep%20mobile&format=rss&setlang=fr-FR&cc=FR"
       - https://news.google.com/rss/search?q=(%22forfait%20mobile%22%20OR%20Arcep%20OR%20%22Free%20Mobile%22%20OR%20%22Bouygues%20Telecom%22%20OR%20SFR%20OR%20%22panne%20r%C3%A9seau%22)%20abonn%C3%A9s%20when%3A2d&hl=fr&gl=FR&ceid=FR:fr
@@ -164,6 +177,10 @@ rubriques:
       - Ce qui intéresse l'utilisateur : prix, date, durée de suivi des mises à jour, indice de réparabilité ou de durabilité,
         compatibilités (eSIM, chargeur, 5G) quand les textes les donnent.
     flux:
+      - "https://www.bing.com/news/search?q=iPhone%20prix%20France&format=rss&setlang=fr-FR&cc=FR"
+      - "https://www.bing.com/news/search?q=Samsung%20Galaxy%20prix%20France&format=rss&setlang=fr-FR&cc=FR"
+      - "https://www.bing.com/news/search?q=smartphone%20lancement%20France&format=rss&setlang=fr-FR&cc=FR"
+      - "https://www.bing.com/news/search?q=indice%20de%20r%C3%A9parabilit%C3%A9%20smartphone&format=rss&setlang=fr-FR&cc=FR"
       - "https://www.bing.com/news/search?q=smartphone%20prix%20France%20disponible&format=rss&setlang=fr-FR&cc=FR"
       - "https://www.bing.com/news/search?q=nouveau%20smartphone%20officiel&format=rss&setlang=fr-FR&cc=FR"
       - https://news.google.com/rss/search?q=(smartphone%20OR%20iPhone%20OR%20Galaxy%20OR%20Pixel)%20(officiel%20OR%20%22prix%20en%20France%22%20OR%20disponible%20OR%20r%C3%A9parabilit%C3%A9)%20when%3A2d&hl=fr&gl=FR&ceid=FR:fr
@@ -183,6 +200,10 @@ rubriques:
       - Applications de l'État (France Identité, carte Vitale, impôts, Ameli…) : nomme l'application officielle, ne renvoie vers aucune autre.
       - Bonus réparation, chargeur universel, batterie : montants et dates seulement s'ils figurent dans les textes.
     flux:
+      - "https://www.bing.com/news/search?q=WhatsApp%20nouvelle%20fonction&format=rss&setlang=fr-FR&cc=FR"
+      - "https://www.bing.com/news/search?q=France%20Identit%C3%A9%20application&format=rss&setlang=fr-FR&cc=FR"
+      - "https://www.bing.com/news/search?q=bonus%20r%C3%A9paration%20smartphone&format=rss&setlang=fr-FR&cc=FR"
+      - "https://www.bing.com/news/search?q=Apple%20Pay%20Google%20Wallet&format=rss&setlang=fr-FR&cc=FR"
       - "https://www.bing.com/news/search?q=application%20smartphone%20nouvelle%20fonction&format=rss&setlang=fr-FR&cc=FR"
       - "https://www.bing.com/news/search?q=paiement%20mobile%20France&format=rss&setlang=fr-FR&cc=FR"
       - https://news.google.com/rss/search?q=(%22France%20Identit%C3%A9%22%20OR%20WhatsApp%20OR%20%22Apple%20Pay%22%20OR%20Wero%20OR%20%22bonus%20r%C3%A9paration%22%20OR%20%22batterie%20smartphone%22%20OR%20%22carte%20Vitale%22%20smartphone)%20when%3A2d&hl=fr&gl=FR&ceid=FR:fr

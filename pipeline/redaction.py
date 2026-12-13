@@ -44,7 +44,8 @@ Règles absolues :
 12. Écris comme un journaliste de presse professionnelle, pas comme un rapport :
    - commence par le fait le plus concret (qui, quoi, quand, quels téléphones), jamais par une généralité ;
    - intertitres informatifs qui contiennent un fait précis (ex. « Les iPhone 12 et suivants concernés ») ; INTERDITS :
-     « Implications pour… », « Conséquences pour… », « Perspectives », « Contexte », « Enjeux », « En résumé », « Conclusion », « Ce qu'il faut retenir » ;
+     « Implications pour… », « Conséquences pour… », « Perspectives », « Contexte », « Enjeux », « En résumé », « Conclusion », « Ce qu'il faut retenir »,
+     « Ce que cela change pour l'utilisateur », « Fonctionnalités supplémentaires », « Autres nouveautés » ;
    - phrases courtes et variées, verbes précis ; évite les formules toutes faites : « s'inscrit dans », « souligne l'importance »,
      « illustre », « met en lumière », « renforce », « enjeu », « essentiel », « crucial », « il convient de », « dans un contexte de »,
      « reste à voir », « véritable révolution », « à l'ère du numérique » ;
@@ -81,11 +82,16 @@ def _message_utilisateur(evenement, rubrique):
 
 
 _META = re.compile(r"[^.!?\n]*(sources? consultées?|selon les (informations|sources) disponibles|(dépêches|sources|texte fourni|informations fournies|informations communiquées)[^.!?\n]{0,40}\b(ne|n['’]) ?(précis|détaill|mentionn|comport|indiqu|fourni)|aucun(e)? [^.!?\n]{0,60}\b(n['’]est|n['’]a été|n['’]ont été|ne sont|ne figure)[^.!?\n]{0,20}(fourni|indiqu|communiqu|précis|détaill|mentionn|disponible)|aucune donnée supplémentaire|seule donnée disponible|dans les dépêches)[^.!?\n]*[.!?][ \t]*", re.I)
-_INTERTITRES_CREUX = re.compile(r"^## *(implications?|conséquences?|perspectives?|contexte|enjeux?|en résumé|conclusion|ce qu.il faut retenir)\b.*\n+", re.I | re.M)
+_INTERTITRES_CREUX = re.compile(r"^## *(implications?|conséquences?|perspectives?|contexte|enjeux?|en résumé|conclusion|ce qu.il faut retenir|fonctionnalités supplémentaires|autres (nouveautés|fonctionnalités|changements)|détails|informations complémentaires|pour aller plus loin)\b.*\n+", re.I | re.M)
+
+
+# Dernière partie qui résume ou commente (« Ce que cela change pour l'utilisateur ») : supprimée entièrement
+_PARTIE_BILAN = re.compile(r"\n*^## *(ce que (cela|ça) change|ce qu.il faut retenir|en résumé|en bref|conclusion|bilan|pour conclure|notre avis)\b[^\n]*\n(?:(?!^## ).*\n?)*\Z", re.I | re.M)
 
 
 def nettoyer_corps(corps):
-    """Retire les phrases qui parlent des sources et les intertitres creux."""
+    """Retire les phrases qui parlent des sources, la partie finale de bilan et les intertitres creux."""
+    corps = _PARTIE_BILAN.sub("", corps.strip() + "\n")
     corps = _META.sub("", corps)
     corps = _INTERTITRES_CREUX.sub("", corps)
     return re.sub(r"\n{3,}", "\n\n", corps).strip()
