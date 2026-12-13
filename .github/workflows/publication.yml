@@ -1,0 +1,86 @@
+name: Publication automatique
+
+on:
+  schedule:
+    - cron: "28 5-20 * * *"     # toutes les heures : articles + brèves (6h-21h heure de Paris en hiver)
+    - cron: "58 5-19 * * *"     # à la demi-heure : brèves du fil seulement (passage court)
+  workflow_dispatch:
+    inputs:
+      nombre:
+        description: "Publier N articles maintenant (vide = comportement normal, 0 = juste mettre le site à jour)"
+        required: false
+        default: ""
+  push:
+    branches: [main]
+    paths: ["config.yaml", "build.py", "static/**", "content/pages/**", "legacy/**", "state/redirections.json"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publication
+  cancel-in-progress: false
+
+jobs:
+  publier:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      FTP_DOSSIER: ${{ secrets.FTP_DOSSIER }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main   # toujours la dernière version (un passage en file d'attente ne repart pas d'une version périmée)
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Veille et rédaction
+        if: github.event_name != 'push'
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          LEFIL_QUOTA: ${{ github.event.inputs.nombre }}
+          LEFIL_MODE: ${{ github.event.schedule == '58 5-19 * * *' && 'breves' || '' }}
+        run: python -m pipeline.run
+
+      - name: Enregistrer les nouveaux articles et photos
+        run: |
+          git config user.name "techmobile-robot"
+          git config user.email "techmobile-robot@users.noreply.github.com"
+          git add content state legacy
+          git diff --cached --quiet || git commit -m "Nouveaux articles $(date -u +'%Y-%m-%d %H:%M')"
+          git pull --rebase origin main
+          git push
+
+      - name: Générer le site
+        run: python build.py
+
+      - name: Envoi FTP bloqué (dossier non renseigné)
+        if: env.FTP_DOSSIER == ''
+        run: 'echo "Secret FTP_DOSSIER absent, envoi sur OVH ignoré par sécurité."'
+
+      - name: Envoyer sur l'hébergement OVH (FTP)
+        if: env.FTP_DOSSIER != ''
+        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
+        with:
+          server: ${{ secrets.FTP_SERVER }}
+          username: ${{ secrets.FTP_USERNAME }}
+          password: ${{ secrets.FTP_PASSWORD }}
+          protocol: ${{ secrets.FTP_PROTOCOLE || 'ftp' }}
+          local-dir: ./public/
+          server-dir: ${{ secrets.FTP_DOSSIER }}
+
+      - name: Signaler les nouvelles pages à Bing (IndexNow)
+        if: env.FTP_DOSSIER != ''
+        continue-on-error: true
+        run: |
+          python -m pipeline.indexnow
+          # Google : signal WebSub sur le flux RSS (Google suit ce « hub » pour découvrir les nouveaux articles)
+          curl -s -o /dev/null -w "WebSub Google : %{http_code}\n" -d "hub.mode=publish" -d "hub.url=https://techmobile.fr/rss.xml" https://pubsubhubbub.appspot.com/ || true
+          git add state/indexnow.json 2>/dev/null || true
+          git diff --cached --quiet || (git commit -m "IndexNow $(date -u +'%Y-%m-%d %H:%M')" && git pull --rebase origin main && git push)

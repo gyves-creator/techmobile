@@ -1,0 +1,59 @@
+name: Newsletter
+
+on:
+  # Newsletter désactivée pour le moment. Pour la réactiver : remettre les deux lignes ci-dessous (sans #).
+  # schedule:
+  #   - cron: "7 6 * * 1"     # chaque lundi à 7h07, heure de Paris en hiver
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "test = essai à une adresse · envoi = envoi réel à la liste · modele = créer le modèle de confirmation en français"
+        required: true
+        default: "test"
+        type: choice
+        options: ["test", "envoi", "modele"]
+      email:
+        description: "Adresse pour l'essai (mode test seulement)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publication
+  cancel-in-progress: false
+
+jobs:
+  newsletter:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Newsletter
+        env:
+          BREVO_API_KEY: ${{ secrets.BREVO_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          NL_MODE: ${{ github.event.inputs.mode || 'envoi' }}
+          NL_EMAIL: ${{ github.event.inputs.email }}
+        run: python -m pipeline.newsletter
+
+      - name: Enregistrer l'état (pas de double envoi dans la semaine)
+        run: |
+          git config user.name "techmobile-robot"
+          git config user.email "techmobile-robot@users.noreply.github.com"
+          git add state
+          git diff --cached --quiet || git commit -m "Newsletter envoyée $(date -u +'%Y-%m-%d')"
+          git pull --rebase origin main
+          git push

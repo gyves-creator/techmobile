@@ -1,0 +1,209 @@
+# ─────────────────────────────────────────────────────────────
+#  techmobile.fr — configuration (c'est le seul fichier à modifier)
+# ─────────────────────────────────────────────────────────────
+
+site:
+  nom: "Le Fil Mobile"          # nom affiché partout (pages fixes comprises, via {{nom}})
+  slogan: "Mises à jour, arnaques, forfaits, téléphones et applis : ce qui change pour vous"
+  titre_accueil: "Le Fil Mobile : mises à jour iOS et Android, arnaques, forfaits et téléphones"
+  description_accueil: "Mises à jour iOS et Android, arnaques et sécurité, forfaits et opérateurs, sorties et prix des téléphones, applications et vie pratique : l'actualité du mobile vue côté utilisateur, chaque jour."
+  domaine: "techmobile.fr"
+  langue: "fr"
+  fuseau: "Europe/Paris"
+  sujet: "le téléphone mobile"   # utilisé dans les textes du pied de page et des pages
+  mention_ia: "Article rédigé par intelligence artificielle à partir des sources citées ci-dessus, selon les règles fixées par la rédaction du Fil Mobile dans sa charte éditoriale. Il ne remplace pas l'assistance de votre opérateur ou du fabricant de votre téléphone."
+  afficher_sources: true
+  adsense_client: "ca-pub-2944434087067586"
+  adsense_emplacements:
+    article_haut: ""
+    article_bas: ""
+  ga4: ""                        # À COMPLÉTER : nouvel identifiant Google Analytics (G-XXXXXXXXXX)
+  contact: "contact@techmobile.fr"
+  directeur_publication: "Françis Gaubert"
+  url_mentions: "/mentions-legales"
+  url_confidentialite: "/politique-de-confidentialite"
+  responsables:
+    - nom: "Henri Gilbert"
+      lien: "https://www.linkedin.com/in/henri-gilbert-a4a1b2298/"
+    - nom: "Louis Martin"
+      lien: "https://www.linkedin.com/in/louis-martin-738121260/"
+
+publication:
+  articles_par_jour: 6
+  max_par_passage: 4      # rattrapage : si le robot est lancé moins souvent que prévu, il rattrape son retard
+  heure_debut: 7
+  heure_fin: 21
+  creneaux:
+    7: 2
+    11: 1
+    14: 2
+    18: 1
+  fenetre_heures: 36
+  mots_min: 250
+  matiere_min: 400
+  medias_exclus: ["note", "note.com", "medium", "medium.com", "reddit", "reddit.com", "quora", "substack", "substack.com", "blogspot", "wordpress.com", "tumblr", "over-blog", "hautetfort", "jeuxvideo.com", "doctissimo", "linkedin.com", "facebook.com", "x.com", "twitter.com", "youtube.com", "dealabs", "ma-reduc", "igraal", "poulpeo", "macrumors forums", "forum", "forums", "xda-developers.com", "commentcamarche.net", "lesbonsplans", "bons-plans", "bonplan", "radins.com", "promo", "cdiscount.com", "amazon.fr", "amazon.com"]
+  # Exclus de toutes les rubriques : bons plans et promos, tests et comparatifs d'achat, rumeurs, bourse et cryptos,
+  # sport, people, jeux vidéo (hors usage pratique du mobile)
+  exclure_partout: 'bon(s)? plan|code(s)? promo|\bpromo(s|tion)?\b|en promotion|soldes|black friday|cyber monday|french days|prime day|vente(s)? flash|\bdeal\b|bonne affaire|à saisir|prix cassé|prix fou|chute de prix|baisse de prix chez|meilleure(s)? offre(s)? du moment|-\d+ ?%|chez amazon|sur amazon|cdiscount|reconditionné à prix|\btest\b|on a testé|nous avons testé|notre avis|prise en main|comparatif|meilleur(s)? smartphone|meilleurs? (téléphones?|forfaits?|écouteurs)|top \d+|lequel choisir|quel smartphone (choisir|acheter)|rumeur|\bleak|leaker|fuite(s)? (de|du|sur|révèle)|aurait fuité|concept|rendus? 3d|\bbourse\b|cac ?40|wall street|action(s)? (apple|samsung)|cours de (l.)?action|dividende|résultats trimestriels|capitalisation|\bcrypto|bitcoin|ethereum|football|\bpsg\b|\bmatch\b|mercato|ligue 1|ligue des champions|rugby|tennis|cyclisme|jeux olympiques|formule 1|\bpeople\b|célébrit|star de|téléréalité|horoscope|playstation|\bps5\b|xbox|nintendo|switch 2|\bsteam\b|e-?sport|jeux? vidéo|gaming'
+
+newsletter:                      # désactivée pour le moment (formulaire vide = masqué, workflow sans horaire)
+  nom: "La semaine mobile"
+  liste_brevo: 0
+  formulaire: ""
+  expediteur_nom: "Le Fil Mobile"
+  expediteur_email: "contact@techmobile.fr"
+  nb_articles: 8
+
+breves:
+  par_passage: 2
+  max_par_passage: 4      # rattrapage des brèves en retard (jamais plus de 4 par passage, ni plus de max_par_jour)
+  max_par_jour: 30
+  heure_debut: 6
+  heure_fin: 21
+  fenetre_heures: 12
+
+ia:
+  fournisseurs:   # essayés dans l'ordre : Groq (rapide, fiable), puis Gemini en secours
+    - nom: groq
+      url: "https://api.groq.com/openai/v1/chat/completions"
+      cle_env: GROQ_API_KEY
+      modele: "openai/gpt-oss-120b"
+    - nom: gemini
+      natif: true
+      cle_env: GEMINI_API_KEY
+      modele: "gemini-3.8-flash"
+      delai: 45
+
+
+_consignes_faits: &consignes_faits |
+  Règles impératives sur les faits techniques et commerciaux :
+  - Un numéro de version, une date de sortie ou de déploiement, une liste de modèles compatibles, un prix ou un tarif
+    ne s'écrit que s'il figure dans les textes fournis, attribué à sa source (Apple, Google, Samsung, l'opérateur, l'Arcep…).
+  - Distingue ce qui est disponible aujourd'hui de ce qui est annoncé. N'écris jamais qu'une fonction arrive « bientôt »
+    ou sur tel modèle si les textes ne le disent pas.
+
+rubriques:
+  - nom: Mises à jour iOS et Android
+    slug: mises-a-jour
+    menu: "Mises à jour"
+    quota: 1
+    priorite: 6
+    intro: "iOS, Android, One UI, HyperOS : les nouvelles versions, les correctifs de sécurité, les téléphones concernés et ce qu'il faut faire."
+    photos_defaut: ["Smartphone screen", "Android smartphone", "IPhone", "Smartphone in hand", "Mobile phone"]
+    filtre: 'mise(s)? à jour|\bios \d|\bios\b|ipados|android \d|android|one ui|hyperos|miui|coloros|oxygenos|pixel|correctif|patch|faille|vulnérabilit|version|déploie|déploiement|bêta|beta|fin de support|ne (sera|seront) plus mis'
+    exclure: 'android auto (radio|voiture)|mise à jour (du|de la) (classement|liste)'
+    consignes: |
+      Sujet mise à jour de système (iOS, Android, surcouches des fabricants). Règles :
+      - Donne le numéro de version exact, la date de disponibilité et les appareils concernés tels qu'ils figurent dans les textes.
+      - Une faille corrigée : dis ce qu'elle permet si les textes le disent, et si elle est déjà exploitée (seulement si c'est écrit).
+      - Une version bêta n'est pas une version finale : précise-le, et ne recommande jamais d'installer une bêta.
+      - Conseil pratique si c'est utile : chemin du réglage (Réglages > Général > Mise à jour logicielle sur iPhone ;
+        Paramètres > Système > Mise à jour du système sur la plupart des Android, l'intitulé varie selon les marques).
+    flux:
+      - "https://www.bing.com/news/search?q=mise%20%C3%A0%20jour%20iOS&format=rss&setlang=fr-FR&cc=FR"
+      - "https://www.bing.com/news/search?q=mise%20%C3%A0%20jour%20Android&format=rss&setlang=fr-FR&cc=FR"
+      - https://news.google.com/rss/search?q=%22mise%20%C3%A0%20jour%22%20(iOS%20OR%20Android%20OR%20%22One%20UI%22%20OR%20HyperOS%20OR%20iPhone%20OR%20Pixel)%20when%3A2d&hl=fr&gl=FR&ceid=FR:fr
+
+  - nom: Arnaques et sécurité
+    slug: arnaques-securite
+    menu: "Arnaques"
+    quota: 2
+    priorite: 5
+    intro: "Faux SMS, appels frauduleux, applications piégées, failles, vols de données : les alertes et les bons réflexes pour protéger votre téléphone."
+    photos_defaut: ["Smartphone scam", "Phishing", "Smartphone security", "Text message on phone", "Mobile phone call"]
+    filtre: 'arnaque|escroquer|fraude|frauduleu|hameçonnage|phishing|smishing|faux (sms|appel|conseiller|colis|livreur|site)|spoofing|usurpation|malware|logiciel malveillant|cheval de troie|virus|espion|spyware|faille|piratage|piraté|fuite de données|données personnelles|cybermalveillance|33700|pharos|signal spam|sim swap|carte sim|démarchage téléphonique|bloctel|cnil|anssi'
+    consignes: |
+      Sujet arnaque ou sécurité du mobile. Règles :
+      - Décris le mode opératoire tel qu'il est rapporté, sans donner de mode d'emploi aux escrocs ni aux pirates.
+      - Une entreprise mise en cause (fuite de données, faille) : attribue chaque accusation, précise s'il s'agit d'une enquête,
+        d'une plainte, d'une sanction ou d'une condamnation. Nombre de victimes ou de comptes touchés : seulement s'il figure dans les textes.
+      - Termine si c'est utile par les réflexes concrets : ne pas cliquer, transférer un SMS frauduleux au 33700, signaler sur
+        cybermalveillance.gouv.fr ou Pharos, faire opposition auprès de sa banque, prévenir son opérateur, changer un mot de passe.
+    flux:
+      - "https://www.bing.com/news/search?q=arnaque%20SMS%20smartphone&format=rss&setlang=fr-FR&cc=FR"
+      - "https://www.bing.com/news/search?q=hame%C3%A7onnage%20t%C3%A9l%C3%A9phone&format=rss&setlang=fr-FR&cc=FR"
+      - "https://www.bing.com/news/search?q=faille%20s%C3%A9curit%C3%A9%20smartphone&format=rss&setlang=fr-FR&cc=FR"
+      - https://news.google.com/rss/search?q=(arnaque%20OR%20hame%C3%A7onnage%20OR%20%22faux%20SMS%22%20OR%20malware%20OR%20cybermalveillance)%20(SMS%20OR%20smartphone%20OR%20t%C3%A9l%C3%A9phone%20OR%20application)%20when%3A2d&hl=fr&gl=FR&ceid=FR:fr
+
+  - nom: Forfaits et opérateurs
+    slug: forfaits-operateurs
+    menu: "Forfaits"
+    quota: 1
+    priorite: 4
+    intro: "Orange, SFR, Bouygues Telecom, Free et les opérateurs virtuels : hausses de prix, réseau, pannes, eSIM, résiliation et droits des abonnés."
+    photos_defaut: ["Cell tower", "Mobile phone mast", "SIM card", "Smartphone signal", "Telecommunications tower"]
+    filtre: 'forfait|opérateur|orange|\bsosh\b|\bsfr\b|\bred by sfr\b|bouygues telecom|\bb&you\b|free mobile|\bfree\b|\bmvno\b|opérateur virtuel|arcep|réseau mobile|\b5g\b|\b4g\b|couverture|zone blanche|panne|esim|carte sim|portabilité|\brio\b|résiliation|hausse de prix|augmentation|abonnés|itinérance|roaming|antenne'
+    exclure: 'free party|en free|free-lance|orange mécanique|orange (bank|banque)|box (fibre|internet) seule'
+    consignes: |
+      Sujet forfaits et opérateurs. Règles :
+      - Un tarif, une hausse, un volume de données ou une date d'application ne s'écrit que s'il figure dans les textes, attribué à l'opérateur.
+      - Aucune recommandation d'opérateur ni d'offre ; ne présente jamais une offre commerciale comme un bon plan.
+      - Hausse de prix imposée en cours de contrat : rappelle seulement si c'est dans les textes ou indiscutable que l'abonné doit être
+        prévenu et peut résilier, sans inventer de délai.
+      - Portabilité : le numéro se conserve grâce au code RIO (3179 depuis la ligne concernée), information stable que tu peux donner.
+      - Panne : zone, durée et cause seulement si elles figurent dans les textes.
+    flux:
+      - "https://www.bing.com/news/search?q=forfait%20mobile%20op%C3%A9rateur&format=rss&setlang=fr-FR&cc=FR"
+      - "https://www.bing.com/news/search?q=Arcep%20mobile&format=rss&setlang=fr-FR&cc=FR"
+      - https://news.google.com/rss/search?q=(%22forfait%20mobile%22%20OR%20Arcep%20OR%20%22Free%20Mobile%22%20OR%20%22Bouygues%20Telecom%22%20OR%20SFR%20OR%20%22panne%20r%C3%A9seau%22)%20abonn%C3%A9s%20when%3A2d&hl=fr&gl=FR&ceid=FR:fr
+
+  - nom: Téléphones, sorties et prix
+    slug: telephones
+    menu: "Téléphones"
+    quota: 1
+    priorite: 3
+    intro: "Nouveaux téléphones officiellement annoncés, prix de vente en France, disponibilité, réparabilité et durée de suivi logiciel."
+    photos_defaut: ["Smartphone", "Smartphones on display", "Mobile phone store", "IPhone", "Samsung Galaxy smartphone"]
+    filtre: 'smartphone|téléphone|iphone|galaxy|pixel|xiaomi|redmi|oppo|oneplus|honor|motorola|nothing phone|fairphone|crosscall|pliable|sortie|lancement|officiel|prix|disponible|précommande|réparabilité|indice de durabilité|reconditionn'
+    exclure: 'pourrait|devrait|aurait|serait|prochain iphone|futur iphone|futurs? smartphones?|selon (un|des) analyste|bloomberg rapporte|selon gurman'
+    consignes: |
+      Sujet nouveau téléphone ou prix. Règles :
+      - Seulement les annonces officielles du fabricant : aucune rumeur, aucune caractéristique ni aucun prix non confirmé.
+      - Prix : uniquement le prix de lancement officiel en France (ou en euros) tel qu'il figure dans les textes, avec sa date de disponibilité.
+      - Pas d'avis, pas de test, pas de note, pas de « meilleur rapport qualité-prix », pas de recommandation d'achat.
+      - Ce qui intéresse l'utilisateur : prix, date, durée de suivi des mises à jour, indice de réparabilité ou de durabilité,
+        compatibilités (eSIM, chargeur, 5G) quand les textes les donnent.
+    flux:
+      - "https://www.bing.com/news/search?q=smartphone%20prix%20France%20disponible&format=rss&setlang=fr-FR&cc=FR"
+      - "https://www.bing.com/news/search?q=nouveau%20smartphone%20officiel&format=rss&setlang=fr-FR&cc=FR"
+      - https://news.google.com/rss/search?q=(smartphone%20OR%20iPhone%20OR%20Galaxy%20OR%20Pixel)%20(officiel%20OR%20%22prix%20en%20France%22%20OR%20disponible%20OR%20r%C3%A9parabilit%C3%A9)%20when%3A2d&hl=fr&gl=FR&ceid=FR:fr
+
+  - nom: Applis et vie pratique
+    slug: applis-vie-pratique
+    menu: "Applis"
+    quota: 1
+    priorite: 3
+    intro: "Paiement mobile, applications de l'État, messageries, réparation, batterie et recyclage : ce qui change dans l'usage quotidien du téléphone."
+    photos_defaut: ["Mobile payment", "Contactless payment smartphone", "Smartphone apps", "Mobile phone repair", "Smartphone battery"]
+    filtre: 'application|appli|whatsapp|messenger|signal|telegram|\brcs\b|apple pay|google pay|google wallet|paylib|wero|paiement (mobile|sans contact)|france identité|carte vitale|permis (de conduire )?(sur|dans) (le|son) (téléphone|smartphone)|france connect|franceconnect|ameli|impots\.gouv|appli de l.état|réparation|réparer|bonus réparation|batterie|autonomie|chargeur|usb-c|recyclage|reconditionn|contrôle parental|majorité numérique|écran'
+    exclure: 'application (de la loi|des peines|du texte)|mise en application'
+    consignes: |
+      Sujet applications et vie pratique. Règles :
+      - Une nouvelle fonction ou démarche : dis ce que l'utilisateur peut faire, sur quels appareils et à partir de quand, seulement si les textes le disent.
+      - Applications de l'État (France Identité, carte Vitale, impôts, Ameli…) : nomme l'application officielle, ne renvoie vers aucune autre.
+      - Bonus réparation, chargeur universel, batterie : montants et dates seulement s'ils figurent dans les textes.
+    flux:
+      - "https://www.bing.com/news/search?q=application%20smartphone%20nouvelle%20fonction&format=rss&setlang=fr-FR&cc=FR"
+      - "https://www.bing.com/news/search?q=paiement%20mobile%20France&format=rss&setlang=fr-FR&cc=FR"
+      - https://news.google.com/rss/search?q=(%22France%20Identit%C3%A9%22%20OR%20WhatsApp%20OR%20%22Apple%20Pay%22%20OR%20Wero%20OR%20%22bonus%20r%C3%A9paration%22%20OR%20%22batterie%20smartphone%22%20OR%20%22carte%20Vitale%22%20smartphone)%20when%3A2d&hl=fr&gl=FR&ceid=FR:fr
+
+  - nom: International
+    slug: international
+    menu: "Monde"
+    quota: 1
+    secours: true      # ne publie que si l'actualité française n'a pas suffi
+    intro: "Ce qui se passe ailleurs dans le monde du mobile et peut vous concerner, expliqué en français."
+    photos_defaut: ["Smartphone", "Mobile phone", "Smartphone in hand"]
+    filtre: 'smartphone|iphone|android|ios \d|security update|scam|phishing|spyware|mobile carrier|european commission|\beu\b|app store|google play|right to repair'
+    exclure: 'stock|shares|nasdaq|dow jones|deal|coupon|black friday|best .* to buy|review|hands-on|rumou?r|leak|could|might|celebrity|sport|gaming'
+    consignes: |
+      Les dépêches sont en anglais et concernent souvent l'étranger. Règles impératives :
+      - Écris en français, avec une traduction fidèle : ne rajoute rien. Dis dès le chapeau dans quel pays cela se passe,
+        et si cela concerne aussi les utilisateurs en France (seulement si les textes le disent).
+      - Ne transpose jamais une règle étrangère à la France. Une règle européenne : précise si elle est adoptée, en vigueur ou en projet.
+    flux:
+      - "https://www.bing.com/news/search?q=smartphone%20security%20update&format=rss&setlang=en-GB&cc=GB"
+      - "https://www.bing.com/news/search?q=EU%20smartphone%20rules&format=rss&setlang=en-GB&cc=GB"
+
+# Pas de rubrique « conseils » (rien de l'ancien site n'est repris).
+sections: []
