@@ -1,0 +1,33 @@
+{
+  "slug": "arnaque-whatsapp-200-exiges-valider-reservation-auberge-vieux-puits",
+  "titre": "Arnaque WhatsApp : 200 € exigés pour valider une réservation à l’Auberge du Vieux Puits",
+  "chapeau": "Des clients de l’Auberge du Vieux Puits reçoivent des messages frauduleux sur WhatsApp qui réclament 200 € pour confirmer une réservation. Le chef Gilles Goujon alerte ses clients et indique les bons réflexes à adopter.",
+  "corps": "## Message frauduleux demandant un paiement\nDes clients du restaurant étoilé de Gilles Goujon, situé à Fontjoncouse, ont signalé la réception de SMS via l’application WhatsApp. Le texte propose de régler 200 € par un lien de paiement afin de « confirmer la réservation ». Aucun paiement n’est réellement requis par l’établissement, mais le lien conduit à une page factice qui incite à saisir les coordonnées bancaires.\n\n## Alerte du chef et consignes\nLe chef a publié sur ses réseaux sociaux la phrase exacte : \"Ces messages ne proviennent absolument pas de chez nous\". Il recommande de ne jamais cliquer sur le lien et de ne pas effectuer de versement. En cas de doute, il invite à contacter directement le restaurant au 04 68 44 07 37, le numéro officiel indiqué sur le site.\n\n## Que faire en tant qu'utilisateur ?\n- Ne cliquez pas sur le lien de paiement et ne saisissez aucune information bancaire.\n- Vérifiez l’authenticité de la réservation en appelant le numéro officiel du restaurant.\n- Transférez le message suspect au 33700, le service de signalement des SMS frauduleux.\n- Déposez une plainte ou un signalement sur le site cybermalveillance.gouv.fr ou via la plateforme Pharos.\n- Si vous avez déjà fourni des coordonnées bancaires, contactez immédiatement votre banque pour faire opposition et demander un suivi de fraude.\n\nCes mesures permettent de limiter les pertes et d’aider les autorités à identifier les auteurs de l’escroquerie.",
+  "mots_cles": [
+    "arnaque",
+    "WhatsApp",
+    "réservation",
+    "paiement",
+    "restaurant"
+  ],
+  "rubrique": "arnaques-securite",
+  "publie_le": "2026-12-13T20:32:06+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Portrait_de_Louis_XIV_%281643-1715%29%2C_S29%284%29.jpg/1280px-Portrait_de_Louis_XIV_%281643-1715%29%2C_S29%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Coysevox, Antoine (Lyon, 29–09–1640 - Paris, 10–10–1720), sculpteur",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Portrait_de_Louis_XIV_(1643-1715),_S29(4).jpg",
+    "legende": "Auteur(s): Coysevox, Antoine (Lyon, 29–09–1640 - Paris, 10–10–1720), sculpteur Date de production: En 1687 Datation en siècle: 17e siècle Type(s) d'objet(s): Sculpture Dénomination(s): Statue Dimensio",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Portrait de Louis XIV (1643-1715), S29(4).jpg"
+  },
+  "sources": [
+    {
+      "media": "Midi Libre",
+      "titre": "\"Ces messages ne proviennent absolument pas de chez nous\" : quelle est cette arnaque qui frappe les clients du restaurant étoilé de Gilles Goujon ?",
+      "url": "https://www.midilibre.fr/2026/12/13/ces-messages-ne-proviennent-absolument-pas-de-chez-nous-quelle-est-cette-arnaque-qui-frappe-les-clients-du-restaurant-etoile-de-gilles-goujon-13701267.php"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
