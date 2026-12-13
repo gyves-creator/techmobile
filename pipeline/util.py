@@ -19,7 +19,9 @@ MOTS_VIDES = set(
     dont elle elles ils nous vous leur leurs cette ces cet son ses sont etre avoir
     fait faire comme tout tous toute toutes aussi encore depuis alors ainsi quand
     selon contre deux trois quoi quel quelle quels quelles ete etait sera seront
-    direct video videos info infos live""".split()
+    direct video videos info infos live
+    android iphone smartphone telephone portable mobile mise jour version application appli applis nouvelle nouveau
+    nouvelles nouveaux utilisateur utilisateurs arrive arrivent disponible officiel officielle fonction fonctionnalite""".split()
 )
 
 

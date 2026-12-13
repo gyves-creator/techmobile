@@ -89,6 +89,8 @@ def passage(cfg, rubriques, recents, liens_utilises, journal=print, nombre=None)
                 continue  # déjà en brève
             if any(meme_sujet(t, x) for t in titres for a in recents for x in a.get("_titres", [])):
                 continue  # déjà un article récent sur le sujet
+            if not any(len(d.get("resume", "")) >= 80 for d in ev["depeches"]):
+                continue  # jamais de brève écrite à partir d'un simple titre
             ev["rubrique"] = rub["slug"]
             candidats.append(ev)
     # les sujets repris par le plus de médias d'abord, une seule brève par sujet

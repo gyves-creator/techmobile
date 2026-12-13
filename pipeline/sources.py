@@ -169,7 +169,8 @@ def enrichir(evenement, journal=print, max_pages=3):
     """Ajoute à chaque dépêche le texte de la page d'origine (début de l'article), pour que la rédaction
     s'appuie sur des faits et non sur un simple titre."""
     faits = 0
-    for d in evenement["depeches"]:
+    # liens directs d'abord (Bing, flux des médias), liens Google Actualités ensuite
+    for d in sorted(evenement["depeches"], key=lambda x: "news.google." in (x.get("lien") or "")):
         if faits >= max_pages or d.get("texte") or not d.get("lien"):
             continue
         url = _vraie_adresse(d["lien"])
