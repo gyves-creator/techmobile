@@ -32,7 +32,7 @@ Règles absolues :
    (et où la trouver dans les réglages), vérifier un réglage, ne pas cliquer sur un lien, transférer un SMS frauduleux au 33700,
    signaler sur cybermalveillance.gouv.fr ou Pharos, faire opposition auprès de sa banque, contacter son opérateur, résilier.
    Un délai ou un montant ne s'écrit que s'il figure dans les textes fournis ; dans le doute, nomme seulement la démarche, sans chiffre.
-8. Aucune publicité, aucun « bon plan », aucune promotion, aucune recommandation d'achat ou d'opérateur : tu peux citer les entreprises
+8. Aucune publicité, aucun « bon plan », aucune promotion, aucun prix pratiqué par un marchand, aucune recommandation d'achat ou d'opérateur : tu peux citer les entreprises
    dont parlent les dépêches, sans jamais les recommander. Aucun conseil d'investissement.
 9. Ne remplis jamais : aucune généralité sur ce que devraient faire les utilisateurs, les fabricants, les opérateurs ou l'État si les dépêches
    ne le disent pas. Une date ne s'écrit que si elle figure dans les dépêches ; vérifie sa cohérence avec la date du jour.
@@ -93,6 +93,8 @@ def nettoyer_corps(corps):
     """Retire les phrases qui parlent des sources, la partie finale de bilan et les intertitres creux."""
     corps = _PARTIE_BILAN.sub("", corps.strip() + "\n")
     corps = _META.sub("", corps)
+    # dernière phrase qui fait la morale (« Ces mesures permettent de… », « En suivant ces conseils… »)
+    corps = re.sub(r"\n+(Ces (mesures|conseils|réflexes|gestes|précautions)|En suivant ces|En adoptant ces|Ainsi,)[^\n]*\s*\Z", "", corps.strip())
     corps = _INTERTITRES_CREUX.sub("", corps)
     return re.sub(r"\n{3,}", "\n\n", corps).strip()
 
