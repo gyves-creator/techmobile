@@ -1,0 +1,33 @@
+{
+  "slug": "android-auto-passe-theme-clair-version-beta-18-3",
+  "titre": "Android Auto passe au thème clair dans la version bêta 18.3",
+  "chapeau": "Google déploie une version bêta d’Android Auto avec un thème clair, un panneau de réglages rapides et un nouveau design. L’accès se fait via Google Play, sans limite de participants, pour les appareils compatibles.",
+  "corps": "## Thème clair et nouveau design en bêta\nGoogle a rendu disponible le thème clair pour Android Auto dans la version bêta 18.3 ou supérieure. Cette mise à jour adopte le style Material 3 Expressive, propose un panneau de réglages rapides accessible depuis la barre d’état, et permet d’afficher Google Maps en plein écran. Le thème clair coexiste avec les modes sombre et automatique ; ce dernier passe automatiquement au sombre lorsque les phares du véhicule sont allumés.\n\n## Fonctionnalités supplémentaires\nLe panneau de réglages rapides donne accès aux commandes de thème, au mode économie d’énergie et au mode « Ne pas déranger ». Il indique également le niveau de signal des deux cartes SIM et le pourcentage de charge du smartphone. La version bêta introduit une onde sonore animée le long de la barre de navigation, sans recouvrir la carte. Certaines fonctions restent en cours de déploiement : prise en charge des voitures sans écran tactile ou avec molette de commande, ajout de widgets, et amélioration du changement automatique de thème selon le lever et le coucher du soleil. Sur certains modèles compatibles, la lecture de vidéos YouTube devient possible lorsque le véhicule est à l’arrêt.\n\n## Comment rejoindre le programme bêta\nLes utilisateurs peuvent s’inscrire directement depuis la page Android Auto sur Google Play en sélectionnant « Become a Tester ».Une fois inscrit, il faut disposer d’Android Auto 18.3 beta ou d’une version ultérieure, de Google Maps 26.41 ou plus, ainsi que de l’application Google en version 17.82 ou supérieure. La version classique d’Android Auto restera inchangée jusqu’à la diffusion générale de la mise à jour.\n\n## Ce que cela change pour l’utilisateur\nLe passage au thème clair améliore la lisibilité en plein jour et offre une personnalisation plus proche des réglages du téléphone. Le panneau de réglages rapides centralise les fonctions essentielles, réduisant le nombre de gestes nécessaires pendant la conduite. Les utilisateurs disposant d’un écran tactile peuvent dès maintenant tester ces nouveautés, tandis que les conducteurs de véhicules non tactiles devront attendre la prochaine version bêta.",
+  "mots_cles": [
+    "Android Auto",
+    "thème clair",
+    "mise à jour bêta",
+    "Google Play",
+    "Material 3"
+  ],
+  "rubrique": "mises-a-jour",
+  "publie_le": "2026-12-13T20:30:47+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Android_Auto_navigasyon.jpg/1280px-Android_Auto_navigasyon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "İmmortalance",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Android_Auto_navigasyon.jpg",
+    "legende": "Android Auto kullanan bir araç ekranındaki navigasyon",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Android Auto navigasyon.jpg"
+  },
+  "sources": [
+    {
+      "media": "Root Nation",
+      "titre": "Android Auto adopte enfin un thème clair : Google ouvre l’accès à la version bêta",
+      "url": "https://root-nation.com/fr/news-fr/it-news-fr/fr-android-auto-redesign-is-rolling-out/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
