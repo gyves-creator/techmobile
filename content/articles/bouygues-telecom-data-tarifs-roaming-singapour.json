@@ -1,0 +1,32 @@
+{
+  "slug": "bouygues-telecom-data-tarifs-roaming-singapour",
+  "titre": "Bouygues Telecom : data et tarifs de roaming à Singapour",
+  "chapeau": "Bouygues Telecom réserve 40 Go de navigation aux forfaits Mega BiG 250 Go, Intégral 250 Go et Intégral+ 400 Go lorsqu’on se rend à Singapour. Les communications émises depuis le pays sont facturées au tarif habituel, avec des options complémentaires pour les gros voyageurs.",
+  "corps": "## Forfaits concernés et data disponible à Singapour\nLes forfaits Mega BiG 250 Go, Intégral 250 Go et Intégral+ 400 Go intègrent 40 Go de data utilisables depuis Singapour. Ces gigaoctets sont décomptés de l’enveloppe mensuelle du forfait, qui comprend déjà 250 Go en France, Europe, DOM et Suisse pour le Mega BiG. Le forfait Petit BiG 2h 1 Go n’offre aucune data à l’étranger.\n\n## Coûts des communications et dépassements\nLes appels et SMS illimités sont valables uniquement entre la France métropolitaine, l’Europe, les DOM et la Suisse. Les appels, SMS et MMS émis depuis Singapour sont facturés selon le barème standard ; les appels entrants sont tarifés 1 €/min, tandis que les SMS reçus restent gratuits. Une fois les 40 Go de data consommés, le débit mobile est facturé 14 €/mois depuis Singapour. Le fair‑use encadre les usages intensifs à l’étranger et peut entraîner une facturation au tarif normal si la consommation dépasse un usage raisonnable.\n\n## Options complémentaires pour les voyageurs\nPour les utilisateurs qui prévoient une consommation importante, une eSIM de voyage peut compléter le forfait. Des applications telles que Saily, Holafly, Nomad ou Maya Mobile proposent des enveloppes de données dédiées à Singapour, généralement activables avant le départ pour environ dix euros. Une carte SIM touristique disponible à l’aéroport de Changi constitue également une alternative économique.",
+  "mots_cles": [
+    "Bouygues Telecom",
+    "forfait",
+    "Singapour",
+    "roaming",
+    "eSIM"
+  ],
+  "rubrique": "forfaits-operateurs",
+  "publie_le": "2026-12-13T21:31:52+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Bouygues_Telecom_Deux-Lions_Tours.jpg/1280px-Bouygues_Telecom_Deux-Lions_Tours.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Guillaume70",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bouygues_Telecom_Deux-Lions_Tours.jpg",
+    "legende": "Locaux de Bouygues Telecom dans le quartier des Deux-Lions, à Tours, construits en 2000.",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "rotek",
+      "titre": "Bouygues Telecom à Singapour : tarifs, data illimitée, réseaux mobiles… on vous explique tout",
+      "url": "https://rotek.fr/bouygues-telecom-singapour-tarifs-data-ilimitee-reseau-mobiles/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

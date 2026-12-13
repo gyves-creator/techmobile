@@ -1,0 +1,32 @@
+{
+  "slug": "ryanair-fuite-donnees-500-000-voyageurs-apres-piratage-apexx",
+  "titre": "Ryanair : fuite de données de 500 000 voyageurs après piratage d’APEXX",
+  "chapeau": "Ryanair a confirmé que les informations personnelles d’environ 500 000 passagers ont été compromises suite à une cyberattaque visant son prestataire de paiement APEXX. Les données divulguées – noms, coordonnées et références de réservation – ouvrent la porte à des escroqueries par phishing.",
+  "corps": "Le 11 décembre, Ryanair a annoncé qu’une attaque informatique sur APEXX, le prestataire chargé du traitement des paiements, avait permis aux hackers d’accéder aux bases de données contenant les noms, adresses e‑mail et références de réservation de près de cinq cent mille voyageurs. La compagnie précise que les numéros de carte bancaire n’ont pas été volés. \n\n## Environ 500 000 voyageurs concernés\n\nAPEXX a déclaré que l’incident était limité à ses propres systèmes et n’avait pas touché les serveurs internes de Ryanair. \"Des spécialistes indépendants de la sécurité ont depuis confirmé que l’incident était contenu\", a indiqué le prestataire. Ryanair a immédiatement suspendu le traitement des paiements via APEXX et a commencé à informer les clients affectés. Le même prestataire signale que Jet2, autre client, a vu les données de 75 000 voyageurs exposées, dont les informations de paiement de 23 d’entre eux.\n\n## Comment se protéger\n\nLes fraudeurs peuvent exploiter les informations récupérées pour envoyer des e‑mails ou SMS imitant Ryanair, demandant le paiement de frais ou la confirmation d’une réservation. En cas de doute, il faut contacter le service client de Ryanair uniquement via les canaux officiels (site web ou application) et ne pas répondre à des messages inattendus. Les SMS suspects peuvent être transférés au 33700. Il est recommandé de signaler les tentatives de phishing sur le site cybermalveillance.gouv.fr et de surveiller les comptes bancaires pour toute activité inhabituelle.",
+  "mots_cles": [
+    "fuite de données",
+    "Ryanair",
+    "APEXX",
+    "phishing",
+    "sécurité mobile"
+  ],
+  "rubrique": "arnaques-securite",
+  "publie_le": "2026-12-13T21:31:55+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Ryanair%2C_EI-DWK%2C_Boeing_737-8AS_%2816237619133%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Anna Zvereva from Tallinn, Estonia",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ryanair,_EI-DWK,_Boeing_737-8AS_(16237619133).jpg",
+    "legende": "Ryanair, EI-DWK, Boeing 737-8AS",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "01net",
+      "titre": "Fuite chez Ryanair : les données de 500 000 voyageurs ont été volées après une cyberattaque",
+      "url": "https://www.01net.com/actualites/fuite-chez-ryanair-les-donnees-de-500-000-voyageurs-ont-ete-volees-apres-une-cyberattaque.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
