@@ -3,15 +3,15 @@
 # ─────────────────────────────────────────────────────────────
 
 site:
-  nom: "Le Fil Mobile"          # nom affiché partout (pages fixes comprises, via {{nom}})
+  nom: "Techmobile"          # nom affiché partout (pages fixes comprises, via {{nom}})
   slogan: "Mises à jour, arnaques, forfaits, téléphones et applis : ce qui change pour vous"
-  titre_accueil: "Le Fil Mobile : mises à jour iOS et Android, arnaques, forfaits et téléphones"
+  titre_accueil: "Techmobile : mises à jour iOS et Android, arnaques, forfaits et téléphones"
   description_accueil: "Mises à jour iOS et Android, arnaques et sécurité, forfaits et opérateurs, sorties et prix des téléphones, applications et vie pratique : l'actualité du mobile vue côté utilisateur, chaque jour."
   domaine: "techmobile.fr"
   langue: "fr"
   fuseau: "Europe/Paris"
   sujet: "le téléphone mobile"   # utilisé dans les textes du pied de page et des pages
-  mention_ia: "Article rédigé par intelligence artificielle à partir des sources citées ci-dessus, selon les règles fixées par la rédaction du Fil Mobile dans sa charte éditoriale. Il ne remplace pas l'assistance de votre opérateur ou du fabricant de votre téléphone."
+  mention_ia: "Article rédigé par intelligence artificielle à partir des sources citées ci-dessus, selon les règles fixées par la rédaction de Techmobile dans sa charte éditoriale. Il ne remplace pas l'assistance de votre opérateur ou du fabricant de votre téléphone."
   afficher_sources: true
   adsense_client: "ca-pub-2944434087067586"
   adsense_emplacements:
@@ -50,7 +50,7 @@ newsletter:                      # désactivée pour le moment (formulaire vide 
   nom: "La semaine mobile"
   liste_brevo: 0
   formulaire: ""
-  expediteur_nom: "Le Fil Mobile"
+  expediteur_nom: "Techmobile"
   expediteur_email: "contact@techmobile.fr"
   nb_articles: 8
 

@@ -1,4 +1,4 @@
-# techmobile.fr : Le Fil Mobile
+# techmobile.fr : Techmobile
 
 Site d'actualité automatique sur le téléphone mobile, vu côté utilisateur (« ce qui change pour vous »), sur le modèle de rtlconso.fr :
 

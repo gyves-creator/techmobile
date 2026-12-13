@@ -608,7 +608,7 @@ def pages_fixes(pages):
     for p in pages:
         for k in ("titre", "chapeau", "description"):
             if p.get(k):
-                p[k] = str(p[k]).replace("{{nom}}", SITE["nom"]).replace("{{domaine}}", DOMAINE).replace("Le Fil Mobile", SITE["nom"])
+                p[k] = str(p[k]).replace("{{nom}}", SITE["nom"]).replace("{{domaine}}", DOMAINE)
         contenu = f'<article class="article statique"><h1>{e(p["titre"])}</h1>'
         if p.get("chapeau"):
             contenu += f'<p class="chapeau">{e(p["chapeau"])}</p>'

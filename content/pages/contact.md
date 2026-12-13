@@ -1,9 +1,9 @@
 ---
 titre: "Contact"
 url: /contact
-description: "Contacter la rédaction du Fil Mobile : signaler une erreur, une arnaque, poser une question ou proposer un sujet."
+description: "Contacter la rédaction de Techmobile : signaler une erreur, une arnaque, poser une question ou proposer un sujet."
 ---
-Vous pouvez écrire à la rédaction du {{nom}} à l'adresse suivante :
+Vous pouvez écrire à la rédaction de {{nom}} à l'adresse suivante :
 
 **{{contact}}**
 

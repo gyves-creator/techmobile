@@ -1,7 +1,7 @@
 ---
 titre: "Charte éditoriale"
 url: /charte-editoriale
-description: "Les règles de travail de la rédaction du Fil Mobile : sources, usage de l'intelligence artificielle, prix et versions, indépendance et corrections."
+description: "Les règles de travail de la rédaction de Techmobile : sources, usage de l'intelligence artificielle, prix et versions, indépendance et corrections."
 ---
 ## Des faits vérifiables
 

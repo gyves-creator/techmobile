@@ -1,7 +1,7 @@
 ---
 titre: "Qui sommes-nous ?"
 url: /a-propos
-description: "Le Fil Mobile est un site d'information indépendant sur le téléphone mobile, vu côté utilisateur : mises à jour, arnaques, forfaits, téléphones et applications."
+description: "Techmobile est un site d'information indépendant sur le téléphone mobile, vu côté utilisateur : mises à jour, arnaques, forfaits, téléphones et applications."
 chapeau: "{{nom}} est un site d'information indépendant consacré au téléphone mobile, vu côté utilisateur. Notre question, pour chaque information : qu'est-ce que cela change pour vous ?"
 ---
 ## Ce que nous publions
