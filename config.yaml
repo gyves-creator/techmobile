@@ -17,7 +17,7 @@ site:
   adsense_emplacements:
     article_haut: ""
     article_bas: ""
-  ga4: "GTM-TJN5454Q"            # balise Google (Analytics) : GTM-… ou G-…
+  ga4: "G-4QGS9E8HQW"            # Google Analytics, flux techmobile.fr (GTM-… accepté aussi)
   contact: "contact@techmobile.fr"
   directeur_publication: "Françis Gaubert"
   url_mentions: "/mentions-legales"
