@@ -1,0 +1,32 @@
+{
+  "slug": "vulnerabilite-hotd0g-faille-zero-day-expose-donnees-ios-depuis-version",
+  "titre": "Vulnérabilité Hotd0g : une faille zero‑day expose les données iOS depuis la version 15",
+  "chapeau": "Un chercheur en sécurité a publié les détails d’une faille zero‑day baptisée Hotd0g, capable de faire sortir une application de la sandbox d’iOS. La faille toucherait toutes les versions d’iOS 15 à la Release Candidate d’iOS 27.3, dont la version finale est attendue aujourd’hui.",
+  "corps": "## Hotd0g, une brèche qui franchit la sandbox iOS\nLa faille, nommée Hotd0g, combine deux vulnérabilités dans les composants système liés aux applications Raccourcis et Photos. Elle permettrait à une application malveillante d’accéder aux fichiers stockés par d’autres applications, aux photos, vidéos et à une partie du dossier Bibliothèque de l’utilisateur, sans nécessiter de jailbreak. Le trousseau d’accès, les réglages de confidentialité et les données de santé restent toutefois inaccessibles, selon le chercheur.\n\n## Portée de la vulnérabilité\nSelon les informations publiées, Hotd0g fonctionnerait sur toutes les versions d’iOS depuis la version 15, jusqu’à la Release Candidate d’iOS 27.3. La version finale d’iOS 27.3 est prévue pour être disponible le jour même de la publication de cet article.\n\n## Réaction d’Apple et mise en garde pour les utilisateurs\nLe chercheur, connu sous le pseudonyme lostfnm, affirme avoir signalé la faille à Apple le 24 juillet, soit près de cinq mois auparavant, sans obtenir de réponse ni de correctif. Face à l’absence de mise à jour, il a rendu public le code d’exploitation sur GitHub. Les utilisateurs sont donc exposés tant que le correctif n’est pas déployé.\n\n## Que faire concrètement ?\n- Installer la prochaine mise à jour iOS dès qu’elle sera disponible ; le correctif sera intégré dans la version finale d’iOS 27.3.\n- Limiter l’installation d’applications provenant de sources non officielles et vérifier les autorisations demandées.\n- En cas de réception de SMS ou d’e‑mail suspect proposant une mise à jour ou un outil de « déblocage », ne pas cliquer et les transmettre au 33700 ou les signaler sur cybermalveillance.gouv.fr.\n- Surveiller les paramètres de confidentialité et révoquer les accès inutiles aux photos ou à la photothèque via les réglages iOS.\n\nCette divulgation rappelle l’importance de mettre à jour régulièrement son smartphone et de rester vigilant face aux applications qui demandent des permissions excessives.",
+  "mots_cles": [
+    "iOS",
+    "faille zero‑day",
+    "sécurité mobile",
+    "mise à jour",
+    "sandbox"
+  ],
+  "rubrique": "arnaques-securite",
+  "publie_le": "2026-12-14T06:08:48+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Aerial_view_of_Apple_Park_dllu.jpg/1280px-Aerial_view_of_Apple_Park_dllu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Daniel L. Lu (user:dllu)",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Apple_Park_dllu.jpg",
+    "legende": "Aerial view of Apple Park , the corporate headquarters of Apple Inc. , located in Cupertino , California . The roof is covered in solar panels with an output of 17 MW p , making it one of the biggest ",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "iGeneration",
+      "titre": "Agacé par la lenteur d’Apple, un chercheur dévoile une faille zero-day dans iOS",
+      "url": "https://www.igen.fr/ios/2026/12/agace-par-la-lenteur-dapple-un-chercheur-devoile-une-faille-zero-day-dans-ios-159807"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

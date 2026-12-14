@@ -1,0 +1,32 @@
+{
+  "slug": "ios-27-3-disponible-nouvelles-fonctions-iphone-duo",
+  "titre": "iOS 27.3 disponible : nouvelles fonctions pour l’iPhone Duo",
+  "chapeau": "La mise à jour iOS 27.3 est proposée aux possesseurs d’iPhone Duo. Elle ajoute quatre fonctions pratiques, dont un déverrouillage facial et un mode une main.",
+  "corps": "Apple a publié iOS 27.3, la première version de la branche 27 à être compatible avec l’iPhone Duo, le premier smartphone pliable de la marque. La mise à jour est téléchargeable depuis **Réglages > Général > Mise à jour logicielle**.\n\n## Déverrouillage facial via la caméra du couvercle\nL’iPhone Duo ne dispose pas de Face ID ; il utilise traditionnellement le Touch ID intégré au bouton latéral. iOS 27.3 introduit une option de **déverrouillage facial** qui exploite la caméra frontale du petit écran extérieur. Pour l’activer, il faut ouvrir **Réglages > Touch ID et code d’accès** puis basculer la fonction « Déverrouiller avec la caméra frontale ». L’utilisateur place son visage dans le cadre et tourne la tête dans les quatre directions proposées. Le téléphone se déverrouille ensuite dès que le visage est reconnu. Apple précise que cette méthode n’est pas aussi sécurisée que le Face ID présent sur d’autres modèles, il reste donc recommandé de confirmer l’accès avec le code ou le Touch ID si nécessaire.\n\n## Mode une main et améliorations audio\nParmi les quatre ajouts, iOS 27.3 propose également un **mode une main** qui facilite l’accès aux commandes lorsqu’on tient le téléphone plié. Le détail de l’activation n’est pas précisé, mais l’option apparaît dans les réglages du système.\n\nEn outre, la mise à jour conserve les améliorations introduites avec iOS 27 : un **égaliseur personnalisable pour les AirPods**, une **version améliorée de Siri** et la possibilité de créer des raccourcis en décrivant simplement l’action en anglais simple. Ces fonctions sont disponibles sur tous les iPhone, y compris le Duo, et ne requièrent aucune manipulation supplémentaire.\n\nLes utilisateurs du Duo sont invités à installer iOS 27.3 dès que possible afin de profiter de ces nouvelles interactions et de bénéficier des optimisations de performances et de stabilité annoncées par Apple.",
+  "mots_cles": [
+    "iOS 27.3",
+    "iPhone Duo",
+    "déverrouillage facial",
+    "mise à jour",
+    "Apple"
+  ],
+  "rubrique": "mises-a-jour",
+  "publie_le": "2026-12-14T06:08:45+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Aerial_view_of_Apple_Park_dllu.jpg/1280px-Aerial_view_of_Apple_Park_dllu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Daniel L. Lu (user:dllu)",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Apple_Park_dllu.jpg",
+    "legende": "Aerial view of Apple Park , the corporate headquarters of Apple Inc. , located in Cupertino , California . The roof is covered in solar panels with an output of 17 MW p , making it one of the biggest ",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "Indigo Buzz",
+      "titre": "iOS 27.3 apporte quatre nouvelles fonctionnalités pratiques à l’iPhone Duo d’Apple",
+      "url": "https://indigobuzz.fr/2026/12/ios-27-3-apporte-quatre-nouvelles-fonctionnalites-pratiques-a-liphone-duo-dapple.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
