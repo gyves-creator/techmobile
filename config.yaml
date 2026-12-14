@@ -17,7 +17,7 @@ site:
   adsense_emplacements:
     article_haut: ""
     article_bas: ""
-  ga4: ""                        # À COMPLÉTER : nouvel identifiant Google Analytics (G-XXXXXXXXXX)
+  ga4: "GTM-TJN5454Q"            # balise Google (Analytics) : GTM-… ou G-…
   contact: "contact@techmobile.fr"
   directeur_publication: "Françis Gaubert"
   url_mentions: "/mentions-legales"

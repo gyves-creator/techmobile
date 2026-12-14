@@ -142,7 +142,12 @@ def tete_pub():
     if SITE.get("adsense_client"):
         s += (f'<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client='
               f'{e(SITE["adsense_client"])}" crossorigin="anonymous"></script>\n')
-    if SITE.get("ga4"):
+    if str(SITE.get("ga4", "")).startswith("GTM-"):
+        # balise Google « conteneur » fournie par Analytics (code recommandé par Google, tel quel)
+        s += (f'<script async src="https://www.googletagmanager.com/gtm.js?id={e(SITE["ga4"])}"></script>'
+              f"<script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments)}}"
+              f"gtag('js',new Date());</script>\n")
+    elif SITE.get("ga4"):
         s += (f'<script async src="https://www.googletagmanager.com/gtag/js?id={e(SITE["ga4"])}"></script>'
               f"<script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments)}}"
               f"gtag('js',new Date());gtag('config','{e(SITE['ga4'])}');</script>\n")
