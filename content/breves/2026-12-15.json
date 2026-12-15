@@ -26,5 +26,46 @@
     "titres_sources": [
       "Forfait mobile à petit prix : voici l’offre qui fait sensation en décembre 2026"
     ]
+  },
+  {
+    "titre": "Apple déploie iOS 27.3 et iPadOS 27.3, 137 failles corrigées",
+    "texte": "Apple a publié iOS 27.3 et iPadOS 27.3, comblant 137 vulnérabilités sur iPhone et iPad. La mise à jour est recommandée sans délai.",
+    "rubrique": "mises-a-jour",
+    "publie_le": "2026-12-15T14:08:42+00:00",
+    "titres_sources": [
+      "Installez vite iOS 27.3 sur votre iPhone : Apple corrige 137 failles de sécurité",
+      "Apple corrige des centaines de failles de sécurité sur l’iPhone et le Mac",
+      "iOS 27.3 corrige plus de 125 failles de sécurité sur les iPhones, soit la plus longue liste de corrections de bugs jamais enregistrée.",
+      "Installez vite iOS 27.3 sur votre iPhone : Apple corrige 137 failles de sécurité"
+    ]
+  },
+  {
+    "titre": "Box Android TV MECOOL mise à jour suite à malware détecté",
+    "texte": "Une mise à jour logicielle a été diffusée pour les box Android TV MECOOL après la découverte d’un réseau de plus de 1,3 million de décodeurs infectés. Elle vise à éliminer les logiciels malveillants détectés.",
+    "rubrique": "mises-a-jour",
+    "publie_le": "2026-12-15T14:08:42+00:00",
+    "titres_sources": [
+      "Box Android TV MECOOL : une mise à jour après la découverte de logiciels malveillants",
+      "Box Android TV MECOOL : une mise à jour après la découverte de logiciels malveillants"
+    ]
+  },
+  {
+    "titre": "iOS 27.3 introduit Face Unlock et nouvelles fonctions",
+    "texte": "Apple a déployé iOS 27.3, iPadOS 27.3 et macOS 27.3, ajoutant le déverrouillage facial sur iPhone Duo, des améliorations Health, StandBy et des onglets verticaux dans Safari.",
+    "rubrique": "mises-a-jour",
+    "publie_le": "2026-12-15T14:08:42+00:00",
+    "titres_sources": [
+      "Apple lance iOS 27.3 avec Face Unlock",
+      "Face Unlock, nouvelles fonctions de StandBy et IA : Apple déploie une mise à jour majeure d’iOS 27.3 et de macOS 27.3"
+    ]
+  },
+  {
+    "titre": "Fin du support logiciel pour certains Samsung en 2027",
+    "texte": "Les modèles Samsung concernés verront leurs mises à jour officielles s’arrêter en 2027, marquant la fin du support logiciel pour ces appareils Android.",
+    "rubrique": "mises-a-jour",
+    "publie_le": "2026-12-15T14:08:42+00:00",
+    "titres_sources": [
+      "Ces téléphones Samsung perdront le support logiciel en 2027"
+    ]
   }
 ]
