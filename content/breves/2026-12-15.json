@@ -106,5 +106,15 @@
     "titres_sources": [
       "Paiement mobile : les clients d'AXA Banque peuvent désormais utiliser Wero"
     ]
+  },
+  {
+    "titre": "WhatsApp beta Android montre motif des appels inconnus",
+    "texte": "La version bêta Android de WhatsApp indique le motif d’un appel provenant d’un numéro inconnu avant la prise en charge. La fonction de filtrage demande à l’appelant de justifier son appel et affiche sa réponse à l’écran.",
+    "rubrique": "applis-vie-pratique",
+    "publie_le": "2026-12-15T15:38:58+00:00",
+    "titres_sources": [
+      "Appels inconnus sur WhatsApp : la bêta Android affiche leur motif avant que vous décrochiez",
+      "Appels inconnus sur WhatsApp : la bêta Android affiche leur motif avant que vous décrochiez"
+    ]
   }
 ]
