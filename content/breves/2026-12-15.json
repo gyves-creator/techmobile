@@ -67,5 +67,24 @@
     "titres_sources": [
       "Ces téléphones Samsung perdront le support logiciel en 2027"
     ]
+  },
+  {
+    "titre": "Apple envisagerait iOS 28 avec multitâche complet pour grands iPhone",
+    "texte": "Apple préparerait une refonte totale du multitâche avec iOS 28, prévue pour 2027, afin d’exploiter la taille accrue des écrans des iPhone Duo et modèles futurs. Cette mise à jour viserait à libérer le potentiel multitâche des appareils aux grands formats.",
+    "rubrique": "mises-a-jour",
+    "publie_le": "2026-12-15T14:39:50+00:00",
+    "titres_sources": [
+      "iOS 28 : Apple prépare enfin un vrai multitâche pour les grands iPhone",
+      "iOS 28 : Apple prépare enfin un vrai multitâche pour les grands iPhone"
+    ]
+  },
+  {
+    "titre": "Samsung publierait la 3ᵉ bêta One UI 9.5 pour Galaxy S26",
+    "texte": "Samsung publierait une troisième version bêta de One UI 9.5, réservée aux appareils Galaxy S26. Elle serait disponible en Inde, en Allemagne, en Corée du Sud et au Royaume-Uni.",
+    "rubrique": "mises-a-jour",
+    "publie_le": "2026-12-15T14:39:50+00:00",
+    "titres_sources": [
+      "Une nouvelle bêta de One UI 9.5 est disponible, mais toujours uniquement pour la gamme Galaxy S26 (liste complète des changements)"
+    ]
   }
 ]
