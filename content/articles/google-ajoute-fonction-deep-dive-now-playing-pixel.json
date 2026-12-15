@@ -1,0 +1,32 @@
+{
+  "slug": "google-ajoute-fonction-deep-dive-now-playing-pixel",
+  "titre": "Google ajoute la fonction Deep Dive à Now Playing sur les Pixel",
+  "chapeau": "Google prépare une mise à jour majeure de son service de reconnaissance musicale Now Playing, désormais enrichi d’une fonction nommée Deep Dive. Cette nouveauté, déjà présente dans la version 2026.12.10.1041023940.0‑release, transforme l’identification d’un titre en un véritable guide musical.",
+  "corps": "## Now Playing, le service de reconnaissance musicale sur Pixel\nNow Playing est intégré aux smartphones Pixel et permet d’identifier automatiquement les morceaux qui s’entendent autour de l’appareil. Depuis le début de l’année, l’application fonctionne en mode autonome et conserve un historique des écoutes, ce qui facilite la consultation ultérieure des titres reconnus.\n\n## Deep Dive : un guide musical intégré\nDans la version 2026.12.10.1041023940.0‑release, Google a introduit une fonction interne appelée Deep Dive. Elle enrichit l’affichage standard de Now Playing en proposant des informations détaillées sur le morceau, comme des références, des statistiques personnelles et des données de l’artiste, sans devoir ouvrir un navigateur. Le contenu affiché varie selon la notoriété de l’artiste ; certaines sections peuvent être absentes pour les artistes moins connus.\n\n## Accès à la page Deep Dive\nLa page Deep Dive peut être ouverte de plusieurs façons depuis l’application Now Playing. Les utilisateurs de smartphones Pixel qui disposent de la version citée pourront ainsi accéder directement aux informations complémentaires dès la reconnaissance d’un titre. Google n’a pas encore communiqué de date officielle de déploiement général ni de procédure précise d’activation.\n\n## Ce que l’utilisateur doit savoir\nSi votre téléphone Pixel reçoit la mise à jour mentionnée, vous verrez apparaître l’option Deep Dive dans l’interface de Now Playing. Aucun réglage supplémentaire n’est requis ; il suffit d’ouvrir l’application et de sélectionner le morceau identifié pour consulter la page dédiée. En l’absence d’annonce officielle, il est recommandé de vérifier régulièrement la disponibilité de la mise à jour dans les paramètres du téléphone (Paramètres → Système → Mise à jour du système).",
+  "mots_cles": [
+    "Now Playing",
+    "Deep Dive",
+    "Pixel",
+    "mise à jour",
+    "reconnaissance musicale"
+  ],
+  "rubrique": "applis-vie-pratique",
+  "publie_le": "2026-12-15T06:08:51+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Googleplex_HQ_%28cropped%29.jpg/1280px-Googleplex_HQ_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Asoundd",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Googleplex_HQ_(cropped).jpg",
+    "legende": "Googleplex Headquarters, Mountain View, US",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "Root Nation",
+      "titre": "Une nouvelle apparence et des fonctionnalités étendues : Google remanie la fonction maison Now Playing sur les Pixel",
+      "url": "https://root-nation.com/fr/news-fr/it-news-fr/fr-google-is-giving-pixel-s-now-playing-a-major-upgrade/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

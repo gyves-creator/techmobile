@@ -1,0 +1,32 @@
+{
+  "slug": "ios-27-3-sante-repensee-siri-renforce-limites-usage-liees-icloud",
+  "titre": "iOS 27.3 : Santé repensée, Siri renforcé et limites d’usage liées à iCloud+",
+  "chapeau": "Apple a déployé la version iOS 27.3, qui transforme l’application Santé et étend les capacités d’IA de Siri. La mise à jour introduit aussi des plafonds quotidiens d’utilisation pour les fonctions d’Apple Intelligence, conditionnés par l’abonnement iCloud+.",
+  "corps": "## iOS 27.3 disponible pour les iPhone 15 Pro, iPhone 16 et modèles ultérieurs\nApple a rendu la mise à jour iOS 27.3 et iPadOS 27.3 téléchargeable dès le 14 décembre 2026. Elle s’installe via **Réglages > Général > Mise à jour logicielle** sur les iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16 et les générations suivantes, ainsi que sur les iPad compatibles.\n\n## Santé refondue et nouvelles limites d’IA\nL’application Santé a été entièrement réorganisée. Un onglet « Données quotidiennes » regroupe le suivi cardiaque, le sommeil, la forme physique et les signes vitaux, tandis que l’onglet « Longévité » analyse les habitudes sur le long terme et propose un indicateur « Âge en bonne santé ». La fonction d’évaluation du mouvement utilise la caméra du téléphone, et toutes les informations restent traitées localement, sans transmission vers le cloud.\n\nParallèlement, Apple impose des plafonds d’utilisation quotidienne aux fonctions d’Apple Intelligence et à Siri. Ces limites sont liées aux forfaits iCloud+, les abonnés bénéficiant d’une marge plus large dans certains pays.\n\n## Siri plus puissant et multilingue\nSur les iPhone 16 et les modèles ultérieurs, ainsi que sur les iPhone 15 Pro et Pro Max, Siri peut désormais interroger jusqu’à 1 000 e‑mails, SMS, photos et fichiers en une seule commande, puis réaliser des actions rapides comme déplacer, partager ou étiqueter les éléments. Il comprend mieux le contexte personnel dans les applications Santé et Forme et peut piloter plusieurs appareils connectés simultanément.\n\nApple ajoute la prise en charge de quatre nouvelles langues : le chinois traditionnel, le vietnamien, le turc et le norvégien.\n\n## Fonctionnalités exclusives aux iPhone Duo et iPad\nLes appareils dotés de la puce Duo ou les iPad profitent d’un affichage vertical des onglets dans Safari, d’un mode sombre automatique pour les sites web, de la fonction « Selfie Sing » dans Apple Music et de nouvelles interfaces personnalisées pour l’écran de veille.\n\n**À faire** : ouvrez les Réglages, choisissez Général, puis Mise à jour logicielle pour installer iOS 27.3. Vérifiez que votre abonnement iCloud+ est actif si vous souhaitez exploiter pleinement les nouvelles capacités d’IA.",
+  "mots_cles": [
+    "iOS 27.3",
+    "application Santé",
+    "Siri",
+    "iCloud+",
+    "mise à jour"
+  ],
+  "rubrique": "mises-a-jour",
+  "publie_le": "2026-12-15T06:08:46+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Aerial_view_of_Apple_Park_dllu.jpg/1280px-Aerial_view_of_Apple_Park_dllu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Daniel L. Lu (user:dllu)",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Apple_Park_dllu.jpg",
+    "legende": "Aerial view of Apple Park , the corporate headquarters of Apple Inc. , located in Cupertino , California . The roof is covered in solar panels with an output of 17 MW p , making it one of the biggest ",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "iPhone Islam",
+      "titre": "Apple publie la mise à jour iOS 27.3 avec une application Santé entièrement repensée et des limites concernant l'utilisation de l'IA de Siri.",
+      "url": "https://iphoneislam.com/fr/2026/12/apple-releases-ios-27-3-redesigned-health-siri-ai-limits/175242"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
