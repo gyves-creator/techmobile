@@ -1,0 +1,33 @@
+{
+  "slug": "fin-2g-metropole-quels-impacts-abonnes",
+  "titre": "Fin de la 2G en métropole : quels impacts pour les abonnés",
+  "chapeau": "Le 15 décembre 2026, SFR et Bouygues Telecom arrêtent définitivement leur réseau 2G, suivant Orange qui l’a déjà fait le 20 octobre. Les utilisateurs de téléphones, alarmes ou ascenseurs encore dépendants de cette technologie doivent vérifier la compatibilité de leurs équipements.",
+  "corps": "## Coupure simultanée de SFR et Bouygues Telecom\nLe mardi 15 décembre, les deux opérateurs majeurs en France métropolitaine ont mis fin à la 2G, après qu’Orange l’ait désactivée le 20 octobre. Free Mobile, qui ne possède pas de réseau 2G propre, a suivi le calendrier de son partenaire. En outre, l’Arcep indique qu’un opérateur maintiendra la 2G à Mayotte, tandis qu’Orange prévoit de la couper d’ici le 31 décembre.\n\n## Pourquoi les réseaux sont supprimés\nBouygues Telecom justifie la décision par la libération de fréquences au profit de la 4G et de la 5G. Orange réaffecte les 5 MHz de la 2G à ces deux réseaux. SFR souligne que la 2G et la 3G représentent près de 30 % de la consommation électrique des réseaux mobiles et que la 2G offre des protections jugées insuffisantes face à la fraude et à l’interception.\n\n## Qui est encore concerné\nL’Arcep comptait 1,7 million de cartes SIM compatibles uniquement avec la 2G à fin juin 2026, soit une baisse de 41,4 % sur un an. Cela représente un peu plus d’un million de téléphones ou tablettes et environ 620 000 équipements industriels. Parmi les équipements, la Fédération des ascenseurs indique que 230 000 ascenseurs utilisaient encore la 2G en juin 2025, et Somfy signale que plusieurs centrales d’alarmes domestiques vendues jusqu’en 2022 fonctionnent encore sur cette bande.\n\n## Que faire pour rester connecté\nLes opérateurs conseillent de vérifier l’icône réseau : si elle n’affiche que « 2G », « E », « EDGE » ou « GSM », l’appareil ne supporte que la 2G. Dans ce cas, il faut un modèle compatible 4G ou 5G, et parfois une nouvelle carte SIM. Les smartphones 4G compatibles VoLTE ou 5G ne sont pas affectés. Les usagers peuvent consulter la page d’assistance de leur opérateur ou la vidéo d’Orange résumant les démarches à suivre.",
+  "mots_cles": [
+    "2G",
+    "coupure réseau",
+    "compatibilité mobile",
+    "ascenseurs",
+    "alarme domestique"
+  ],
+  "rubrique": "forfaits-operateurs",
+  "publie_le": "2026-12-16T06:09:00+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Branch_of_the_SFR_in_Petrozavodsk_2024.jpg/1280px-Branch_of_the_SFR_in_Petrozavodsk_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "AKA MBG",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Branch_of_the_SFR_in_Petrozavodsk_2024.jpg",
+    "legende": "Branch of the SFR (Pension and Social Insurance Fund of the Russian Federation) in Petrozavodsk on Chapaeva Street.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Branch of the SFR in Petrozavodsk 2024.jpg"
+  },
+  "sources": [
+    {
+      "media": "EcranMobile.fr",
+      "titre": "La 2G s’éteint définitivement en France métropolitaine : ce qui change",
+      "url": "https://www.ecranmobile.fr/actu/i/99015033/fin-de-la-2g-france-metropolitaine-15-decembre"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

@@ -1,0 +1,33 @@
+{
+  "slug": "mise-jour-securite-box-android-tv-mecool-apres-botnet-1-3-million",
+  "titre": "Mise à jour de sécurité pour les box Android TV MECOOL après un botnet de 1,3 million d’appareils",
+  "chapeau": "MECOOL publie de nouveaux firmwares pour six de ses box Android TV afin de neutraliser le botnet XCPE qui avait infecté plus d’un million de décodeurs. L’installation efface les applications et les données personnelles, et peut affecter la connexion Wi‑Fi d’un modèle.",
+  "corps": "## Mise à jour disponible pour les box MECOOL\nLe 20 novembre 2026, le fabricant a annoncé la diffusion de nouvelles versions logicielles pour six références de ses lecteurs multimédias Android TV. La mise à jour, rendue disponible dès la mi‑novembre, vise à corriger la porte dérobée qui permettait à des tiers d’exploiter les appareils à l’insu des utilisateurs. Google a identifié ce dispositif dans le cadre de l’enquête sur le botnet XCPE, qui regroupait plus de 1,3 million de décodeurs compromis, dont plusieurs modèles de la gamme MECOOL.\n\nL’installation du firmware entraîne la suppression de toutes les applications installées et des données personnelles stockées sur la box. De plus, le constructeur signale un risque de dysfonctionnement du Wi‑Fi sur l’un des modèles concernés.Les utilisateurs doivent donc sauvegarder leurs paramètres et contenus avant de procéder.\n\n## Comment installer la mise à jour\nSur Android TV, il faut ouvrir **Paramètres > À propos de > Mise à jour du système** et lancer la recherche de mise à jour. Si la version apparaît, il suffit de confirmer le téléchargement. La procédure supprime les données, il est donc recommandé de noter les identifiants de connexion aux services de streaming et de réinstaller les applications après le redémarrage.\n\n## Pourquoi cette intervention était nécessaire\nLe groupe Google Threat Intelligence a découvert que les appareils infectés servaient à diffuser de la publicité frauduleuse, à relayer du trafic Internet et à propager d’autres logiciels malveillants. L’infrastructure principale du botnet a été démantelée à la fin du mois d’octobre 2026, mais les décodeurs déjà sur le terrain restaient vulnérables. La mise à jour de MECOOL constitue la réponse officielle du fabricant pour éliminer la porte dérobée et sécuriser les réseaux domestiques.",
+  "mots_cles": [
+    "Android TV",
+    "mise à jour",
+    "sécurité",
+    "botnet",
+    "MECOOL"
+  ],
+  "rubrique": "mises-a-jour",
+  "publie_le": "2026-12-16T06:09:38+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Smartphone_lock_screen_enter_PIN.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Mykhal",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Smartphone_lock_screen_enter_PIN.jpg",
+    "legende": "Android smartphone lock screen enter PIN dialog photo",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Smartphone lock screen enter PIN.jpg"
+  },
+  "sources": [
+    {
+      "media": "Planet Sans fil",
+      "titre": "Box Android TV MECOOL : une mise à jour après la découverte de logiciels malveillants",
+      "url": "https://www.planet-sansfil.com/wi-fi/box-android-tv-mecool-mise-a-jour-logiciels-malveillants/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
