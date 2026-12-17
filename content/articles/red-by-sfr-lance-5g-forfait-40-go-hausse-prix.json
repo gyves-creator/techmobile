@@ -1,0 +1,33 @@
+{
+  "slug": "red-by-sfr-lance-5g-forfait-40-go-hausse-prix",
+  "titre": "RED by SFR lance la 5G sur son forfait 40 Go sans hausse de prix",
+  "chapeau": "Le forfait mobile 40 Go de RED by SFR passe à la 5G tout en restant à 9,99 €/mois. Les abonnés peuvent garder leur numéro grâce au code RIO 3179 et souscrire à une option internationale si besoin.",
+  "corps": "## Le forfait 40 Go passe à la 5G sans hausse tarifaire\nRED by SFR a annoncé que son offre sans engagement de 40 Go passe désormais sur le réseau 5G. Le prix mensuel reste fixé à 9,99 €, ce qui signifie que l’accès à la nouvelle technologie ne génère aucun supplément. L’enveloppe de données de 40 Go s’applique toujours à la France métropolitaine et inclut 15 Go utilisables dans l’Union européenne et les DOM. Les communications – appels, SMS et MMS – restent illimitées vers la France, l’UE et les DOM, ainsi que vers les DOM hors Mayotte depuis la métropole.\n\nPour profiter de la 5G, l’abonné doit disposer d’un smartphone compatible et se trouver dans une zone couverte par le réseau SFR. Aucun changement n’est apporté au volume de données ; seul le mode d’accès au réseau évolue.\n\n## Option internationale et portabilité du numéro\nUne option supplémentaire, facturée 5 €/mois, porte le forfait à 14,99 € tout compris. Elle augmente l’enveloppe à 50 Go dans l’UE et les DOM, dont 20 Go utilisables depuis la Suisse, l’Andorre, les États‑Unis et le Canada, tout en conservant les communications illimitées depuis ces destinations.\n\nLes nouveaux clients peuvent conserver leur numéro en suivant la procédure de portabilité. Il suffit de composer le 3179 depuis la ligne à transférer pour obtenir gratuitement le code RIO, puis de le saisir lors de la souscription chez RED by SFR. L’opérateur se charge du transfert et de la résiliation de l’ancien abonnement, aucune démarche de résiliation préalable n’est requise.\n\nEn résumé, l’offre 40 Go de RED by SFR s’enrichit d’un accès 5G sans coût additionnel, propose une option internationale à 5 €/mois et maintient la possibilité de garder son numéro grâce au code RIO 3179.",
+  "mots_cles": [
+    "forfait mobile",
+    "5G",
+    "RED by SFR",
+    "RIO",
+    "portabilité"
+  ],
+  "rubrique": "forfaits-operateurs",
+  "publie_le": "2026-12-17T06:08:49+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Cell_Tower_Ciudad_del_Carmen2020.jpg/1280px-Cell_Tower_Ciudad_del_Carmen2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Cvmontuy",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cell_Tower_Ciudad_del_Carmen2020.jpg",
+    "legende": "Cellular comunication tower 2020, Ciudad del Carmen, Campeche, Mexico",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Cell Tower Ciudad del Carmen2020.jpg"
+  },
+  "sources": [
+    {
+      "media": "touslesforfaits",
+      "titre": "Nouveau : le forfait mobile 40 Go RED by SFR propose la 5G, sans augmentation de prix !",
+      "url": "https://www.touslesforfaits.fr/actualites/forfait-mobile/62952-nouveau-forfait-mobile-40-red-by-sfr-propose-5g-sans-augmentation"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

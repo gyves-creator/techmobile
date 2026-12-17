@@ -1,0 +1,31 @@
+{
+  "slug": "ios-27-3-gym-strength-fitness-nouvelles-limites-ia-icloud",
+  "titre": "iOS 27.3 : Gym Strength dans Fitness+ et nouvelles limites d’IA pour iCloud+",
+  "chapeau": "Apple a déployé la version finale iOS 27.3 lundi soir. Elle enrichit Fitness+, iCloud+ et Apple News+ avec des fonctions réservées aux abonnés Apple One Premium.",
+  "corps": "## Gym Strength ajouté à Fitness+\n\nAvec iOS 27.3, le service Fitness+ propose désormais le programme « Gym Strength ». Il guide les utilisateurs dans des séances de musculation, propose des vidéos de démonstration et enregistre les performances. L’application synchronise les données avec l’Apple Watch, ce qui permet de suivre les progrès directement depuis le poignet. Cette nouveauté complète les entraînements déjà disponibles dans Fitness+, qui ne proposaient jusqu’ici que des cours cardio‑ou‑yoga.\n\n## iCloud+ : plafonds d’utilisation plus élevés pour l’IA\n\nLes abonnés disposant d’au moins 200 Go d’iCloud+ voient leurs quotas d’utilisation d’Apple Intelligence augmentés. Les formules de 2 To, 6 To et 12 To bénéficient respectivement de limites cinq, dix et vingt fois supérieures à la référence. Les comptes de 50 Go ne sont pas concernés. En outre, le modèle « Cloud Pro » devient accessible dans l’application Raccourcis pour les utilisateurs de 200 Go ou plus, leur offrant des automatisations plus puissantes.\n\n## Apple News+ : jeux étendus hors de France\n\nApple News+ intègre de nouveaux jeux quotidiens dans trois marchés : l’Australie, le Royaume‑Uni et le Canada francophone. Les catalogues varient selon les pays. En France, le service reste indisponible, même pour les abonnés Apple One Premium, et les lecteurs ne peuvent pas profiter de cette extension.\n\n## Installer iOS 27.3\n\nPour profiter de ces nouveautés, ouvrez **Réglages > Général > Mise à jour logicielle** et lancez le téléchargement. La mise à jour s’installe automatiquement une fois le téléchargement terminé.",
+  "mots_cles": [
+    "iOS 27.3",
+    "Fitness+",
+    "iCloud+",
+    "Apple News+"
+  ],
+  "rubrique": "mises-a-jour",
+  "publie_le": "2026-12-17T06:08:43+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Aerial_view_of_Apple_Park_dllu.jpg/1280px-Aerial_view_of_Apple_Park_dllu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Daniel L. Lu (user:dllu)",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Apple_Park_dllu.jpg",
+    "legende": "Aerial view of Apple Park , the corporate headquarters of Apple Inc. , located in Cupertino , California . The roof is covered in solar panels with an output of 17 MW p , making it one of the biggest ",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "iPhoneSoft",
+      "titre": "iOS 27.3 renforce Apple One Premium avec de nouvelles fonctions pour Fitness+, iCloud+ et New+",
+      "url": "https://iphonesoft.fr/2026/12/16/ios-27-3-renforce-apple-one-premium-nouvelles-fonctions-fitness-icloud-new"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
