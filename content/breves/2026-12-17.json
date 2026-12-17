@@ -1,0 +1,21 @@
+[
+  {
+    "titre": "Nouveau plafond roaming €1/Go dès 1er janvier 2027, exigences 9,99 €",
+    "texte": "À compter du 1 janvier 2027, le plafond du roaming gros volume passerait à 1 € le gigaoctet, imposant aux forfaits à 9,99 € d’offrir au moins 16,65 Go en Europe. RED proposerait 15 Go, tandis que La Poste Mobile offrirait 17 Go à 10,99 €.",
+    "rubrique": "forfaits-operateurs",
+    "publie_le": "2026-12-17T08:38:36+00:00",
+    "titres_sources": [
+      "16,65 Go minimum en Europe pour un forfait à 9,99 € au 1er janvier 2027, RED n'en donne que 15",
+      "16,65 Go minimum en Europe pour un forfait à 9,99 € au 1er janvier 2027, RED n'en donne que 15"
+    ]
+  },
+  {
+    "titre": "Faille zero‑day Hotd0g expose données d’apps iOS",
+    "texte": "Une faille zero‑day baptisée Hotd0g permettrait à une application iPhone d’accéder aux données d’autres applications, révélant une faiblesse du système de protection d’iOS. La vulnérabilité aurait été publiée par un chercheur.",
+    "rubrique": "arnaques-securite",
+    "publie_le": "2026-12-17T08:38:36+00:00",
+    "titres_sources": [
+      "Hotd0g : une faille zero-day permet à une app iPhone d’accéder aux données d'autres apps"
+    ]
+  }
+]
