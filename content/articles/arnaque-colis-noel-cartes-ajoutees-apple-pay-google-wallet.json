@@ -1,0 +1,33 @@
+{
+  "slug": "arnaque-colis-noel-cartes-ajoutees-apple-pay-google-wallet",
+  "titre": "Arnaque aux colis de Noël : cartes ajoutées à Apple Pay ou Google Wallet",
+  "chapeau": "Un faux SMS annonçant un colis bloqué incite les victimes à saisir leurs coordonnées bancaires sur un site frauduleux, puis un faux conseiller les pousse à dicter un code ou à valider une notification. Cette manipulation permet d’ajouter la carte de la victime à Apple Pay ou Google Wallet, donnant à l’escroc la possibilité de payer sans contact.",
+  "corps": "Le 17 décembre 2026, la Fédération bancaire française a mis en garde contre une escroquerie qui commence par un SMS prétendant qu’un colis de Noël est bloqué. Le message invite la personne à entrer le numéro, la date de validité et le cryptogramme de sa carte sur un site factice. Peu après, un interlocuteur se présentant comme un conseiller bancaire appelle la victime et demande de dicter le code reçu par SMS ou de valider une notification dans l’application de paiement.\n\n## Le mécanisme de l'escroquerie\nLa validation du code ou de la notification ne sert pas à bloquer un paiement suspect. Elle déclenche l’ajout de la carte de la victime dans le portefeuille mobile de l’escroc – Apple Pay ou Google Wallet – installé sur son propre téléphone. Une fois la carte enregistrée, le fraudeur peut réaliser des achats sans contact en magasin, sans jamais avoir besoin de s’emparer du téléphone de la victime.\n\n## Les gestes à adopter\n- Ne jamais communiquer le code reçu par SMS à un interlocuteur, même s’il prétend être un conseiller bancaire.\n- Refuser toute demande de validation d’une notification d’ajout de carte que vous n’avez pas initiée.\n- Supprimer le message suspect et ne pas saisir les coordonnées de votre carte sur des sites non vérifiés.\n- Signaler l’incident au 33700, puis le transmettre sur le site cybermalveillance.gouv.fr ou Pharos.\n- Contacter immédiatement votre banque pour faire opposition sur la carte et demander le suivi de l’opération.\n- Vérifier régulièrement les cartes enregistrées dans vos portefeuilles mobiles et supprimer celles que vous ne reconnaissez pas.",
+  "mots_cles": [
+    "arnaque",
+    "Apple Pay",
+    "Google Wallet",
+    "fraude mobile",
+    "SMS"
+  ],
+  "rubrique": "arnaques-securite",
+  "publie_le": "2026-12-17T22:18:57+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Google_Pay_and_Apple_Pay_options_above_a_VeriFone_H5000_at_the_Rossmann%2C_Bunde_%282019%29.jpg/1280px-Google_Pay_and_Apple_Pay_options_above_a_VeriFone_H5000_at_the_Rossmann%2C_Bunde_%282019%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Donald Trung Quoc Don (Chữ Hán: 徵國單) - Wikimedia Commons - © CC BY-SA 4.0 International . ( Want to use this image? ) Or",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Google_Pay_and_Apple_Pay_options_above_a_VeriFone_H5000_at_the_Rossmann,_Bunde_(2019).jpg",
+    "legende": "A VeriFone H5000 being used while the option to pay with Google Pay and Apple Pay is advertised as \"NEU\" (\"NEW\") inside of a Rossmann shop in the East-Frisian village of Bunde, Lower-Saxony.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Google Pay and Apple Pay options above a VeriFone H5000 at the Rossmann, Bunde (2019).jpg"
+  },
+  "sources": [
+    {
+      "media": "Selectra",
+      "titre": "Arnaque aux colis de Noël : comment un faux conseiller ajoute votre CB à son Apple Pay ou Google Wallet",
+      "url": "https://selectra.info/telecom/actualites/marche/arnaque-noel-code-sms-carte-wallet"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

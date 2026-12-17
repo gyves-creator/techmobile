@@ -1,0 +1,32 @@
+{
+  "slug": "hotd0g-faille-zero-day-contourne-sandbox-ios",
+  "titre": "Hotd0g, faille zero‑day qui contourne le sandbox d’iOS",
+  "chapeau": "Une faille nommée Hotd0g permet à une application malveillante d’accéder aux fichiers d’autres apps iOS. Apple n’a pas encore publié de correctif, la vulnérabilité touche plusieurs versions du système.",
+  "corps": "## Contournement du sandbox grâce à deux vulnérabilités\nLe chercheur Simon Munch, alias *lostfnm*, a publié le code de l’exploit sur GitHub après avoir signalé la faille à Apple le 24 juillet 2026. Hotd0g s’appuie sur deux failles : la première, dans le service système *siriactionsd* utilisé par l’application Raccourcis, ne contrôle pas correctement les autorisations de fichiers ; la seconde, dans le composant *PhotosFileProvider*, permet de sortir du répertoire autorisé. En les combinant, une app malveillante peut lire ou modifier des documents, photos et bases de données d’autres applications, ce qui rompt le principe de « sandbox » d’iOS.\n\n## Portée et limites de l’exploitation\nL’accès obtenu ne s’étend pas au trousseau de clés d’Apple, ni aux données de santé en temps réel, et ne permet pas de modifier les autorisations de confidentialité. L’attaque requiert la présence d’une application déjà installée et exécutée sur l’appareil ; elle ne fonctionne pas à distance via un site web ou un message. Aucun incident réel n’a été confirmé à ce jour, mais la publication du code facilite son étude par d’éventuels acteurs malveillants.\n\n## Versions affectées et absence de correctif\nSelon les recherches publiées, Hotd0g touche les versions d’iOS 15 jusqu’à la version candidate iOS 27.3.\n\n## Que faire en attendant ?\n- Installer les mises à jour iOS dès qu’elles sont proposées dans **Réglages > Général > Mise à jour logicielle**.\n- Ne télécharger que des applications depuis l’App Store et vérifier les autorisations demandées.\n- Supprimer toute application inconnue ou non utilisée.\n- Signaler un comportement suspect à l’adresse **report@apple.com** ou via le site **cybermalveillance.gouv.fr**.\n- En cas de doute sur la sécurité d’un compte, changer le mot de passe depuis les réglages du trousseau.",
+  "mots_cles": [
+    "faille iOS",
+    "Hotd0g",
+    "sécurité mobile",
+    "sandbox",
+    "mise à jour"
+  ],
+  "rubrique": "arnaques-securite",
+  "publie_le": "2026-12-17T22:19:01+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Aerial_view_of_Apple_Park_dllu.jpg/1280px-Aerial_view_of_Apple_Park_dllu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Daniel L. Lu (user:dllu)",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Apple_Park_dllu.jpg",
+    "legende": "Aerial view of Apple Park , the corporate headquarters of Apple Inc. , located in Cupertino , California . The roof is covered in solar panels with an output of 17 MW p , making it one of the biggest ",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "iPhoneSoft",
+      "titre": "Hotd0g : une faille zero-day permet à une app iPhone d’accéder aux données d'autres apps",
+      "url": "https://iphonesoft.fr/2026/12/17/hotd0g-faille-zero-day-app-iphone-acceder-donnees-apps"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
