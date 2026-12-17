@@ -26,5 +26,26 @@
     "titres_sources": [
       "Nouveauté Android 17 : Comment diffuser votre voix en Auracast depuis un Pixel ?"
     ]
+  },
+  {
+    "titre": "Android 18 beta 1 active le chiffrement post‑quantique X25519MLKEM768",
+    "texte": "Android 18 beta 1 active par défaut le chiffrement post‑quantique X25519MLKEM768 dans les applications. Google détaille les conditions d’usage, les appareils compatibles et le calendrier de déploiement.",
+    "rubrique": "mises-a-jour",
+    "publie_le": "2026-12-17T11:38:45+00:00",
+    "titres_sources": [
+      "Android 18 activerait le chiffrement anti-quantique par défaut dans les applis",
+      "Android 18 activerait le chiffrement anti-quantique par défaut dans les applis"
+    ]
+  },
+  {
+    "titre": "Orange inclut Suisse et Andorre pour le ski, Free et Bouygues un seul",
+    "texte": "Orange propose l’accès ski en Suisse et en Andorre dans ses forfaits, tandis que Free et Bouygues ne couvrent qu’un seul de ces pays, RED le propose en option. Les opérateurs définissent séparément les volumes d’internet, d’appels et les plafonds applicables.",
+    "rubrique": "forfaits-operateurs",
+    "publie_le": "2026-12-17T11:38:45+00:00",
+    "titres_sources": [
+      "Ski en Suisse ou en Andorre : Orange inclut les deux pays, Free et Bouygues un seul, RED en option",
+      "Ski en Suisse ou en Andorre : Orange inclut les deux pays, Free et Bouygues un seul, RED en option",
+      "Ski en Suisse ou en Andorre : Orange inclut les deux pays, Free et Bouygues un seul, RED en option"
+    ]
   }
 ]
