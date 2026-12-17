@@ -17,5 +17,14 @@
     "titres_sources": [
       "Hotd0g : une faille zero-day permet à une app iPhone d’accéder aux données d'autres apps"
     ]
+  },
+  {
+    "titre": "Android 17 ajoute la diffusion vocale Auracast sur les Pixel",
+    "texte": "Android 17 pourrait permettre de diffuser la voix en Auracast depuis un téléphone Pixel. Il suffit d’activer la tuile micro du téléphone ou celle des écouteurs LE Audio.",
+    "rubrique": "mises-a-jour",
+    "publie_le": "2026-12-17T09:09:17+00:00",
+    "titres_sources": [
+      "Nouveauté Android 17 : Comment diffuser votre voix en Auracast depuis un Pixel ?"
+    ]
   }
 ]
