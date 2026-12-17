@@ -1,0 +1,32 @@
+{
+  "slug": "societe-generale-mise-wero-paiements-account-to-account",
+  "titre": "Société Générale mise sur Wero et les paiements Account‑to‑Account",
+  "chapeau": "La banque dévoile des solutions de paiement destinées aux entreprises, dont la plateforme européenne Wero et la digitalisation des cartes affaires. Elle mise sur des parcours plus simples, plus rapides et davantage sécurisés.",
+  "corps": "## Wero, une alternative européenne sans carte ni IBAN\nSociété Générale présente Wero comme une innovation majeure du paysage des paiements en Europe. Selon la directrice des paiements, le service permet à l’utilisateur de valider une transaction depuis son environnement bancaire ou son application, sans devoir saisir de carte ni communiquer d’IBAN. Le parcours est décrit comme fluide, que l’on soit sur mobile ou sur ordinateur, et s’intègre aux dispositifs d’encaissement existants via la solution Sogecommerce. La banque indique que la solution vise à répondre aux attentes de rapidité et de sécurité exprimées par ses clients entreprises.\n\n## Paiements Account‑to‑Account et cartes affaires digitalisées\nEn parallèle, la Société Générale développe des solutions de paiement de compte à compte, dites Account‑to‑Account, qui gagnent en importance. Ces moyens offrent davantage de souveraineté européenne et d’efficacité opérationnelle, tout en simplifiant la réconciliation des flux financiers. La digitalisation des cartes affaires complète l’offre : les cartes conservent un rôle essentiel, mais leurs fonctionnalités sont enrichies pour faciliter le pilotage des dépenses et le reporting. La banque affirme vouloir aider les entreprises à diversifier intelligemment leurs solutions d’encaissement selon leurs canaux de vente et leurs priorités business.\n\n## Ce que cela implique pour les utilisateurs\nLes entreprises clientes de Société Générale peuvent dès à présent accéder à ces services via leurs comptes professionnels. L’intégration de Wero se fait sans modification du matériel de paiement, simplement par l’activation dans l’application bancaire de la banque. Les paiements Account‑to‑Account permettent de maîtriser les coûts et d’améliorer la traçabilité des transactions. La digitalisation des cartes affaires se traduit par la possibilité de gérer les dépenses depuis une interface en ligne, avec un suivi en temps réel.\n\n« Ces dernières années, le paiement a profondément changé de nature. » Cette constatation résume l’orientation de la banque vers des solutions plus fluides et sécurisées, tout en conservant la maîtrise des encaissements par les entreprises.",
+  "mots_cles": [
+    "paiement",
+    "Wero",
+    "Account-to-Account",
+    "cartes affaires",
+    "Société Générale"
+  ],
+  "rubrique": "applis-vie-pratique",
+  "publie_le": "2026-12-17T11:08:34+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Si%C3%A8ge_central_de_la_Soci%C3%A9t%C3%A9_G%C3%A9n%C3%A9rale_ext%C3%A9rieur.jpg/1280px-Si%C3%A8ge_central_de_la_Soci%C3%A9t%C3%A9_G%C3%A9n%C3%A9rale_ext%C3%A9rieur.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Arthur Weidmann",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Si%C3%A8ge_central_de_la_Soci%C3%A9t%C3%A9_G%C3%A9n%C3%A9rale_ext%C3%A9rieur.jpg",
+    "legende": "Le siège central de la Société Générale à Paris.",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "Société Générale",
+      "titre": "Paiements : comment SG accompagne les nouveaux usages des entreprises",
+      "url": "https://www.societegenerale.com/fr/actualites-et-publications/actualites/toutes-les-actualites/paiements-comment-sg-accompagne-les-nouveaux-usages-des-entreprises"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
