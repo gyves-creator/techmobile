@@ -29,5 +29,39 @@
     "titres_sources": [
       "Samsung publie une nouvelle bêta de One UI 9.5, seulement 3 jours après la précédente. Elle corrige un problème d’appareil photo"
     ]
+  },
+  {
+    "titre": "iOS 27.3 ajoute un réglage caché de confidentialité dans Safari",
+    "texte": "La mise à jour iOS 27.3 intègre un réglage discret dans Safari qui bloque le partage ou la vente des données personnelles par les sites. Ce paramètre peut être activé depuis les réglages de confidentialité du navigateur.",
+    "rubrique": "mises-a-jour",
+    "publie_le": "2026-12-18T15:38:42+00:00",
+    "titres_sources": [
+      "iOS 27.3 : ne ratez surtout pas ce nouveau réglage caché dans Safari",
+      "iOS 27.3 : ce réglage caché de Safari protège mieux vos données sur iPhone, voici comment l’activer",
+      "iOS 27.3 : ce réglage caché de Safari protège mieux vos données sur iPhone, voici comment l’activer",
+      "iOS 27.3 : ce réglage caché de Safari protège mieux vos données sur iPhone, voici comment l’activer"
+    ]
+  },
+  {
+    "titre": "Bouygues Telecom redépose la marque Neo, indice d’un possible retour",
+    "texte": "Bouygues Telecom a de nouveau déposé la marque Neo, autrefois associée à ses forfaits illimités. Cette démarche laisse envisager un éventuel rétablissement de la gamme Neo chez l’opérateur.",
+    "rubrique": "forfaits-operateurs",
+    "publie_le": "2026-12-18T15:38:42+00:00",
+    "titres_sources": [
+      "Bouygues Telecom prépare-t-il le retour de ses célèbres forfaits Neo ? L’opérateur dépose à nouveau la marque",
+      "Bouygues Telecom : vers un retour des fameux forfaits Neo chez l'opérateur ?",
+      "Bouygues Telecom : vers un retour des fameux forfaits Neo chez l'opérateur ?",
+      "Neo : Bouygues Telecom redépose la marque synonyme d’illimité chez l’opérateur"
+    ]
+  },
+  {
+    "titre": "Google Discover retiré des lanceurs Android tiers après mise à jour",
+    "texte": "Après la dernière mise à jour de l’application, les lanceurs Android tiers tels que Lawnchair, Smart Launcher, Nova ou Hyperion n’affichent plus le flux Google Discover. Cette disparition relance le débat sur l’interopérabilité entre les services Google et les applications tierces.",
+    "rubrique": "mises-a-jour",
+    "publie_le": "2026-12-18T15:38:42+00:00",
+    "titres_sources": [
+      "Google Discover disparaît des lanceurs Android tiers : bug ou fermeture assumée ?",
+      "Google Discover disparaît des lanceurs Android tiers : bug ou fermeture assumée ?"
+    ]
   }
 ]
