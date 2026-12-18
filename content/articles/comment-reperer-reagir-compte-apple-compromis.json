@@ -1,0 +1,32 @@
+{
+  "slug": "comment-reperer-reagir-compte-apple-compromis",
+  "titre": "Comment repérer et réagir à un compte Apple compromis",
+  "chapeau": "Un accès non autorisé à votre compte Apple peut exposer photos, messages et autres données. Voici les cinq indicateurs à surveiller et les gestes à poser immédiatement.",
+  "corps": "## Signes d’alerte sur votre iPhone\n- Vous recevez un code de vérification ou une demande de connexion que vous n’avez pas initiée. Ce type d’avertissement signale souvent qu’un tiers tente de valider votre identité.\n- Une notification vous demande d’approuver une connexion inhabituelle. Si vous n’avez pas demandé l’accès, refusez la demande sans hésiter.\n- Des messages apparaissent comme lus alors que vous ne les avez jamais ouverts, ou des photos disparaissent de votre bibliothèque.\n- Des notes ou d’autres documents sont modifiés sans votre intervention.\n- La liste des appareils associés à votre identifiant montre un appareil inconnu.\n\n## Vérifier les appareils liés à votre compte\n1. Ouvrez les réglages de votre iPhone, puis votre identifiant Apple.\n2. Sélectionnez **Appareils** pour afficher chaque iPhone, iPad ou Mac connecté.\n3. Si un dispositif vous est inconnu, choisissez **Supprimer du compte**.\n\n## Actions immédiates pour sécuriser votre compte\n- Refusez toute demande de validation que vous n’avez pas demandée, même si l’expéditeur prétend être un conseiller Apple.\n- Ne communiquez jamais le code de vérification reçu par SMS ou e‑mail.\n- Changez sans tarder le mot de passe de votre identifiant Apple ; choisissez une combinaison unique et activez l’authentification à deux facteurs.\n- Après le changement, revérifiez la liste des appareils pour vous assurer qu’aucun intrus n’est resté actif.\n- En cas de doute persistant, signalez le problème via le site officiel d’Apple ou contactez votre opérateur pour vérifier d’éventuelles tentatives de fraude.\n\n## Prévenir de futures intrusions\n- Activez l’authentification à deux facteurs dans les réglages de votre compte Apple.\n- Méfiez‑vous des SMS ou e‑mails vous demandant de fournir un code de vérification ; transférez les messages suspects au 33700.\n- Consultez régulièrement l’historique des connexions depuis votre compte iCloud.",
+  "mots_cles": [
+    "Apple",
+    "compte Apple",
+    "piratage",
+    "iPhone",
+    "sécurité"
+  ],
+  "rubrique": "arnaques-securite",
+  "publie_le": "2026-12-18T15:08:42+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Aerial_view_of_Apple_Park_dllu.jpg/1280px-Aerial_view_of_Apple_Park_dllu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Daniel L. Lu (user:dllu)",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Apple_Park_dllu.jpg",
+    "legende": "Aerial view of Apple Park , the corporate headquarters of Apple Inc. , located in Cupertino , California . The roof is covered in solar panels with an output of 17 MW p , making it one of the biggest ",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "iPhone Islam",
+      "titre": "Comment savoir si votre compte Apple a été piraté ? 5 signes à ne pas ignorer.",
+      "url": "https://iphoneislam.com/fr/2026/12/5-subtle-signs-someone-may-be-lurking-in-your-apple-account/175291"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
