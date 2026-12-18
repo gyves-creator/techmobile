@@ -1,0 +1,33 @@
+{
+  "slug": "arcep-98-sites-mobiles-supplementaires-zones-ciblees",
+  "titre": "Arcep : 98 sites mobiles supplémentaires en zones ciblées",
+  "chapeau": "L’Arcep a publié le 17 décembre un bilan qui porte le nombre de sites mobiles opérationnels dans les zones ciblées à 4 452, soit 98 de plus qu’à la fin juin. Les usagers peuvent consulter la carte « Mon réseau mobile » pour savoir si leur lieu bénéficie d’une couverture améliorée.",
+  "corps": "## 4 452 sites recensés fin septembre\nLe régulateur des télécommunications a indiqué que, à la clôture du troisième trimestre, 4 452 sites étaient actifs dans les zones où l’État a mandaté les opérateurs pour renforcer le réseau. Ce chiffre représente une progression de 98 sites par rapport au bilan du trimestre précédent, qui comptait 4 354 installations. Les données s’arrêtent au 30 septembre et n’incluent pas les mises en service réalisées durant l’automne.\n\n## Ce que couvre le dispositif New Deal mobile\nLe suivi porte uniquement sur le dispositif de couverture ciblée du New Deal mobile. Dans ce cadre, les collectivités locales identifient un besoin de service, puis un arrêté désigne les opérateurs chargés d’y répondre. Les engagements portent sur la disponibilité d’appels, de SMS et d’un accès mobile à très haut débit. Le délai de 24 mois débute à la publication de l’arrêté, et non à la mise à jour trimestrielle de l’Arcep. Certains sites peuvent être mutualisés entre plusieurs opérateurs, ce qui explique que le nombre de sites ne corresponde pas directement au nombre de zones prévues.\n\n## Comment vérifier la couverture chez soi\nL’Arcep propose le service cartographique « Mon réseau mobile ». En sélectionnant « Zones à couvrir » puis « Points d’intérêt », l’utilisateur voit les opérateurs désignés pour la zone et l’emplacement des sites déjà construits. La carte indique la présence d’un site, mais ne garantit pas le débit réel à l’intérieur d’un bâtiment ni la qualité de la réception. Elle permet toutefois de vérifier rapidement si un point géographique bénéficie d’une couverture conforme aux exigences du New Deal mobile.\n\n## Limites du comptage actuel\nLe total de 4 452 sites ne recense pas l’ensemble des antennes du pays, mais uniquement celles relevant du dispositif ciblé. La différence entre les 5 000 zones prévues à terme par opérateur et les sites recensés ne traduit pas le nombre de communes encore non couvertes. Ainsi, même si le nombre de sites augmente, la couverture effective dépendra de la densité et de la localisation de ces installations.",
+  "mots_cles": [
+    "Arcep",
+    "couverture mobile",
+    "New Deal mobile",
+    "sites mobiles",
+    "opérateurs"
+  ],
+  "rubrique": "forfaits-operateurs",
+  "publie_le": "2026-12-18T06:08:51+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Autorit%C3%A9_de_r%C3%A9gulation_des_communications_%C3%A9lectroniques%2C_des_postes_et_de_la_distribution_de_la_presse_du_B%C3%A9nin.jpg/1280px-Autorit%C3%A9_de_r%C3%A9gulation_des_communications_%C3%A9lectroniques%2C_des_postes_et_de_la_distribution_de_la_presse_du_B%C3%A9nin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Azogbonon",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Autorit%C3%A9_de_r%C3%A9gulation_des_communications_%C3%A9lectroniques,_des_postes_et_de_la_distribution_de_la_presse_du_B%C3%A9nin.jpg",
+    "legende": "Autorité de régulation des communications électroniques, des postes et de la distribution de la presse",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Autorité de régulation des communications électroniques, des postes et de la distribution de la presse du Bénin.jpg"
+  },
+  "sources": [
+    {
+      "media": "Economie Matin",
+      "titre": "Zones mal couvertes : la France compte 98 sites mobiles de plus en trois mois",
+      "url": "https://www.economiematin.fr/4g-zones-mal-couvertes-arcep-4452-sites-septembre-2026"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

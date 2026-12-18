@@ -1,0 +1,32 @@
+{
+  "slug": "ios-27-3-1-teste-correction-bugs-prise-charge-hotd0g",
+  "titre": "iOS 27.3.1 testé : correction de bugs et prise en charge de Hotd0g",
+  "chapeau": "Apple teste actuellement iOS 27.3.1 sur les iPhone, une mise à jour destinée à corriger des dysfonctionnements et à combler la faille zero‑day Hotd0g. La date de diffusion officielle n’est pas encore définie, les prévisions oscillant entre la semaine prochaine et le début de janvier, période des fêtes.",
+  "corps": "## iOS 27.3.1 en phase de test\nApple a lancé des essais internes d’iOS 27.3.1, la prochaine version mineure du système d’exploitation des iPhone. Des appareils sous cette version ont été repérés par le site MacRumors, ce qui montre que la build est déjà installée sur des téléphones en laboratoire. Les ingénieurs utilisent notamment le navigateur Safari pour vérifier que le rendu des pages web reste fluide, un test classique avant de proposer la mise à jour au grand public.\n\n## Hotd0g, la faille zero‑day visée\nParmi les correctifs attendus, iOS 27.3.1 devrait combler la vulnérabilité nommée Hotd0g. Il s’agit d’une faille zero‑day déjà rendue publique ; son découvreur indique l’avoir signalée à Apple il y a cinq mois. À ce jour, la version iOS 27.3, sortie quelques jours auparavant, ne la corrige pas, tout comme la bêta d’iOS 27.4. La nouvelle version mineure serait donc la première à apporter une protection contre ce vecteur d’attaque.\n\n## Obsolescence de certains modèles\nDans le même communiqué, Apple a mis à jour sa liste de produits considérés comme anciens ou obsolètes, en ajoutant l’iPhone 6s Plus et l’iPhone XS Max. Ces modèles ne recevront plus de mises à jour majeures, ce qui peut inciter les utilisateurs à envisager un remplacement s’ils souhaitent rester protégés.\n\n## Comment installer la mise à jour lorsqu’elle sera disponible\nUne fois iOS 27.3.1 diffusée, les utilisateurs pourront la télécharger depuis le téléphone en ouvrant **Réglages > Général > Mise à jour logicielle**. Il suffit de suivre les indications à l’écran pour lancer le téléchargement et l’installation. Si vous avez déjà installé la bêta publique d’iOS 27.4, il est recommandé de rester sur la version bêta jusqu’à ce que la version finale soit disponible, afin d’éviter d’éventuels conflits.\n\n## Première bêta publique d’iOS 27.4\nParallèlement aux tests d’iOS 27.3.1, Apple propose aujourd’hui la première bêta publique d’iOS 27.4 pour iPhone et d’iPadOS 27.4 pour iPad, disponible 48 heures après la version équivalente destinée aux développeurs. Cette bêta n’est pas destinée à un usage quotidien, mais elle montre que la prochaine génération de mises à jour est déjà en cours de validation.",
+  "mots_cles": [
+    "iOS 27.3.1",
+    "mise à jour",
+    "faille Hotd0g",
+    "iPhone",
+    "sécurité"
+  ],
+  "rubrique": "mises-a-jour",
+  "publie_le": "2026-12-18T06:08:48+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Aerial_view_of_Apple_Park_dllu.jpg/1280px-Aerial_view_of_Apple_Park_dllu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Daniel L. Lu (user:dllu)",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Apple_Park_dllu.jpg",
+    "legende": "Aerial view of Apple Park , the corporate headquarters of Apple Inc. , located in Cupertino , California . The roof is covered in solar panels with an output of 17 MW p , making it one of the biggest ",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "iPhoneAddict.fr",
+      "titre": "Apple teste iOS 27.3.1 pour corriger des bugs sur iPhone",
+      "url": "https://iphoneaddict.fr/post/news-441423-apple-teste-ios-27-3-1-corriger-bugs-iphone"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
