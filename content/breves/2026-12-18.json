@@ -1,0 +1,33 @@
+[
+  {
+    "titre": "Samsung déploie mise à jour sécurité déc. 2026 pour S26 et Z Fold 8",
+    "texte": "Samsung a rendu disponible le correctif de sécurité Android de décembre 2026 pour le Galaxy S26, déployé progressivement à l’échelle mondiale. Un firmware majeur, également prévu en décembre 2026, est diffusé pour le S26 et le Z Fold 8.",
+    "rubrique": "mises-a-jour",
+    "publie_le": "2026-12-18T11:08:45+00:00",
+    "titres_sources": [
+      "Samsung Galaxy S26 : mise à jour sécurité décembre 2026 déjà dispo",
+      "Samsung Galaxy S26, Z Fold 8 : nouvelle mise à jour firmware majeure en décembre 2026",
+      "Samsung Galaxy S26 : mise à jour sécurité décembre 2026 déjà dispo",
+      "Samsung Galaxy S26 : mise à jour sécurité décembre 2026 déjà dispo"
+    ]
+  },
+  {
+    "titre": "Android 18 reçoit sa deuxième bêta, accélérant le rythme de mise à jour",
+    "texte": "Google a publié la deuxième version bêta d’Android 18, marquant un rythme de mise à jour plus soutenu que les précédentes versions. Cette mise à jour introduit les premières améliorations annoncées pour la prochaine génération du système.",
+    "rubrique": "mises-a-jour",
+    "publie_le": "2026-12-18T11:08:45+00:00",
+    "titres_sources": [
+      "Android 18 a déjà droit à sa deuxième bêta, voici ce qu’apporte la mise à jour",
+      "Android 18 a déjà droit à sa deuxième bêta, voici ce qu’apporte la mise à jour"
+    ]
+  },
+  {
+    "titre": "Samsung publie nouvelle bêta One UI 9.5, corrige problème photo",
+    "texte": "Le 15 décembre, Samsung a lancé une nouvelle version bêta de One UI 9.5 pour la gamme Galaxy S26, trois jours après la précédente. Cette mise à jour corrige un dysfonctionnement de l’appareil photo signalé par les utilisateurs.",
+    "rubrique": "mises-a-jour",
+    "publie_le": "2026-12-18T11:08:45+00:00",
+    "titres_sources": [
+      "Samsung publie une nouvelle bêta de One UI 9.5, seulement 3 jours après la précédente. Elle corrige un problème d’appareil photo"
+    ]
+  }
+]
