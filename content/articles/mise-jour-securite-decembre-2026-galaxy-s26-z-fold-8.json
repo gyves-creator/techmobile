@@ -1,0 +1,33 @@
+{
+  "slug": "mise-jour-securite-decembre-2026-galaxy-s26-z-fold-8",
+  "titre": "Mise à jour sécurité décembre 2026 pour Galaxy S26 et Z Fold 8",
+  "chapeau": "Le 15 décembre 2026, Samsung a commencé à déployer le correctif de sécurité Android de décembre 2026 sur les Galaxy S26, Z Fold 8 et d’autres modèles récents. Cette mise à jour apporte des correctifs de failles critiques et améliore la stabilité et la gestion de la batterie.",
+  "corps": "## Galaxy S26 et Z Fold 8 : correctif de sécurité du 15 décembre 2026\nSamsung a lancé, le 15 décembre 2026, un nouveau firmware destiné aux Galaxy S26, aux Galaxy Z Fold 8 et à plusieurs appareils de la gamme récente. Le cœur du paquet est le patch de sécurité Android de décembre 2026, qui corrige des vulnérabilités jugées critiques. En plus de ces correctifs, le logiciel ajuste la gestion de la batterie, optimise le réseau et affine la fluidité de l’interface. Sur le Z Fold 8, les améliorations ciblent la stabilité de l’écran pliable et la transition entre les modes multi‑fenêtres, réduisant ainsi les bugs d’affichage et les ralentissements lors de la lecture vidéo ou du jeu.\n\n## Installation de la mise à jour\nLe déploiement s’effectue par vagues, ce qui explique que certains utilisateurs reçoivent le firmware avant d’autres selon leur région et leur opérateur. Pour vérifier la disponibilité, ouvrez **Paramètres**, sélectionnez **Mise à jour logicielle**, puis choisissez **Télécharger et installer**. Samsung recommande une connexion Wi‑Fi et au moins 50 % de batterie avant de lancer le processus, ainsi que la sauvegarde des données importantes au préalable. Une fois le téléchargement terminé, le téléphone redémarrera automatiquement pour appliquer les correctifs.",
+  "mots_cles": [
+    "Samsung",
+    "mise à jour",
+    "sécurité",
+    "Galaxy S26",
+    "Z Fold 8"
+  ],
+  "rubrique": "mises-a-jour",
+  "publie_le": "2026-12-19T06:09:01+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Smartphone_display_screen.jpg/1280px-Smartphone_display_screen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Skitterphoto",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Smartphone_display_screen.jpg",
+    "legende": "Smartphone display screen with time and icons",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Smartphone display screen.jpg"
+  },
+  "sources": [
+    {
+      "media": "droidsoft",
+      "titre": "Samsung Galaxy S26 : mise à jour sécurité décembre 2026 déjà dispo",
+      "url": "https://droidsoft.fr/2026/12/18/samsung-galaxy-s26-mise-a-jour-securite-decembre-2026-deja-dispo/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

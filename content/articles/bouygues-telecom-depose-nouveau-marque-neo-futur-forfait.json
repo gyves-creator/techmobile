@@ -1,0 +1,35 @@
+{
+  "slug": "bouygues-telecom-depose-nouveau-marque-neo-futur-forfait",
+  "titre": "Bouygues Telecom dépose à nouveau la marque Neo pour un futur forfait",
+  "chapeau": "Le 5 novembre 2026, Bouygues Telecom a enregistré la marque Neo auprès de l'INPI, sans annoncer de nouveau forfait. L'opération relance le nom d'une offre historique d'appels illimités le soir.",
+  "corps": "Bouygues Telecom a officiellement déposé la marque Neo le 5 novembre 2026 à l'Institut national de la propriété industrielle (INPI). L'enregistrement, consultable sous le numéro FR5317309, est valable jusqu'au 5 novembre 2036. Aucun communiqué de l'opérateur n'annonce le lancement d'un nouveau forfait associé à ce nom.\n\n## Dépôt de marque et cadre juridique\nLe dossier couvre de nombreuses classes commerciales, de l'électronique (classe 9) aux services à la personne (classe 45). La période d'opposition légale court jusqu'au 27 janvier 2027 ; toute entreprise ou personne se sentant lésée peut contester l'enregistrement auprès de l'INPI. Passé ce délai, la marque sera définitivement enregistrée pour dix ans, sauf recours.\n\n## Historique du nom Neo chez Bouygues Telecom\nLe nom Neo était déjà connu des abonnés de l'opérateur. En 2006, Bouygues Telecom a lancé une gamme de forfaits Neo proposant des appels illimités le soir, à une époque où les minutes vers les mobiles restaient rares et coûteuses. Cette offre a ensuite évolué, s’est diversifiée puis a disparu du catalogue. Vingt ans plus tard, le même nom réapparaît dans le registre public, sans indication précise sur le type de service envisagé.\n\nAujourd’hui, les appels et SMS illimités sont la norme chez les quatre opérateurs français. Le volume de données mobiles reste un critère différenciant : certains concurrents proposent déjà l’internet illimité, notamment Free avec le forfait Free Max, SFR avec son Offre Spéciale Illimité 5G+ et NRJ Mobile. Le simple dépôt de marque ne confirme pas la nature du futur produit, mais il indique que Bouygues Telecom sécurise le nom avant toute annonce officielle.\n\nLes abonnés n’ont aucune démarche particulière à entreprendre pour l’instant. Ils sont invités à suivre les communications officielles de Bouygues Telecom pour connaître d’éventuelles évolutions de l’offre Neo.",
+  "mots_cles": [
+    "Bouygues Telecom",
+    "marque Neo",
+    "forfait mobile"
+  ],
+  "rubrique": "forfaits-operateurs",
+  "publie_le": "2026-12-19T06:08:45+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Bouygues_Telecom_Deux-Lions_Tours.jpg/1280px-Bouygues_Telecom_Deux-Lions_Tours.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Guillaume70",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bouygues_Telecom_Deux-Lions_Tours.jpg",
+    "legende": "Locaux de Bouygues Telecom dans le quartier des Deux-Lions, à Tours, construits en 2000.",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "Selectra",
+      "titre": "Bouygues Telecom dépose à nouveau la marque Neo : le retour du forfait des appels illimités le soir ?",
+      "url": "https://selectra.info/telecom/actualites/marche/bouygues-telecom-neo-2026-marque-inpi"
+    },
+    {
+      "media": "alloforfait.fr",
+      "titre": "Neo : Bouygues Telecom redépose la marque synonyme d’illimité chez l’opérateur",
+      "url": "https://alloforfait.fr/actualites/156362-neo-bouygues-telecom-redepose-la-marque.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
