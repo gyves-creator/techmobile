@@ -20,5 +20,24 @@
       "Rachat de SFR signé : forfait, box, résiliation… ce qui change pour les abonnés",
       "Rachat de SFR : l’accord est signé et une garantie pour les 8 000 employés"
     ]
+  },
+  {
+    "titre": "WhatsApp teste le filtrage des appels inconnus sur Android",
+    "texte": "WhatsApp teste en version bêta une fonction de filtrage des appels inconnus sur Android. Le motif de l’appel est affiché sous forme de transcription avant de répondre.",
+    "rubrique": "applis-vie-pratique",
+    "publie_le": "2026-12-20T12:38:41+00:00",
+    "titres_sources": [
+      "WhatsApp teste sur Android le filtrage des appels en provenance d'inconnus : voici comment il fonctionne",
+      "WhatsApp teste sur Android le filtrage des appels en provenance d'inconnus : voici comment il fonctionne"
+    ]
+  },
+  {
+    "titre": "E.Leclerc victime d’une cyberattaque, données clients exposées",
+    "texte": "E.Leclerc a subi une cyberattaque qui a exposé les données personnelles de certains clients. L’enseigne invite les titulaires de la carte de fidélité à rester vigilants.",
+    "rubrique": "arnaques-securite",
+    "publie_le": "2026-12-20T12:38:41+00:00",
+    "titres_sources": [
+      "Nom, adresse, téléphone… ELeclerc victime d’une cyberattaque, les détenteurs de cette carte de fidélité sont concernés"
+    ]
   }
 ]
