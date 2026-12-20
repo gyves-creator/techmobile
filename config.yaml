@@ -82,10 +82,6 @@ ia:
       cle_env: GEMINI_API_KEY
       modele: "gemini-3.8-flash"
       delai: 90
-    - nom: mistral   # 5e secours : offre gratuite Mistral (Experiment)
-      url: "https://api.mistral.ai/v1/chat/completions"
-      cle_env: MISTRAL_API_KEY
-      modele: "mistral-medium-latest"
 
 
 _consignes_faits: &consignes_faits |
