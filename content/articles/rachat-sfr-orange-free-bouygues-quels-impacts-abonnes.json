@@ -1,0 +1,33 @@
+{
+  "slug": "rachat-sfr-orange-free-bouygues-quels-impacts-abonnes",
+  "titre": "Rachat de SFR par Orange, Free et Bouygues : quels impacts pour les abonnés",
+  "chapeau": "Les trois opérateurs majeurs du mobile ont signé un accord pour acquérir SFR, une opération qui pourrait réduire le nombre d’acteurs à trois en France. Les abonnés SFR se demandent quelles évolutions de forfaits ou de tarifs pourraient en découler.",
+  "corps": "## Un accord de 20,35 milliards d’euros signé\nLes opérateurs Orange, Bouygues Telecom et Iliad (Free) ont officialisé samedi la signature d’un accord visant à racheter SFR. Le montant annoncé s’élève à 20,35 milliards d’euros, avec une répartition du financement : Bouygues Telecom prend en charge 42 % du prix, Free 31 % et Orange 27 %. SFR compte environ 25 millions d’abonnés, dont la plupart sont déjà équipés en mobile et internet. Cette transaction doit encore être validée par l’Autorité de la concurrence, qui examinera la notification transmise par les opérateurs.\n\nSi l’opération est approuvée, le marché français passera de quatre à trois grands opérateurs, une configuration inédite depuis l’arrivée de Free en 2012. Les analystes soulignent que la réduction du nombre d’acteurs pourrait modifier la dynamique tarifaire.En cas de changement d’opérateur, les abonnés conserveront leur numéro grâce au code RIO, procédure habituelle lors d’une portabilité. L’accord prévoit également une phase d’intégration technique et contractuelle complexe, destinée à faciliter la transition pour les clients.\n\n## Ce que les usagers doivent surveiller\nLes abonnés SFR seront informés par leurs fournisseurs des éventuelles modifications de leurs contrats. Il est conseillé de rester attentif aux courriers ou messages électroniques officiels et de vérifier les conditions de leur forfait dès réception d’une notification. En cas de doute, les consommateurs peuvent contacter le service client de leur opérateur ou consulter les sites des autorités de régulation pour suivre l’avancement de l’examen de la concurrence.",
+  "mots_cles": [
+    "SFR",
+    "rachat",
+    "forfaits mobiles",
+    "opérateurs",
+    "marché français"
+  ],
+  "rubrique": "forfaits-operateurs",
+  "publie_le": "2026-12-20T06:08:54+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Formats_de_cartes_SIM.jpg/1280px-Formats_de_cartes_SIM.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Bidouille82",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Formats_de_cartes_SIM.jpg",
+    "legende": "Various SIM card formats. Left to right : Mini-SIM, Micro-SIM and Nano-SIM.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Formats de cartes SIM.jpg"
+  },
+  "sources": [
+    {
+      "media": "Charente Libre",
+      "titre": "Rachat de SFR par Orange, Free et Bouygues : votre forfait mobile va-t-il augmenter et que va devenir votre abonnement ?",
+      "url": "https://www.charentelibre.fr/societe/rachat-de-sfr-par-orange-free-et-bouygues-votre-forfait-mobile-va-t-il-augmenter-et-que-va-devenir-votre-abonnement-31977706.php"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
