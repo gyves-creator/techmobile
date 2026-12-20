@@ -1,0 +1,33 @@
+{
+  "slug": "bpost-victime-cyberattaque-services-perturbes-possible-fuite",
+  "titre": "bpost victime d’une cyberattaque : services perturbés et possible fuite",
+  "chapeau": "Le 19 décembre 2026, le groupe postal belge bpost a confirmé qu’une tierce partie non autorisée a pénétré certaines de ses plateformes informatiques, entraînant des perturbations de services numériques. Aucun vol de données personnelles n’est encore avéré, mais les usagers sont invités à suivre l’évolution et à sécuriser leurs comptes.",
+  "corps": "## Accès non autorisé aux plateformes numériques de bpost\nLe samedi 19 décembre, bpost a annoncé que des acteurs externes avaient réussi à accéder à des parties de son infrastructure informatique. Cette intrusion a affecté plusieurs services en ligne destinés aux entreprises pour la gestion de leurs expéditions, provoquant des retards et des dysfonctionnements. Les équipes techniques du groupe ont été mobilisées pour contenir l’incident, sécuriser les systèmes concernés et rétablir la disponibilité des services. L’opérateur précise que le transport des courriers et colis déjà en cours de distribution n’est pas impacté. L’enquête en cours doit déterminer si des informations relatives aux clients, aux expéditeurs ou aux destinataires ont été compromises. L’origine de l’attaque et l’étendue exacte de l’intrusion n’ont pas été communiquées.\n\n## Recommandations pour les clients et expéditeurs\nFace à ce type d’incident, les utilisateurs de services en ligne de bpost sont encouragés à surveiller les communications officielles publiées sur le site du groupe. Il est recommandé de vérifier l’éventuelle exposition de leurs données, de changer immédiatement les mots de passe associés aux comptes bpost et d’activer la double authentification lorsqu’elle est disponible. Les personnes dont les informations personnelles auraient pu être divulguées peuvent exercer leurs droits prévus par le Règlement général sur la protection des données (RGPD) en contactant le délégué à la protection des données de bpost. En cas de suspicion de fraude ou d’utilisation frauduleuse de leurs données, il convient de signaler l’incident sur le portail cybermalveillance.gouv.fr ou Pharos, et de prévenir son établissement bancaire si des informations bancaires ont été partagées. Enfin, rester attentif aux messages inattendus demandant des informations sensibles et éviter de cliquer sur des liens non vérifiés constitue une bonne pratique de prévention.",
+  "mots_cles": [
+    "bpost",
+    "cyberattaque",
+    "données personnelles",
+    "RGPD",
+    "double authentification"
+  ],
+  "rubrique": "arnaques-securite",
+  "publie_le": "2026-12-20T06:38:44+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Freedom251image.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Synamatics",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Freedom251image.jpg",
+    "legende": "Copyright to The Photographer",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Freedom251image.jpg"
+  },
+  "sources": [
+    {
+      "media": "frenchbreaches",
+      "titre": "Cyberattaque : le géant postal belge bpost piraté en pleine période de Noël",
+      "url": "https://frenchbreaches.com/alertes/bpost-cyberattaque-poste-belge-services-perturbes-mxusjj5x3t2ohv4dnme"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
