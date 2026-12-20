@@ -58,5 +58,23 @@
     "titres_sources": [
       "Ces pistes de ski en partie suisses qui font exploser le forfait mobile à cause d'une consommation internet hors de l'UE"
     ]
+  },
+  {
+    "titre": "Rachat de SFR par Bouygues, Free et Orange : 20,35 Mds €",
+    "texte": "Bouygues, Free et Orange ont finalisé le rachat de SFR pour 20,35 milliards d’euros. Cette opération prévoit une redistribution massive des 25 millions de clients, avec d’éventuels changements de forfaits, de box et de droits.",
+    "rubrique": "forfaits-operateurs",
+    "publie_le": "2026-12-20T16:09:58+00:00",
+    "titres_sources": [
+      "Vous êtes client SFR ? Voici ce que le rachat de l’opérateur pourrait changer pour vous"
+    ]
+  },
+  {
+    "titre": "Android Canary 2612 ajoute un filtre de couleur réglable sur Pixel",
+    "texte": "Android Canary 2612 propose un filtre de couleur réglable pour les smartphones Google Pixel. Le réglage, détaillé dans la mise à jour, est disponible sur les modèles compatibles listés par Google.",
+    "rubrique": "mises-a-jour",
+    "publie_le": "2026-12-20T16:09:58+00:00",
+    "titres_sources": [
+      "Google Pixel : cette nouvelle option va changer les couleurs de votre écran"
+    ]
   }
 ]
