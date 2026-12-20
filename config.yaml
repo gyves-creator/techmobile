@@ -81,7 +81,7 @@ ia:
       natif: true
       cle_env: GEMINI_API_KEY
       modele: "gemini-3.8-flash"
-      delai: 45
+      delai: 90
 
 
 _consignes_faits: &consignes_faits |
