@@ -39,5 +39,24 @@
     "titres_sources": [
       "Nom, adresse, téléphone… ELeclerc victime d’une cyberattaque, les détenteurs de cette carte de fidélité sont concernés"
     ]
+  },
+  {
+    "titre": "Free 5G+ propose 350 Go France + 35 Go roaming à 19,99 €/mois",
+    "texte": "Free lance son forfait 5G+ à 19,99 € mensuel, sans engagement, avec 350 Go de données en France. Le même abonnement offre 35 Go utilisables dans plus de 115 pays pendant les fêtes.",
+    "rubrique": "forfaits-operateurs",
+    "publie_le": "2026-12-20T13:39:01+00:00",
+    "titres_sources": [
+      "Noël à l’étranger : le forfait Free 5G+ inclut 35 Go dans plus de 115 destinations",
+      "Noël à l’étranger : le forfait Free 5G+ inclut 35 Go dans plus de 115 destinations"
+    ]
+  },
+  {
+    "titre": "Internet mobile hors UE coûte 190 €/Go aux stations suisses des Portes du Soleil",
+    "texte": "Quatre stations suisses sur douze composent les Portes du Soleil. L’accès à internet mobile y est facturé jusqu’à 190 € le gigaoctet, selon l’opérateur et le forfait.",
+    "rubrique": "forfaits-operateurs",
+    "publie_le": "2026-12-20T13:39:01+00:00",
+    "titres_sources": [
+      "Ces pistes de ski en partie suisses qui font exploser le forfait mobile à cause d'une consommation internet hors de l'UE"
+    ]
   }
 ]
