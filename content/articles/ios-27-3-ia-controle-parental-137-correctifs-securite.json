@@ -1,0 +1,32 @@
+{
+  "slug": "ios-27-3-ia-controle-parental-137-correctifs-securite",
+  "titre": "iOS 27.3 : IA, contrôle parental et 137 correctifs de sécurité",
+  "chapeau": "Apple a lancé le 14 décembre 2026 la version 27.3 d’iOS 27, disponible gratuitement pour les iPhone compatibles. La mise à jour introduit un assistant vocal renforcé, de nouvelles options de contrôle parental et corrige 137 failles de sécurité.",
+  "corps": "## iOS 27.3 disponible depuis le 14 décembre 2026\nApple propose la version 27.3 d’iOS 27 à tous les modèles éligibles, c’est‑à‑dire la plupart des iPhone commercialisés au cours des cinq dernières années. Le téléchargement s’effectue sans frais via les réglages du téléphone.\n\n## Intelligence artificielle au cœur de Siri\nLa mise à jour intègre « Siri IA », une évolution de l’assistant basée sur Apple Intelligence. Siri peut désormais interagir de façon contextuelle entre plusieurs applications, par exemple déclencher une notification ou retrouver un contenu partagé entre apps compatibles. Les suggestions personnalisées sont également affinées, facilitant la gestion du calendrier, des tâches et des rappels.\n\n## Contrôle parental renforcé\nLes parents disposent maintenant d’un réglage permettant de fixer des limites quotidiennes d’usage pour chaque application. Cette fonctionnalité se rapproche de ce que proposent d’autres systèmes mobiles, tout en restant intégrée à l’écosystème iOS.\n\n## 137 correctifs de sécurité et améliorations d’applications\nSelon Apple, 137 vulnérabilités ont été corrigées dans cette version, renforçant la protection des données personnelles. Safari affiche désormais des alertes lorsqu’un site est jugé à risque, et la gestion native des mots de passe a été améliorée. L’application Santé propose une visualisation des tendances à long terme, tandis que Fitness+ ajoute des outils d’analyse de performance. Apple TV bénéficie de nouveaux modes de découverte de contenus et d’un contrôle parental simplifié.\n\n## Installer la mise à jour\nPour profiter de ces nouveautés, ouvrez **Réglages > Général > Mise à jour logicielle**, puis suivez les instructions. La mise à jour se télécharge et s’installe automatiquement si le téléphone est connecté à un réseau Wi‑Fi et à une source d’alimentation.",
+  "mots_cles": [
+    "iOS 27.3",
+    "mise à jour",
+    "sécurité",
+    "Siri IA",
+    "contrôle parental"
+  ],
+  "rubrique": "mises-a-jour",
+  "publie_le": "2026-12-20T11:38:46+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Aerial_view_of_Apple_Park_dllu.jpg/1280px-Aerial_view_of_Apple_Park_dllu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Daniel L. Lu (user:dllu)",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Apple_Park_dllu.jpg",
+    "legende": "Aerial view of Apple Park , the corporate headquarters of Apple Inc. , located in Cupertino , California . The roof is covered in solar panels with an output of 17 MW p , making it one of the biggest ",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "infos-it",
+      "titre": "iOS 27 : une mise à jour majeure pour les applications et l’intelligence artificielle",
+      "url": "https://infos-it.fr/nouvelles/12859/ios-27-une-mise-a-jour-majeure-pour-les-applications-et-l-intelligence-artificielle/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
