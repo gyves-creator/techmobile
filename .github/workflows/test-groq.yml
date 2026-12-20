@@ -1,0 +1,12 @@
+name: Test Groq
+on: workflow_dispatch
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          code=$(curl -s -o /dev/null -w "%{http_code}" \
+            -H "Authorization: Bearer ${{ secrets.GROQ_API_KEY }}" \
+            https://api.groq.com/openai/v1/models)
+          echo "Code HTTP : $code"
+          [ "$code" = "200" ]
