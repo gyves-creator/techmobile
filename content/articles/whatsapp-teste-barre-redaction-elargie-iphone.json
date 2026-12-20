@@ -1,0 +1,32 @@
+{
+  "slug": "whatsapp-teste-barre-redaction-elargie-iphone",
+  "titre": "WhatsApp teste une barre de rédaction élargie sur iPhone",
+  "chapeau": "WhatsApp expérimente, via la bêta TestFlight, une nouvelle disposition de la zone de texte sur iPhone. Le texte occupe toute la largeur et les icônes de pièces jointes, stickers et envoi se placent sous le champ pendant la saisie.",
+  "corps": "WhatsApp a lancé, pour les utilisateurs iPhone inscrits à la bêta TestFlight, une version d’essai où la barre de rédaction devient plus large. Le champ de texte s’étend sur toute la largeur de la zone de saisie, tandis que les raccourcis (pièces jointes, stickers, appareil photo, micro et flèche d’envoi) se retrouvent dans une rangée située sous le texte.\n\n## Une zone de texte qui s’étend sur toute la largeur\nDans l’ancienne interface, le bouton d’ajout de pièces jointes était à gauche du champ, et les icônes d’appareil photo, de message vocal ou de flèche d’envoi se trouvaient à droite. La nouvelle disposition conserve ces icônes, mais les place sous le texte pendant la frappe. Le champ grandit en hauteur lorsqu’on écrit plusieurs lignes, mais garde désormais sa largeur maximale, ce qui évite d’avoir à revenir à la ligne trop tôt lorsqu’on rédige des adresses, listes ou messages longs.\n\n## Comment reconnaître la version testée\nLe changement apparaît avec la version 26.49.10.70 de la bêta iOS distribuée via TestFlight. Tous les comptes ne voient pas forcément la nouvelle barre ; certains conservent encore l’ancienne présentation même avec cette version. Si vous participez déjà à la bêta, il suffit d’ouvrir une discussion et de vérifier la présence d’une rangée de boutons sous le texte. Aucun réglage supplémentaire n’est nécessaire et aucune mise à jour du clavier n’est requise.\n\n## Pas encore disponible pour le grand public\nCette modification a d’abord été testée sur Android avant d’apparaître sur quelques iPhone. À ce jour, WhatsApp n’a pas annoncé de déploiement général dans l’App Store français. Les utilisateurs qui ne sont pas inscrits à la bêta continueront d’utiliser la disposition actuelle jusqu’à une éventuelle sortie officielle.",
+  "mots_cles": [
+    "WhatsApp",
+    "iPhone",
+    "bêta TestFlight",
+    "interface de rédaction"
+  ],
+  "rubrique": "applis-vie-pratique",
+  "publie_le": "2026-12-20T19:08:40+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Mobile_payment_03.JPG/1280px-Mobile_payment_03.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "HLundgaard",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mobile_payment_03.JPG",
+    "legende": "Mobile payment terminal.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Mobile payment 03.JPG"
+  },
+  "sources": [
+    {
+      "media": "Menow",
+      "titre": "WhatsApp teste une barre plus large sur iPhone : les boutons passent sous le message",
+      "url": "https://www.menow.fr/whatsapp-iphone-nouvelle-barre-message-beta/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
