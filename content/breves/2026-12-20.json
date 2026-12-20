@@ -95,5 +95,14 @@
       "« Les escrocs changent de prétexte avec la saison » : attention aux SMS et emails de faux livreurs à l’approche de Noël",
       "« Les escrocs changent de prétexte avec la saison » : attention aux SMS de faux livreurs à l’approche de Noël"
     ]
+  },
+  {
+    "titre": "bpost victime d’une cyberattaque, 29,4 M d’enregistrements exposés",
+    "texte": "bpost a subi une cyberattaque dont les auteurs ont revendiqué 29,4 millions d’enregistrements clients et de livraison. Ces données comprennent des informations personnelles ainsi que des détails relatifs aux colis.",
+    "rubrique": "arnaques-securite",
+    "publie_le": "2026-12-20T19:38:43+00:00",
+    "titres_sources": [
+      "bpost piraté : 29,4 millions d'enregistrements clients et de livraison revendiqués"
+    ]
   }
 ]
