@@ -1,0 +1,33 @@
+{
+  "slug": "escroquerie-participation-fantome-autour-loterie-noel-2026",
+  "titre": "Escroquerie « participation fantôme » autour de la loterie de Noël 2026",
+  "chapeau": "Une nouvelle forme d’arnaque utilise des comptes WhatsApp piratés pour demander de l’argent via Bizum. Le cabinet Montero de Cisneros Abogados alerte les usagers avant le tirage du 22 décembre.",
+  "corps": "## Escroquerie via comptes WhatsApp piratés\nLe cabinet d’avocats Montero de Cisneros Abogados signale une vague d’escroqueries qui s’intensifie à douze jours du tirage de la loterie de Noël. Les malfaiteurs accèdent à des comptes WhatsApp légitimes – souvent d’un collègue, d’un beau‑frère ou d’un ami organisateur du groupe de parieurs – puis envoient un message banal demandant un paiement Bizum de 5 €, par exemple : « J’ai déjà le dixième de cette année. Ça vous revient à 5 euros, envoyez‑moi l’argent via Bizum à ce numéro ». Le compte reste fonctionnel, aucune alerte ne s’affiche dans les paramètres d’appareils associés.\n\n## Mode opératoire et impact\nCette technique s’appuie sur deux phénomènes récents. D’une part, la Police nationale et l’INCIBE ont signalé une hausse de piratages de comptes WhatsApp, avec des demandes d’argent allant jusqu’à 1 300 € détectées à Majorque. D’autre part, la participation à la loterie s’est numérisée : les billets sont photographiés, partagés dans un groupe WhatsApp et payés via Bizum. Ainsi, des escrocs peuvent prélever de petites sommes auprès de chaque membre d’un groupe de 40 personnes, récoltant rapidement 200 €.\n\n## Conseils pratiques pour les utilisateurs\n- Vérifier l’authenticité du message en contactant directement la personne par un autre canal (appel téléphonique, SMS séparé). \n- Ne jamais envoyer d’argent via Bizum ou tout autre service de paiement sans confirmer l’identité du destinataire. \n- Signaler immédiatement le compte WhatsApp suspecté à WhatsApp et à la plateforme de paiement utilisée. \n- Transférer les SMS frauduleux au 33700 et déclarer l’incident sur le site cybermalveillance.gouv.fr. \n- En cas de paiement déjà effectué, alerter rapidement sa banque pour envisager une opposition.\n\n« Le malfaiteur n’a plus besoin de gagner votre confiance : il l’emprunte », rappelle José Montero, associé directeur du cabinet. La mise en garde intervient alors que l’Union européenne finalise un nouveau règlement sur les services de paiement (PSR), qui ne couvrira pas les paiements Bizum entre particuliers avant 2028. En attendant, la vigilance reste le seul bouclier des consommateurs face à cette forme d’arnaque.",
+  "mots_cles": [
+    "WhatsApp",
+    "Bizum",
+    "arnaque",
+    "loterie de Noël",
+    "sécurité mobile"
+  ],
+  "rubrique": "arnaques-securite",
+  "publie_le": "2026-12-20T16:38:43+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/WhatsApp_-_27476653873.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "microsiervos",
+    "licence": "CC BY 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:WhatsApp_-_27476653873.jpg",
+    "legende": "WhatsApp",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:WhatsApp - 27476653873.jpg"
+  },
+  "sources": [
+    {
+      "media": "Atalayar",
+      "titre": "Escroqueries liées à la loterie de Noël 2026 : la fraude arrive désormais via WhatsApp, par l’intermédiaire d’un ami qui « partage » le billet",
+      "url": "https://www.atalayar.com/fr/societe/escroqueries-liees-loterie-noel-2026-fraude-arrive-desormais-via-whatsapp-par-l-intermediaire-d-ami-qui-partage-billet/20261220135535231396.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
