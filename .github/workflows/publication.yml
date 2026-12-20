@@ -44,6 +44,7 @@ jobs:
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          MISTRAL_API_KEY: ${{ secrets.MISTRAL_API_KEY }}
           LEFIL_QUOTA: ${{ github.event.inputs.nombre }}
           LEFIL_MODE: ${{ github.event.schedule == '58 5-19 * * *' && 'breves' || '' }}
         run: python -m pipeline.run
