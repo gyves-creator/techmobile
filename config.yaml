@@ -63,11 +63,20 @@ breves:
   fenetre_heures: 12
 
 ia:
-  fournisseurs:   # essayés dans l'ordre : Groq (rapide, fiable), puis Gemini en secours
+  fournisseurs:   # essayés dans l'ordre. Chez Groq, la limite gratuite est propre à chaque modèle :
+                  # 3 modèles = 3 fois plus de capacité gratuite avec la même clé. Gemini n'est plus gratuit (gardé en dernier).
     - nom: groq
       url: "https://api.groq.com/openai/v1/chat/completions"
       cle_env: GROQ_API_KEY
       modele: "openai/gpt-oss-120b"
+    - nom: groq-qwen
+      url: "https://api.groq.com/openai/v1/chat/completions"
+      cle_env: GROQ_API_KEY
+      modele: "qwen/qwen3.8-27b"
+    - nom: groq-20b
+      url: "https://api.groq.com/openai/v1/chat/completions"
+      cle_env: GROQ_API_KEY
+      modele: "openai/gpt-oss-20b"
     - nom: gemini
       natif: true
       cle_env: GEMINI_API_KEY
