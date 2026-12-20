@@ -82,10 +82,6 @@ ia:
       cle_env: GEMINI_API_KEY
       modele: "gemini-3.8-flash"
       delai: 90
-    - nom: github-models   # 5e secours : gratuit avec le compte GitHub (jeton intégré aux workflows)
-      url: "https://models.github.ai/inference/chat/completions"
-      cle_env: MODELS_TOKEN
-      modele: "openai/gpt-4.1-mini"
 
 
 _consignes_faits: &consignes_faits |

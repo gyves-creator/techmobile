@@ -19,7 +19,6 @@ on:
 
 permissions:
   contents: write
-  models: read
 
 concurrency:
   group: publication
@@ -46,7 +45,6 @@ jobs:
           BREVO_API_KEY: ${{ secrets.BREVO_API_KEY }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
-          MODELS_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           NL_MODE: ${{ github.event.inputs.mode || 'envoi' }}
           NL_EMAIL: ${{ github.event.inputs.email }}
         run: python -m pipeline.newsletter
