@@ -57,5 +57,23 @@
     "titres_sources": [
       "Vacances: une arnaque cible les réservations via WhatsApp"
     ]
+  },
+  {
+    "titre": "Arnaque sur WhatsApp cible les vacanciers des stations suisses",
+    "texte": "Des cybercriminels utilisent des données de réservation volées pour piéger les vacanciers via WhatsApp. Les offices du tourisme suisses recommandent la prudence.",
+    "rubrique": "arnaques-securite",
+    "publie_le": "2026-12-21T11:08:41+00:00",
+    "titres_sources": [
+      "Une arnaque vise les clients des stations suisses sur WhatsApp"
+    ]
+  },
+  {
+    "titre": "Fuite de données chez Trezor via le prestataire logistique Skladon",
+    "texte": "Une violation chez le partenaire logistique Skladon a exposé les données personnelles de 114 133 clients de Trezor. Trezor a confirmé l’incident.",
+    "rubrique": "arnaques-securite",
+    "publie_le": "2026-12-21T11:08:41+00:00",
+    "titres_sources": [
+      "La violation de Trezor expose les données de 114 133 clients via un partenaire logistique"
+    ]
   }
 ]
