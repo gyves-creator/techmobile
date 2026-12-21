@@ -1,0 +1,32 @@
+{
+  "slug": "motorola-razr-flex-prix-date-lancement-caracteristiques",
+  "titre": "Motorola Razr Flex : prix, date de lancement et caractéristiques",
+  "chapeau": "Motorola dévoile le Razr Flex, un smartphone pliant au format livre, proposé à 1 799 € pour la version 256 Go. La présentation officielle est prévue le 6 janvier 2027, avec une commercialisation possible dès le 7 janvier.",
+  "corps": "## Prix et disponibilité\nLe Razr Flex serait commercialisé en Europe à partir de 1 799 € pour le modèle équipé de 256 Go de stockage. Des informations indiquent également un tarif de 1 799,99 $ aux États‑Unis et de 1 599,99 £ au Royaume‑Uni. Motorola n’a pas encore confirmé ces montants, mais la fiche du revendeur français Fnac les mentionne. La présentation officielle du dispositif aura lieu le 6 janvier 2027, lors du CES de Las Vegas, et les premiers appareils pourraient être livrés dès le 7 janvier, sous réserve d’une confirmation du fabricant.\n\n## Spécifications techniques\nLe Razr Flex adopte un format compact avec deux écrans : un écran interne pliable de 6,92 pouces capable d’afficher jusqu’à 165 Hz, et un écran externe de 4,97 pouces. Le processeur indiqué est le Snapdragon 8 Gen 5 Advanced Edition, associé à 12 Go de RAM et à des options de stockage de 256 Go ou 512 Go. La batterie de 5 000 mAh supporte une charge filaire de 60 W et une charge sans fil de 30 W. Côté photo, le téléphone embarquerait deux capteurs arrière de 50 Mpx, dont un principal Sony Lytia L910 et un ultra grand‑angle capable de macro. Le système d’exploitation serait Android 17, avec une optimisation audio signée Bang & Olufsen.\n\n## Points d’incertitude\nDes informations contradictoires circulent concernant l’étanchéité du Razr Flex : certaines évoquent une certification IP68, d’autres indiquent l’absence de protection contre l’eau et la poussière. Cette donnée devra être confirmée lors de la présentation officielle. En attendant, les utilisateurs intéressés peuvent suivre les annonces de Motorola pour connaître les conditions exactes de garantie et de prise en charge des mises à jour logicielles.",
+  "mots_cles": [
+    "Motorola",
+    "Razr Flex",
+    "smartphone pliant",
+    "prix",
+    "lancement"
+  ],
+  "rubrique": "telephones",
+  "publie_le": "2026-12-21T17:08:40+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Motorola_Solutions_IL01_tower.jpg/1280px-Motorola_Solutions_IL01_tower.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "CacioPepeLePu",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Motorola_Solutions_IL01_tower.jpg",
+    "legende": "Motorola Solutions IL01 tower",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "iPhoneSoft",
+      "titre": "Motorola Razr Flex : prix, date et fiche technique du rival de l’iPhone Duo",
+      "url": "https://iphonesoft.fr/2026/12/21/motorola-razr-flex-prix-date-fiche-technique-rival-iphone-duo"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
