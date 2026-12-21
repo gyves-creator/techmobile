@@ -1,0 +1,33 @@
+{
+  "slug": "faux-sms-livraison-comment-eviter-piege-pendant-fetes",
+  "titre": "Faux SMS de livraison : comment éviter le piège pendant les fêtes",
+  "chapeau": "Des escrocs profitent de l'afflux de colis de fin d'année pour envoyer des SMS frauduleux annonçant une livraison. Le message, souvent personnalisé, renvoie vers une page qui vole les données bancaires.",
+  "corps": "## Des SMS de livraison factices ciblent les acheteurs en ligne\nÀ l'approche de Noël, le volume de colis expédiés augmente fortement. Les fraudeurs en profitent pour diffuser de faux textos qui prétendent provenir d'un transporteur ou du site marchand. Le message indique l'arrivée d'un paquet et comporte un lien cliquable. En suivant ce lien, l'utilisateur est redirigé vers une page qui imite le site officiel du transporteur et recueille ses informations personnelles, notamment le numéro de carte bancaire.\n\n## Le mode opératoire repose sur la personnalisation\nLes escrocs utilisent des coordonnées extraites du dark web pour rendre leurs SMS crédibles. Le texte mentionne parfois un numéro de suivi, ce qui renforce l'apparence de légitimité. Le lien peut comporter de subtiles différences : une extension « .com » au lieu de « .fr », ou un tiret supplémentaire dans l'URL. Ces variations sont difficiles à repérer à la lecture rapide.\n\n## Conseils pratiques pour se protéger\n- Dressez la liste de vos achats récents et conservez les références des sites où vous avez commandé. Cette trace vous permettra de vérifier rapidement l'origine d'un éventuel message.\n- Rappelez-vous que les transporteurs et les services postaux n'envoient jamais de SMS demandant un paiement.\n- Examinez attentivement l'URL du lien : comparez‑la avec l'adresse officielle du transporteur et méfiez‑vous des extensions ou caractères inhabituels.\n- Si le texte comporte un numéro de suivi, vérifiez-le sur le site du transporteur en vous y rendant directement, sans passer par le lien fourni.\n- En cas de doute, ne cliquez pas. Vous pouvez transférer le SMS suspect au 33700, le numéro dédié aux signalements d'escroqueries par téléphone.\n\n## Autre alerte de cybersécurité en décembre\nLe même jour, le site de commerce Cdiscount a été victime d'une cyberattaque. Des mots de passe d'utilisateurs ont été compromis. Les clients concernés sont invités à changer immédiatement leur mot de passe et à surveiller leurs comptes bancaires pour détecter d'éventuelles opérations non autorisées.\n\nEn restant vigilant et en suivant ces gestes simples, les consommateurs peuvent réduire le risque d'être piégés par les faux messages de livraison qui se multiplient pendant la période des fêtes.",
+  "mots_cles": [
+    "SMS fraude",
+    "phishing",
+    "livraison",
+    "Cdiscount",
+    "sécurité mobile"
+  ],
+  "rubrique": "arnaques-securite",
+  "publie_le": "2026-12-21T06:08:54+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Saint-Paul-en-Chablais-74-Calvaire-Ancien-Presbytere-Mairie-LaPoste-byRundvald.jpg/1280px-Saint-Paul-en-Chablais-74-Calvaire-Ancien-Presbytere-Mairie-LaPoste-byRundvald.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Rundvald",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Saint-Paul-en-Chablais-74-Calvaire-Ancien-Presbytere-Mairie-LaPoste-byRundvald.jpg",
+    "legende": "The little calvary and the former presbytery of Saint-Paul-en-Chablais, which became the town hall of this commune in Haute-Savoie with part occupied by La Poste.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Saint-Paul-en-Chablais-74-Calvaire-Ancien-Presbytere-Mairie-LaPoste-byRundvald.jpg"
+  },
+  "sources": [
+    {
+      "media": "ici",
+      "titre": "Cadeaux de Noël : méfiez-vous des faux SMS annonçant l'arrivée d'un colis",
+      "url": "https://www.ici.fr/emissions/c-est-pas-vrai/cadeaux-de-noel-mefiez-vous-des-faux-sms-annoncant-l-arrivee-d-un-colis-6807564"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

@@ -1,0 +1,32 @@
+{
+  "slug": "android-canary-2612-nouveau-filtre-couleur-pixel",
+  "titre": "Android Canary 2612 : nouveau filtre de couleur pour les Pixel",
+  "chapeau": "Google a intégré un filtre de couleur réglable dans la version Canary 2612 d’Android. Cette fonction, accessible depuis les paramètres d’accessibilité, est déjà disponible sur les Pixel 6a à Pixel 11.",
+  "corps": "Google a publié la version Canary 2612 d’Android, une compilation de tests qui introduit un filtre de couleur ajustable. Le réglage se trouve dans les paramètres d’accessibilité et permet de modifier la teinte ainsi que l’intensité du filtre grâce à deux curseurs. Un aperçu en temps réel montre l’impact sur les images, les cartes et le texte. Une tuile a également été ajoutée aux réglages rapides pour activer ou désactiver le filtre d’un simple glissement.\n\n## Filtre de couleur ajustable dans Android Canary 2612\nLe filtre vient compléter les options déjà existantes de correction et d’inversion des couleurs. Il reste expérimental et n’est pas encore prévu pour la version stable d’Android. Google précise que les compilations Canary peuvent contenir des bugs et ne sont pas recommandées pour une utilisation quotidienne.\n\n## Appareils compatibles\nLa version Canary 2612, publiée le 15 décembre 2026, prend en charge les smartphones Pixel 6a, Pixel 7, Pixel 8, Pixel 9, Pixel 10, Pixel 11, ainsi que les modèles Pixel Fold et la Pixel Tablet. Le Pixel 10 Pro Fold n’est pas encore inclus, mais son ajout est annoncé pour une prochaine mise à jour. Les Pixel 6 et Pixel 6 Pro ne figurent plus parmi les appareils pris en charge depuis décembre.\n\n## Utilisation et précautions\nPour activer le filtre, ouvrez **Réglages > Accessibilité > Filtre de couleur** puis déplacez les curseurs de teinte et d’intensité selon vos préférences. Un aperçu vous permet de vérifier le rendu avant de valider. Vous pouvez également basculer le filtre depuis la tuile des réglages rapides. Comme il s’agit d’une fonctionnalité expérimentale, il est conseillé de ne pas l’activer sur un appareil principal si vous avez besoin d’une stabilité maximale.\n\nCette mise à jour montre que Google continue d’explorer la personnalisation de l’affichage sur ses appareils, même si le filtre de couleur devra encore être validé avant d’apparaître dans une version officielle d’Android.",
+  "mots_cles": [
+    "Android Canary",
+    "filtre de couleur",
+    "Google Pixel",
+    "mise à jour",
+    "accessibilité"
+  ],
+  "rubrique": "mises-a-jour",
+  "publie_le": "2026-12-21T06:08:59+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Pixel_9_%26_Pixel_9_Pro_Hands-On_Impressions_%28ShoAndTech%29_%282160p_24fps_VP9_LQ-160kbit_Opus%29-00.02.08.000.png/1280px-Pixel_9_%26_Pixel_9_Pro_Hands-On_Impressions_%28ShoAndTech%29_%282160p_24fps_VP9_LQ-160kbit_Opus%29-00.02.08.000.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "ShoAndTech",
+    "licence": "CC BY 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pixel_9_%26_Pixel_9_Pro_Hands-On_Impressions_(ShoAndTech)_(2160p_24fps_VP9_LQ-160kbit_Opus)-00.02.08.000.png",
+    "legende": "Video about the Google Pixel 9 family.",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "droidsoft",
+      "titre": "Google Pixel : cette nouvelle option va changer les couleurs de votre écran",
+      "url": "https://droidsoft.fr/2026/12/20/google-pixel-cette-nouvelle-option-va-changer-les-couleurs-de-votre-ecran/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
