@@ -142,5 +142,15 @@
     "titres_sources": [
       "Messages sur iOS 27 : deux nouveautés pour vos échanges"
     ]
+  },
+  {
+    "titre": "Des entreprises de télécoms utilisent l'IA contre la fraude téléphonique",
+    "texte": "Des opérateurs télécoms déploient des solutions d’intelligence artificielle pour détecter et bloquer les appels frauduleux. Ces systèmes analysent les schémas d’appel afin d’identifier les tentatives d’escroquerie en temps réel.",
+    "rubrique": "arnaques-securite",
+    "publie_le": "2026-12-21T16:38:46+00:00",
+    "titres_sources": [
+      "Des entreprises recourent à l’IA pour s’attaquer à la fraude téléphonique",
+      "Des entreprises de télécoms recourent à l'IA pour s'attaquer à la fraude téléphonique"
+    ]
   }
 ]
