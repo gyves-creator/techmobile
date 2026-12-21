@@ -48,5 +48,14 @@
       "Android Auto sur Samsung Galaxy : Google corrige les problèmes de connexion après One UI 9",
       "Android Auto sur Samsung Galaxy : Google corrige les problèmes de connexion après One UI 9"
     ]
+  },
+  {
+    "titre": "Arnaque WhatsApp sur réservations de vacances touche le Valais",
+    "texte": "Des pirates utilisent des données de réservation volées pour piéger des vacanciers via WhatsApp, notamment dans le canton du Valais. Les victimes reçoivent de faux messages de confirmation et sont incitées à régler des séjours inexistants.",
+    "rubrique": "arnaques-securite",
+    "publie_le": "2026-12-21T10:39:03+00:00",
+    "titres_sources": [
+      "Vacances: une arnaque cible les réservations via WhatsApp"
+    ]
   }
 ]
