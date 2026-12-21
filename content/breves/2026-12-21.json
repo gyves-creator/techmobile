@@ -133,5 +133,14 @@
       "Après SFR, à quoi ressemblerait un marché mobile à trois opérateurs ?",
       "Après SFR, à quoi ressemblerait un marché mobile à trois opérateurs ?"
     ]
+  },
+  {
+    "titre": "iOS 27 ajoute Tapback et réponses personnalisées dans Messages",
+    "texte": "iOS 27 introduit deux nouveautés dans l’application Messages. Les notifications Tapback sont désormais affichées et les réponses suggérées sont personnalisées en fonction du style d’écriture de l’utilisateur.",
+    "rubrique": "mises-a-jour",
+    "publie_le": "2026-12-21T16:08:45+00:00",
+    "titres_sources": [
+      "Messages sur iOS 27 : deux nouveautés pour vos échanges"
+    ]
   }
 ]
