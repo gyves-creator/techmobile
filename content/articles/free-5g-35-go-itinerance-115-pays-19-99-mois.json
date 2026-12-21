@@ -1,0 +1,38 @@
+{
+  "slug": "free-5g-35-go-itinerance-115-pays-19-99-mois",
+  "titre": "Free 5G+ : 35 Go d’itinérance dans 115 pays à 19,99 €/mois",
+  "chapeau": "Le forfait Free 5G+ propose 350 Go en France métropolitaine et 35 Go utilisables à l’étranger dans plus de 115 destinations, le tout pour 19,99 € par mois sans engagement. Les appels, SMS et MMS restent illimités depuis de nombreux pays, mais l’utilisateur doit vérifier la couverture et le tarif applicable après épuisement du volume à l’étranger.",
+  "corps": "Le forfait Free 5G+ s’adresse aux voyageurs qui souhaitent conserver leurs habitudes numériques pendant les fêtes. Au prix de 19,99 € mensuels, il offre une enveloppe de 350 Go en 5G/5G+ sur le territoire français et une réserve de 35 Go à consommer dans plus de 115 pays, parmi lesquels l’Europe, la Suisse, les États‑Unis et le Vietnam. Cette donnée à l’étranger est distincte du volume national et peut être utilisée en 4G ou en 5G selon la couverture locale.\n\n## 350 Go en France, 35 Go à l’étranger\nEn France métropolitaine, l’abonné dispose de 350 Go de connexion mobile. À l’étranger, les 35 Go sont accessibles dans chaque destination répertoriée par Free ; il faut les vérifier séparément via le simulateur en ligne, notamment en cas de voyage avec plusieurs étapes. Si le pays visité n’apparaît pas, l’opérateur recommande de désactiver l’itinérance des données.\n\n## Appels, SMS et MMS illimités depuis plus de 65 destinations\nLe forfait inclut les appels, SMS et MMS illimités depuis la France et depuis plus de 65 pays, dont les DOM, l’Europe et les États‑Unis. Les conditions varient selon la destination : depuis les États‑Unis ou le Canada, les communications couvrent les numéros fixes et mobiles du pays visité ainsi que ceux de France métropolitaine.\n\n## Tarif après épuisement de l’enveloppe à l’étranger et conseils pratiques\nLorsque les 35 Go sont consommés, la connexion reste possible. Free facture alors 0,0013 €/Mo pour les destinations européennes et les DOM ; pour les autres pays, le tarif indiqué dans la brochure tarifaire s’applique. Un SMS gratuit est envoyé à l’arrivée, les frais de ce message suivant les tarifs locaux. La carte SIM ou l’eSIM coûte normalement 10 €, mais elle peut être offerte aux nouveaux abonnés Freebox ou Box 5G sous conditions. Les clients déjà détenteurs d’une Freebox Pop peuvent, sous réserve des conditions de l’offre, bénéficier d’une réduction de 10 € par mois.",
+  "mots_cles": [
+    "Free 5G+",
+    "forfait mobile",
+    "itinérance",
+    "data à l'étranger",
+    "sans engagement"
+  ],
+  "rubrique": "forfaits-operateurs",
+  "publie_le": "2026-12-21T10:08:48+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Freebox_Pop_Server_V8.jpg/1280px-Freebox_Pop_Server_V8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "AmineDu60",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Freebox_Pop_Server_V8.jpg",
+    "legende": "Image de la partie Server de la Freebox Pop",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Freebox Pop Server V8.jpg"
+  },
+  "sources": [
+    {
+      "media": "Teknologik.fr",
+      "titre": "Forfait Free 5G+ à l’étranger : les destinations et les Go inclus",
+      "url": "https://teknologik.fr/high-tech/free-5g-etranger-destinations-internet/"
+    },
+    {
+      "media": "Les Numériques",
+      "titre": "Noël à l’étranger : le forfait Free 5G+ inclut 35 Go dans plus de 115 destinations",
+      "url": "https://www.lesnumeriques.com/forfait-mobile/noel-a-l-etranger-le-forfait-free-5g-inclut-35-go-dans-plus-de-115-destinations-n269723.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

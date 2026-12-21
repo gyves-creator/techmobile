@@ -36,5 +36,17 @@
     "titres_sources": [
       "« Je te vois » : un pirate prend le contrôle de millions d’appareils connectés et révèle une faille majeure"
     ]
+  },
+  {
+    "titre": "Google déploie correctif Android Auto pour Galaxy sous One UI 9",
+    "texte": "Google a publié un correctif pour résoudre les problèmes de connexion d’Android Auto sur les smartphones Samsung Galaxy équipés de One UI 9. Le correctif est en cours de déploiement via les mises à jour système.",
+    "rubrique": "mises-a-jour",
+    "publie_le": "2026-12-21T10:08:51+00:00",
+    "titres_sources": [
+      "Android Auto sur Samsung Galaxy : Google corrige les problèmes de connexion après One UI 9",
+      "One UI 9 : le bug qui perturbait Android Auto sur des Galaxy serait corrigé",
+      "Android Auto sur Samsung Galaxy : Google corrige les problèmes de connexion après One UI 9",
+      "Android Auto sur Samsung Galaxy : Google corrige les problèmes de connexion après One UI 9"
+    ]
   }
 ]
