@@ -1,0 +1,32 @@
+{
+  "slug": "google-antigravity-bientot-disponible-smartphone-creer-applications",
+  "titre": "Google Antigravity bientôt disponible sur smartphone pour créer des applications",
+  "chapeau": "Google prépare le lancement d’une application mobile Antigravity qui permettra à l’IA d’écrire du code à partir d’une simple description. La version iOS et Android arrivera « très vite », selon le responsable de la plateforme.",
+  "corps": "## Une version mobile annoncée pour bientôt\nGoogle a indiqué que son service Antigravity, lancé en novembre 2025, passera bientôt du navigateur aux smartphones. Le responsable de la plateforme, Varun Mohan, a répondu à une demande d’un utilisateur en écrivant « Coming very soon™ ».\n\n## Fonctionnement actuel et accès depuis le téléphone\nAujourd’hui, Antigravity fonctionne sur les ordinateurs Googlebook via une application disponible sur le Play Store. Les agents d’IA, appelés « assistants autonomes », rédigent, compilent et testent le code d’une application à partir d’une description en quelques phrases. Sur smartphone, il faut encore passer par le navigateur web, l’interface étant conçue pour les grands écrans. Les utilisateurs peuvent toutefois profiter de la plateforme en ligne depuis leur mobile, en décrivant leur idée d’application et en suivant l’avancement de la tâche dans le cloud.\n\n## Accès élargi aux comptes gratuits\nInitialement réservés aux formules payantes Pro et Ultra, les agents d’Antigravity sont désormais ouverts aux comptes gratuits, aux abonnés AI Plus et aux personnes en période d’essai de l’offre AI Pro. Cette ouverture signifie que, dès la sortie de l’application mobile, la plupart des utilisateurs pourront lancer la génération d’applications sans frais supplémentaires.\n\n## Que faire dès maintenant ?\nPour les détenteurs d’un Googlebook, il suffit de télécharger l’application depuis le Play Store et de se connecter à son compte Google. Les utilisateurs de smartphones Android ou iOS qui souhaitent tester le service peuvent se rendre sur le site d’Antigravity via le navigateur et suivre les instructions pour décrire leur projet. Il est recommandé de vérifier régulièrement les mises à jour de l’application dans le Play Store ou l’App Store dès qu’elle sera publiée.\n\nLorsque l’application mobile sera disponible, il suffira de lancer une tâche depuis le téléphone, puis de suivre son exécution directement sur l’écran. Cette approche simplifie la création d’applications pour les développeurs amateurs et les professionnels qui souhaitent prototyper rapidement des idées sans passer par un ordinateur de bureau.",
+  "mots_cles": [
+    "Google Antigravity",
+    "IA",
+    "création d'applications",
+    "mobile",
+    "Android"
+  ],
+  "rubrique": "applis-vie-pratique",
+  "publie_le": "2026-12-21T19:08:35+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Googleplex_HQ_%28cropped%29.jpg/1280px-Googleplex_HQ_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Asoundd",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Googleplex_HQ_(cropped).jpg",
+    "legende": "Googleplex Headquarters, Mountain View, US",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "PhonAndroid",
+      "titre": "Google Antigravity va bel et bien débarquer sur votre smartphone, son patron vient de vendre la mèche",
+      "url": "https://www.phonandroid.com/google-antigravity-va-bel-et-bien-debarquer-sur-votre-smartphone-son-patron-vient-de-vendre-la-meche.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
