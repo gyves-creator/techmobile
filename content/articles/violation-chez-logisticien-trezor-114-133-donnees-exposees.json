@@ -1,0 +1,33 @@
+{
+  "slug": "violation-chez-logisticien-trezor-114-133-donnees-exposees",
+  "titre": "Violation chez le logisticien de Trezor : 114 133 données exposées",
+  "chapeau": "Trezor a confirmé qu’une faille chez son prestataire logistique Skladon a rendu publiques les informations personnelles de plus de cent mille clients. La société assure que les éléments de sécurité liés aux portefeuilles crypto n’ont pas été touchés.",
+  "corps": "## Données compromises et portée de la fuite\nLe 14 décembre, Trezor a indiqué que le partenaire logistique Skladon avait divulgué les noms, numéros de téléphone, adresses e‑mail, adresses de livraison et détails de commande de 114 133 clients. Les informations étaient réparties en deux lots : 10 169 dossiers correspondant à des achats effectués entre le 8 novembre et le 4 décembre, et 103 964 dossiers plus anciens, majoritairement de 2021.\n\n## Risques d’hameçonnage ciblé\nDes victimes ont signalé la réception de messages d’hameçonnage personnalisés faisant référence à leurs achats réels, augmentant le danger de fraudes ciblées. Le texte d’un tel SMS n’est pas reproduit, mais il incite généralement à cliquer sur un lien ou à communiquer des informations complémentaires.\n\n## Réactions de Trezor et mesures à prendre\nTrezor précise que ses propres systèmes restent intacts et que les identifiants de sécurité sensibles – seeds de récupération, codes PIN et phrases de passe – n’ont pas été exposés. La société invite les utilisateurs à rester vigilants : ne pas cliquer sur des liens contenus dans des messages inattendus, transférer tout SMS suspect au 33700 et signaler l’incident sur le site cybermalveillance.gouv.fr. Il est recommandé de changer les mots de passe associés aux comptes liés aux achats et d’informer son opérateur téléphonique si des appels ou SMS frauduleux sont perçus. En cas de doute sur une transaction financière, il convient de contacter immédiatement sa banque pour faire opposition.\n\nCes consignes visent à limiter l’exploitation des données divulguées et à protéger les utilisateurs contre les tentatives de phishing qui s’appuient sur les informations déjà connues.",
+  "mots_cles": [
+    "violation de données",
+    "phishing",
+    "Trezor",
+    "sécurité mobile",
+    "société logistique"
+  ],
+  "rubrique": "arnaques-securite",
+  "publie_le": "2026-12-21T13:38:40+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Book_returns_box%2C_Kaitaia.JPG/1280px-Book_returns_box%2C_Kaitaia.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Michal Klajban",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Book_returns_box,_Kaitaia.JPG",
+    "legende": "Book returns box in front of library, Kaitaia, New Zealand",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Book returns box, Kaitaia.JPG"
+  },
+  "sources": [
+    {
+      "media": "The Currency Analytics France",
+      "titre": "La violation de Trezor expose les données de 114 133 clients via un partenaire logistique",
+      "url": "https://fr.thecurrencyanalytics.com/dernieres-informations/trezor-violation-donnees-114133-clients-partenaire-logistique"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
