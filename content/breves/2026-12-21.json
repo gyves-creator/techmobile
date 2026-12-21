@@ -27,5 +27,14 @@
     "titres_sources": [
       "Argenta, bpost, Eurostar : les pirates profitent des failles avant que l’IA ne riposte"
     ]
+  },
+  {
+    "titre": "Un hacker contrôle des millions d’appareils Govee via une clé faible",
+    "texte": "Un hacker a pu prendre le contrôle de millions d’appareils connectés de la marque Govee, dont des ampoules, en exploitant une clé de sécurité facile à deviner. La faille, qualifiée de majeure, expose les utilisateurs à d’éventuelles intrusions.",
+    "rubrique": "arnaques-securite",
+    "publie_le": "2026-12-21T09:38:59+00:00",
+    "titres_sources": [
+      "« Je te vois » : un pirate prend le contrôle de millions d’appareils connectés et révèle une faille majeure"
+    ]
   }
 ]
