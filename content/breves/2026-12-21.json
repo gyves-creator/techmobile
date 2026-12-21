@@ -75,5 +75,33 @@
     "titres_sources": [
       "La violation de Trezor expose les données de 114 133 clients via un partenaire logistique"
     ]
+  },
+  {
+    "titre": "Philips présente un smartphone d'entrée de gamme à 6,56 pouces",
+    "texte": "Philips a présenté un nouveau smartphone d’entrée de gamme doté d’un écran IPS de 6,56 pouces, d’une batterie de 5000 mAh et d’un stockage extensible. Il intègre un processeur à huit cœurs, sans que le prix officiel soit communiqué.",
+    "rubrique": "telephones",
+    "publie_le": "2026-12-21T11:38:50+00:00",
+    "titres_sources": [
+      "Philips dévoile un smartphone abordable avec un écran de 6,56 pouces, une batterie de 5000 mAh et un stockage extensible",
+      "Philips dévoile un smartphone abordable avec un écran de 6,56 pouces, une batterie de 5000 mAh et un stockage extensible"
+    ]
+  },
+  {
+    "titre": "One UI 9.5 propose trois fonctions pour simplifier les voyages",
+    "texte": "One UI 9.5 introduit trois nouvelles fonctions destinées à simplifier les déplacements avec un téléphone Galaxy. Elles permettent de gérer les cartes SIM, de consulter la météo locale et d’accéder rapidement aux e‑mails de voyage.",
+    "rubrique": "mises-a-jour",
+    "publie_le": "2026-12-21T11:38:50+00:00",
+    "titres_sources": [
+      "3 façons dont One UI 9.5 facilitera vos voyages avec votre téléphone Galaxy"
+    ]
+  },
+  {
+    "titre": "Un tiers des Français déclarent avoir subi des arnaques à la consommation",
+    "texte": "Plus d’un tiers des Français affirment avoir été victimes d’arnaques à la consommation cette année. La direction de la répression des fraudes estime les pertes à près de 12 milliards d’euros.",
+    "rubrique": "arnaques-securite",
+    "publie_le": "2026-12-21T11:38:50+00:00",
+    "titres_sources": [
+      "Plus d’un tiers des Français disent avoir été victimes d'arnaques à la consommation cette année"
+    ]
   }
 ]
