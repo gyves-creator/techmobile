@@ -7,5 +7,25 @@
     "titres_sources": [
       "Samsung assomme le marché des smartphones avec cette double offre sur le Galaxy S26"
     ]
+  },
+  {
+    "titre": "Google conseille de redémarrer le Pixel avant le retour stable",
+    "texte": "Google conseille de redémarrer les smartphones Pixel avant de quitter la version bêta Android 18 et de revenir à la version stable, afin de réduire un risque d’affichage. Cette manipulation ne menace pas la perte de données.",
+    "rubrique": "mises-a-jour",
+    "publie_le": "2026-12-21T07:38:55+00:00",
+    "titres_sources": [
+      "Android 18 bêta : redémarrez votre Pixel avant de revenir à la version stable",
+      "Android 18 bêta : redémarrez votre Pixel avant de revenir à la version stable",
+      "Android 18 bêta : redémarrez votre Pixel avant de revenir à la version stable"
+    ]
+  },
+  {
+    "titre": "Cyberattaques récurrentes exploitent failles avant riposte de l’IA",
+    "texte": "Depuis novembre, des pirates informatiques exploitent des vulnérabilités pour attaquer des réseaux d’organisations telles qu’Argenta, bpost, Eurostar, l’ULB, Carrefour, Delhaize ou le SPF Finances. Ces incidents surviennent avant que les systèmes d’IA ne puissent réagir.",
+    "rubrique": "arnaques-securite",
+    "publie_le": "2026-12-21T07:38:55+00:00",
+    "titres_sources": [
+      "Argenta, bpost, Eurostar : les pirates profitent des failles avant que l’IA ne riposte"
+    ]
   }
 ]
