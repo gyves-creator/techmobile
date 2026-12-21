@@ -103,5 +103,24 @@
     "titres_sources": [
       "Plus d’un tiers des Français disent avoir été victimes d'arnaques à la consommation cette année"
     ]
+  },
+  {
+    "titre": "Justice : la banque responsable d’une arnaque WhatsApp de 4 000 €",
+    "texte": "Une victime d’une escroquerie via WhatsApp a perdu 4 000 € et la justice a donné raison à sa banque. Le tribunal a jugé que la banque devait assumer la responsabilité du préjudice.",
+    "rubrique": "arnaques-securite",
+    "publie_le": "2026-12-21T12:08:45+00:00",
+    "titres_sources": [
+      "Cette arnaque WhatsApp lui coûte 4 000 € : la justice donne raison à sa banque",
+      "Cette arnaque WhatsApp lui coûte 4 000 € : la justice donne raison à sa banque"
+    ]
+  },
+  {
+    "titre": "Forfait avec téléphone en panne : l’opérateur doit réparer ou remplacer",
+    "texte": "Un consommateur ayant acheté un téléphone avec son forfait signale une panne et exige la prise en charge. Le règlement prévoit que l’opérateur, en tant que vendeur, doit réparer ou remplacer l’appareil pendant deux ans, voire annuler le forfait.",
+    "rubrique": "forfaits-operateurs",
+    "publie_le": "2026-12-21T12:08:45+00:00",
+    "titres_sources": [
+      "Téléphone acheté avec un forfait en panne : l'opérateur est le vendeur, c'est à lui de le réparer"
+    ]
   }
 ]
