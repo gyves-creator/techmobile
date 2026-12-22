@@ -131,5 +131,14 @@
       "Fin des mises à jour de sécurité d’iOS 26 pour les iPhone : le passage à iOS 27 devient nécessaire",
       "Fin des mises à jour de sécurité d’iOS 26 pour les iPhone : le passage à iOS 27 devient nécessaire"
     ]
+  },
+  {
+    "titre": "Apple suspend les correctifs pour iOS 26 sur iPhone",
+    "texte": "Apple ne publie plus de correctif de sécurité pour les iPhone fonctionnant sous iOS 26. La société semble privilégier le déploiement d’iOS 27.",
+    "rubrique": "mises-a-jour",
+    "publie_le": "2026-12-22T15:39:20+00:00",
+    "titres_sources": [
+      "iPhone : Apple semble arrêter les correctifs d’iOS 26"
+    ]
   }
 ]
