@@ -121,5 +121,15 @@
       "WhatsApp pourra bientôt vous envoyer des e-mails",
       "Les e-mails de WhatsApp arrivent pour les messages et appels manqués"
     ]
+  },
+  {
+    "titre": "Fin des mises à jour de sécurité iOS 26, iOS 27 requis",
+    "texte": "Apple would stop providing security updates for iOS 26 on iPhone, making the upgrade to iOS 27 mandatory. The transition period between iOS 26 and iOS 27 has ended, so devices still running iOS 26 will no longer receive patches.",
+    "rubrique": "mises-a-jour",
+    "publie_le": "2026-12-22T15:08:46+00:00",
+    "titres_sources": [
+      "Fin des mises à jour de sécurité d’iOS 26 pour les iPhone : le passage à iOS 27 devient nécessaire",
+      "Fin des mises à jour de sécurité d’iOS 26 pour les iPhone : le passage à iOS 27 devient nécessaire"
+    ]
   }
 ]
