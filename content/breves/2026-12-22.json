@@ -37,5 +37,35 @@
       "\"J’avais un SMS avec une photo et un vocal\": attention aux arnaques des faux livreurs à l’approche de Noël",
       "\"J’avais un SMS avec une photo et un vocal\": attention aux arnaques des faux livreurs à l’approche de Noël"
     ]
+  },
+  {
+    "titre": "iOS 27.3.1 corrige trois failles de sécurité",
+    "texte": "Apple a publié iOS 27.3.1, qui corrige trois vulnérabilités, dont une susceptible d’avoir déjà été exploitée dans une attaque ciblée. La mise à jour est disponible pour les iPhone compatibles.",
+    "rubrique": "mises-a-jour",
+    "publie_le": "2026-12-22T09:38:41+00:00",
+    "titres_sources": [
+      "iOS 27.3.1 disponible : Apple corrige trois failles, dont une peut-être exploitée dans une attaque ciblée",
+      "iOS 27.3.1 corrige une faille de l’iPhone peut-être déjà exploitée",
+      "Apple corrige une faille de sécurité déjà corrigée en août",
+      "iOS 27.3.1 : les trois failles de sécurité corrigées"
+    ]
+  },
+  {
+    "titre": "Galaxy A57 5G à 391,23 € sur AliExpress",
+    "texte": "Le Samsung Galaxy A57 5G, équipé d’un écran OLED 120 Hz, d’une protection IP68 et de six ans de mises à jour, se vend à 391,23 € pour la déclinaison 8 Go/256 Go, contre 609 € en magasin.",
+    "rubrique": "telephones",
+    "publie_le": "2026-12-22T09:38:41+00:00",
+    "titres_sources": [
+      "Ce smartphone Samsung Galaxy A57 5G à écran OLED 120 Hz passe à 391,23€ sur AliExpress"
+    ]
+  },
+  {
+    "titre": "RED by SFR propose forfait 5G 120 Go à 12,99 €",
+    "texte": "RED by SFR propose un forfait 5G de 120 Go à 12,99 € par mois, sans engagement, avec activation eSIM en quelques minutes. L’offre inclut la mise en service rapide d’un smartphone.",
+    "rubrique": "forfaits-operateurs",
+    "publie_le": "2026-12-22T09:38:41+00:00",
+    "titres_sources": [
+      "Un smartphone sous le sapin ? RED by SFR l’active en quelques minutes"
+    ]
   }
 ]
