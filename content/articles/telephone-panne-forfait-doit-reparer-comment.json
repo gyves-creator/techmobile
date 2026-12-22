@@ -1,0 +1,33 @@
+{
+  "slug": "telephone-panne-forfait-doit-reparer-comment",
+  "titre": "Téléphone en panne avec forfait : qui doit le réparer et comment",
+  "chapeau": "Lorsque le smartphone acheté à prix réduit avec un forfait s’arrête de fonctionner, c’est l’opérateur qui assure la réparation ou le remplacement grâce à la garantie légale de conformité. L’abonné doit garder sa facture, contacter le service dédié et sait que la ligne reste facturée pendant l’intervention.",
+  "corps": "## Garantie légale de conformité : responsabilité de l’opérateur\nLe smartphone vendu à 1 € avec un forfait de 24 mois, ou payé en plusieurs fois, doit fonctionner pendant deux ans. En cas de panne, comme l’arrêt complet au dixième mois, la loi (article L217‑3) considère le défaut comme présumé d’origine et impose au vendeur de le réparer ou le remplacer gratuitement. L’opérateur, qui a vendu le téléphone avec le forfait, est donc le responsable, quel que soit le mode de paiement.\n\n## Déroulement de la prise en charge chez les principaux opérateurs\n- **Free** : la page d’assistance indique une garantie de deux ans à compter de la date de facturation. L’abonné doit appeler le 3244 après un diagnostic téléphonique et fournir la facture du téléphone. Le service ne concerne que les appareils achetés chez Free.\n- **Orange** : pour un téléphone hors garantie, l’opérateur oriente vers le réparateur partenaire Save. Selon la page mise à jour le 28 mai 2026, « Dans 60 % des cas, la réparation est réalisée dans les 2 h ». Cette prise en charge relève de l’assurance, pas de la garantie légale.\n- **SFR** et **Bouygues Telecom** : la règle légale est la même que chez Free et Orange. L’abonné peut choisir entre réparation et remplacement, sans frais, et doit remettre le téléphone à l’opérateur.\n\n## Impact sur le forfait pendant la réparation\nLe forfait et le téléphone restent deux contrats distincts. Pendant que le smartphone est au réparateur, la ligne continue d’être facturée et l’engagement poursuit son cours. La réparation ou le remplacement doit intervenir dans un délai maximal de 30 jours après la demande, selon l’article L217‑28, et le temps passé au SAV suspend la garantie restante, qui reprend à la remise du téléphone. Aucun opérateur n’est tenu de prêter un appareil de substitution.\n\n## Conseils pratiques pour l’abonné\n- Conserver la facture du téléphone dès l’achat.\n- Contacter le service client de l’opérateur (par exemple le 3244 chez Free) dès la première panne.\n- Utiliser la carte SIM dans un autre appareil non verrouillé ou la faire désimlocker si nécessaire.\n- Vérifier régulièrement que le forfait reste adapté aux besoins, la ligne restant facturée même sans téléphone.",
+  "mots_cles": [
+    "garantie conformité",
+    "réparation smartphone",
+    "forfait mobile",
+    "opérateur télécom",
+    "ligne facturée"
+  ],
+  "rubrique": "forfaits-operateurs",
+  "publie_le": "2026-12-22T06:10:07+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Cell_tower_2.webp/1280px-Cell_tower_2.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Wikideas1",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Cell_tower_2.webp",
+    "legende": "Cell tower",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Cell tower 2.webp"
+  },
+  "sources": [
+    {
+      "media": "JeChange",
+      "titre": "Téléphone acheté avec un forfait en panne : l'opérateur est le vendeur, c'est à lui de le réparer",
+      "url": "https://www.jechange.fr/telecom/mobile/news/telephone-achete-avec-forfait-panne-operateur-vendeur-doit-reparer"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

@@ -1,0 +1,33 @@
+{
+  "slug": "google-deploie-correctif-android-auto-galaxy-one-ui-9",
+  "titre": "Google déploie un correctif Android Auto pour les Galaxy sous One UI 9",
+  "chapeau": "Google a annoncé la diffusion d’un correctif destiné à résoudre les dysfonctionnements d’Android Auto rencontrés après l’installation de One UI 9 sur les smartphones Samsung Galaxy. Les utilisateurs sont invités à mettre à jour leur appareil pour rétablir les connexions filaires et sans fil avec le système multimédia du véhicule.",
+  "corps": "## Correctif déployé pour Android Auto\nAprès le déploiement de la surcouche One UI 9, basée sur Android 17, plusieurs propriétaires de smartphones Samsung Galaxy ont signalé des lenteurs, des saccades et des pertes de connexion avec Android Auto, que ce soit en mode filaire ou sans fil. Les problèmes ont été rapportés sur différents modèles, sans qu’une liste exhaustive ne soit communiquée. Google a confirmé qu’un correctif était en cours de diffusion afin de rétablir le bon fonctionnement de l’application de navigation et des services associés dans le tableau de bord du véhicule.\n\n## Comment installer la mise à jour\nPour bénéficier du correctif, il suffit de rechercher la mise à jour système dans les paramètres du téléphone : **Paramètres > Système > Mise à jour du système** (l’intitulé peut varier légèrement selon la marque). La mise à jour apparaît dès qu’elle est disponible et s’installe en quelques minutes. Une fois le correctif appliqué, les utilisateurs peuvent retester la connexion Android Auto, en privilégiant d’abord le câble USB puis, si le problème persiste, la connexion sans fil.\n\n## Astuces supplémentaires\nSi la connexion reste instable après la mise à jour, il est recommandé de désinstaller puis de réinstaller l’application Android Auto depuis le Play Store, puis de réinitialiser l’appairage Bluetooth et Wi‑Fi avec le véhicule. En cas de difficultés persistantes, les forums d’assistance de Samsung et de Google restent les principaux canaux d’échange entre les usagers et les équipes techniques.",
+  "mots_cles": [
+    "Android Auto",
+    "One UI 9",
+    "Samsung Galaxy",
+    "mise à jour",
+    "connexion automobile"
+  ],
+  "rubrique": "mises-a-jour",
+  "publie_le": "2026-12-22T06:09:10+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/IPhone_First_Generation.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Carl Berkeley from Riverside California",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:IPhone_First_Generation.jpg",
+    "legende": "Apple portable media got a major upggrade with the introduction of the iPhone. Originally announced on January 9, 2007 Apple entered the market with its first Smart Phone market. With it signature tou",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:IPhone First Generation.jpg"
+  },
+  "sources": [
+    {
+      "media": "Planet Sans fil",
+      "titre": "Android Auto sur Samsung Galaxy : Google corrige les problèmes de connexion après One UI 9",
+      "url": "https://www.planet-sansfil.com/automobile/android-auto-samsung-one-ui-9-probleme-connexion-correctif/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
