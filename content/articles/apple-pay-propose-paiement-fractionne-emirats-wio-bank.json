@@ -1,0 +1,32 @@
+{
+  "slug": "apple-pay-propose-paiement-fractionne-emirats-wio-bank",
+  "titre": "Apple Pay propose le paiement fractionné aux Émirats avec Wio Bank",
+  "chapeau": "Depuis le 21 décembre 2026, les clients de Wio Bank aux Émirats arabes unis peuvent choisir le paiement en plusieurs fois directement dans Apple Pay. Cette fonctionnalité, déjà disponible sur d’autres marchés, est proposée sans que Apple ne finance les crédits, les conditions restant à la charge de la banque.",
+  "corps": "## Fonctionnement du paiement fractionné dans Apple Pay\nApple Pay intègre désormais une option **Pay Later** pour les titulaires d’une carte *Wio Bank Personal* aux Émirats arabes unis. Au moment de régler un achat, que ce soit en magasin avec un iPhone ou dans une application ou un site web compatible depuis un iPhone ou un iPad, l’utilisateur peut sélectionner l’option de paiement différé. L’écran indique alors les échéanciers proposés ; l’utilisateur choisit la durée qui lui convient et confirme. Avant la validation finale, un récapitulatif des remboursements à venir apparaît.\n\n## Ce que l'utilisateur doit vérifier\nCette offre dépend de l’éligibilité du client et de l’approbation du prêteur. Les conditions tarifaires, le nombre de mensualités possibles ainsi que les éventuels frais ou taux d’intérêt sont définis par Wio Bank et ne sont pas communiqués par Apple. Certains achats, notamment les abonnements, peuvent être exclus du dispositif. Pour profiter du service, il suffit d’ouvrir l’application Wallet, de lancer le paiement habituel, puis de choisir **Pay Later** lorsqu’il apparaît. En cas de doute, il est recommandé de consulter les informations fournies par Wio Bank ou de contacter le service client de la banque.\n\nLe paiement fractionné via Apple Pay était déjà disponible en France depuis décembre 2025, grâce à un partenariat avec Klarna, et a été introduit aux États-Unis via PayPal Pay Later. Apple a cessé son propre service *Apple Pay Later* en 2024 ; depuis, ce sont les banques et autres partenaires qui conservent la maîtrise du crédit, de l’évaluation des risques et du suivi des remboursements, Apple ne fournissant que l’infrastructure technique.\n\nLes utilisateurs qui souhaitent tester cette nouveauté doivent s’assurer que leur appareil exécute une version d’iOS compatible avec les dernières mises à jour d’Apple Pay et que leur carte Wio Bank Personal est bien enregistrée dans Wallet. En cas de problème, ils peuvent signaler l’incident à leur banque ou, le cas échéant, à l’ANSSI via le site cybermalveillance.gouv.fr.",
+  "mots_cles": [
+    "Apple Pay",
+    "paiement fractionné",
+    "Wio Bank",
+    "Émirats arabes unis",
+    "Pay Later"
+  ],
+  "rubrique": "applis-vie-pratique",
+  "publie_le": "2026-12-22T17:39:04+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Aerial_view_of_Apple_Park_dllu.jpg/1280px-Aerial_view_of_Apple_Park_dllu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Daniel L. Lu (user:dllu)",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Apple_Park_dllu.jpg",
+    "legende": "Aerial view of Apple Park , the corporate headquarters of Apple Inc. , located in Cupertino , California . The roof is covered in solar panels with an output of 17 MW p , making it one of the biggest ",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "iPhoneAddict.fr",
+      "titre": "Apple Pay : le paiement en plusieurs fois débarque aux Émirats arabes unis avec Wio Bank",
+      "url": "https://iphoneaddict.fr/post/news-441642-apple-pay-paiement-plusieurs-debarque-emirats-arabes-unis-wio-bank"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
