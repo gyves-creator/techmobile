@@ -7,5 +7,26 @@
     "titres_sources": [
       "Votre IBAN a fuité ? La CNIL conseille de vérifier qui peut prélever de l’argent sur votre compte"
     ]
+  },
+  {
+    "titre": "Android 18 Bêta 2 déployée sur 22 modèles Pixel dès le 17 décembre",
+    "texte": "Google a lancé la version beta 2 d’Android 18 (DP21.261204.009) sur 22 appareils Pixel le 17 décembre, corrigeant 11 bugs. Le déploiement avance de plus de deux mois et inclut un avertissement OTA.",
+    "rubrique": "mises-a-jour",
+    "publie_le": "2026-12-23T08:38:53+00:00",
+    "titres_sources": [
+      "Android 18 Bêta 2 sur Pixel : 11 bugs corrigés et calendrier accéléré",
+      "Android 18 Bêta 2 sur Pixel : 11 bugs corrigés et calendrier accéléré",
+      "Android 18 Bêta 2 sur Pixel : 11 bugs corrigés et calendrier accéléré",
+      "Android 18 Bêta 2 sur Pixel : 11 bugs corrigés et calendrier accéléré"
+    ]
+  },
+  {
+    "titre": "Six résolutions proposées pour sécuriser sa vie numérique en 2027",
+    "texte": "La Dépêche a publié six gestes simples destinés à réduire les risques de piratage et d’usurpation d’identité, face à l’augmentation des vols de données et des escroqueries sophistiquées.",
+    "rubrique": "arnaques-securite",
+    "publie_le": "2026-12-23T08:38:53+00:00",
+    "titres_sources": [
+      "Cyberattaques : six bonnes résolutions pour mieux protéger sa vie numérique en 2027"
+    ]
   }
 ]
