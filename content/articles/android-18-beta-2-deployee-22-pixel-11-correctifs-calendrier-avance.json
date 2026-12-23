@@ -1,0 +1,32 @@
+{
+  "slug": "android-18-beta-2-deployee-22-pixel-11-correctifs-calendrier-avance",
+  "titre": "Android 18 Beta 2 déployée sur 22 Pixel : 11 correctifs et calendrier avancé",
+  "chapeau": "Google a lancé Android 18 Beta 2 le 17 décembre 2026 pour 22 modèles de smartphones Pixel. La version DP21.261204.009 apporte onze correctifs de stabilité et intègre le correctif de sécurité du 5 décembre.",
+  "corps": "## Android 18 Beta 2 : version et déploiement\nLe build DP21.261204.009, publié le 17 décembre 2026, constitue la deuxième bêta d’Android 18. Il inclut le correctif de sécurité du 5 décembre 2026 ainsi les services Google Play 26.41.31. Cette mouture repose sur l’API 38 et cible les 22 appareils Pixel compatibles, dont les modèles récents de la gamme Pixel 7 et Pixel 8.\n\n## Principaux correctifs\nParmi les onze bugs résolus, le plus remarqué débloque l’accès à Microsoft Teams, qui échouait dans la première bêta. Quatre plantages majeurs disparaissent : l’écran noir du Pixel Launcher lorsqu’une icône est déplacée, un crash sur l’écran de verrouillage avec code PIN ou PIN SIM, le gel de l’appareil à l’ouverture d’une bulle d’application, et un crash de System UI après avoir sélectionné le bouton « Définir » d’un texte surligné. Au quotidien, le clavier ne masque plus les réponses rapides dans les notifications pendant la lecture multimédia et les messages envoyés depuis le volet ne sont plus tronqués. Le geste « Circle to Search » ne se déclenche plus par erreur lors du retour ou du passage aux applications récentes. Du côté des développeurs, Google a restauré la classe Java java.lang.invoke.SwitchPoint, corrigé l’API Wi‑Fi ScanResult.getWifiStandard et supprimé une SecurityException dans Health Connect après la révocation automatique d’autorisations inutilisées.\n\n## Comment accéder à la bêta\nLa mise à jour reste une version de test ; elle n’est pas destinée à un usage quotidien. Les utilisateurs souhaitant l’essayer peuvent se rendre dans **Paramètres > Système > Mise à jour du système**, puis sélectionner le programme Android Beta. La bêta ne doit pas être installée sur un appareil principal sans sauvegarde préalable.\n\nGoogle vise la stabilité de la plateforme (API SDK et NDK figées à la version 38) pour février 2027, avant une version stable prévue au deuxième trimestre 2027, qui constituera la seule mise à jour annuelle incluant des changements susceptibles d’impacter les applications.",
+  "mots_cles": [
+    "Android 18",
+    "bêta",
+    "Pixel",
+    "correctifs",
+    "mise à jour"
+  ],
+  "rubrique": "mises-a-jour",
+  "publie_le": "2026-12-23T10:08:47+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Pixel_9_%26_Pixel_9_Pro_Hands-On_Impressions_%28ShoAndTech%29_%282160p_24fps_VP9_LQ-160kbit_Opus%29-00.02.08.000.png/1280px-Pixel_9_%26_Pixel_9_Pro_Hands-On_Impressions_%28ShoAndTech%29_%282160p_24fps_VP9_LQ-160kbit_Opus%29-00.02.08.000.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "ShoAndTech",
+    "licence": "CC BY 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pixel_9_%26_Pixel_9_Pro_Hands-On_Impressions_(ShoAndTech)_(2160p_24fps_VP9_LQ-160kbit_Opus)-00.02.08.000.png",
+    "legende": "Video about the Google Pixel 9 family.",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "EcranMobile.fr",
+      "titre": "Android 18 Bêta 2 sur Pixel : 11 bugs corrigés et calendrier accéléré",
+      "url": "https://www.ecranmobile.fr/actu/i/99123885/android-18-beta-2-pixel-correctifs-calendrier"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
