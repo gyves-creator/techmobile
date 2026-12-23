@@ -1,0 +1,32 @@
+{
+  "slug": "apple-corrige-faille-zero-day-iphone-ipad-avant-noel",
+  "titre": "Apple corrige une faille zero‑day sur iPhone et iPad avant Noël",
+  "chapeau": "Apple a publié une mise à jour iOS/iPadOS pour neutraliser une vulnérabilité dite zero‑day pouvant servir à des attaques sophistiquées. Les utilisateurs suisses d’iPhone et d’iPad sont invités à installer le correctif dès maintenant via les réglages.",
+  "corps": "Apple a publié, le 23 décembre 2026, une mise à jour corrective pour iOS et iPadOS. Elle vise à éliminer une faille zero‑day qui aurait pu être exploitée dans le cadre d’attaques d’espionnage numérique ciblant les appareils mobiles.\n\n## Une faille zero‑day neutralisée\nLa faille, qualifiée de « zero‑day », désigne une vulnérabilité inconnue des éditeurs jusqu’à son exploitation. Selon Apple, elle pouvait permettre à un acteur malveillant d’exécuter du code à distance, de voler des données ou de prendre le contrôle partiel du dispositif. La société n’a pas précisé le nombre d’appareils affectés, mais rappelle que les systèmes d’exploitation mobiles restent des cibles privilégiées pour les opérations d’espionnage.\n\n## Comment installer le correctif\nLes détenteurs d’iPhone et d’iPad sous iOS ou iPadOS doivent vérifier la disponibilité du correctif dans les paramètres de l’appareil. La procédure consiste à ouvrir **Réglages**, sélectionner **Général**, puis **Mise à jour logicielle**. Si la mise à jour apparaît, il suffit de la télécharger et de l’installer. Apple recommande d’effectuer cette opération dès que possible, même si le téléphone est en cours d’utilisation, afin de réduire le risque d’exposition.\n\n## Bonnes pratiques supplémentaires\nMême après l’installation du correctif, il est prudent de rester vigilant. Les utilisateurs doivent éviter de cliquer sur des liens suspects reçus par SMS ou courriel, et signaler tout message frauduleux au 33700. En cas de doute sur la sécurité d’un compte en ligne, il est conseillé de changer le mot de passe depuis un appareil sécurisé et de surveiller les notifications d’activités inhabituelles. Ces gestes simples contribuent à renforcer la protection des données personnelles sur mobile.",
+  "mots_cles": [
+    "Apple",
+    "vulnérabilité",
+    "mise à jour iOS",
+    "zero‑day",
+    "sécurité mobile"
+  ],
+  "rubrique": "arnaques-securite",
+  "publie_le": "2026-12-23T13:08:53+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Aerial_view_of_Apple_Park_dllu.jpg/1280px-Aerial_view_of_Apple_Park_dllu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Daniel L. Lu (user:dllu)",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Apple_Park_dllu.jpg",
+    "legende": "Aerial view of Apple Park , the corporate headquarters of Apple Inc. , located in Cupertino , California . The roof is covered in solar panels with an output of 17 MW p , making it one of the biggest ",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "s2pmag",
+      "titre": "Le Brief Tech du 23 décembre 2026 : Google Antigravity sur mobile, Apple face à une faille critique et Nvidia sous pression",
+      "url": "https://s2pmag.ch/le-brief-tech-du-23-decembre-2026-google-antigravity-sur-mobile-apple-face-a-une-faille-critique-et-nvidia-sous-pression/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

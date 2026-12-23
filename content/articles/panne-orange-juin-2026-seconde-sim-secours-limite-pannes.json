@@ -1,0 +1,33 @@
+{
+  "slug": "panne-orange-juin-2026-seconde-sim-secours-limite-pannes",
+  "titre": "Panne Orange juin 2026 : la seconde SIM, secours limité aux pannes",
+  "chapeau": "Le 29 juin 2026, une panne a interrompu les appels 4G et 5G d'Orange et Sosh pendant plusieurs heures. Une carte SIM d’un autre opérateur insérée dans un téléphone de secours permettait de rester joignable, mais ce dispositif ne fonctionne pas lors d’une coupure d’électricité généralisée.",
+  "corps": "## Panne d'Orange le 29 juin 2026\nEntre 4 h et 11 h du matin, les abonnés d’Orange et de sa filiale Sosh n’ont plus pu passer d’appels en 4G ni en 5G. Downdetector a recensé plus de 2 030 signalements au pic de l’incident. Les appels Wi‑Fi étaient également perturbés pour une partie des clients.\n\n## Coupure d'électricité le 16 septembre 2026\nLors des coupures de courant qui ont touché la région parisienne et son nord le 16 septembre, Orange, SFR, Bouygues Telecom et Free ont tous vu leurs antennes s’éteindre. Les réserves d’énergie des sites mobiles se limitent généralement à 20‑30 minutes, seules quelques installations critiques disposent de batteries dépassant les deux heures. Ainsi, lorsqu’une zone entière perd le courant, toutes les antennes, quel que soit l’opérateur, s’arrêtent et le téléphone de secours ne peut plus passer d’appel.\n\n## Comment préparer une ligne de secours\nLe 112 fonctionne via n’importe quel opérateur, à condition qu’une carte SIM soit insérée dans le téléphone. Pour se prémunir d’une panne d’opérateur, il est recommandé de garder une seconde SIM d’un réseau distinct, idéalement en prépayé. Le forfait prépayé de Free, à 5 €, reste actif 30 jours après la recharge et la ligne survit jusqu’à 11 mois sans nouvelle recharge, ce qui en fait la solution la moins coûteuse pour un téléphone de secours. En comparaison, chez Orange, une recharge de 5 € ne prolonge la ligne que d’un mois au‑delà des 6 jours de crédit, tandis que 10 € offrent six mois d’utilisation.\n\nEn pratique, l’utilisateur doit insérer la seconde carte dans un téléphone dédié, vérifier régulièrement que le crédit est suffisant et s’assurer que le réseau choisi diffère de celui de la ligne principale. Cette précaution garantit la continuité des appels en cas de panne d’opérateur, mais ne protège pas contre les interruptions liées à une perte d’alimentation généralisée.",
+  "mots_cles": [
+    "panne mobile",
+    "seconde SIM",
+    "coupure d'électricité",
+    "prépayé",
+    "antennes"
+  ],
+  "rubrique": "forfaits-operateurs",
+  "publie_le": "2026-12-23T13:08:48+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Cell_tower.webp/1280px-Cell_tower.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Wikideas1",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Cell_tower.webp",
+    "legende": "Cell tower",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Cell tower.webp"
+  },
+  "sources": [
+    {
+      "media": "JeChange",
+      "titre": "Panne d'opérateur ou coupure de courant : le téléphone de secours ne sert que dans un cas sur deux",
+      "url": "https://www.jechange.fr/telecom/mobile/news/telephone-secours-panne-operateur-coupure-courant-un-cas-sur-deux"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
