@@ -47,5 +47,24 @@
       "Panne d'opérateur ou coupure de courant : le téléphone de secours ne sert que dans un cas sur deux",
       "Panne d'opérateur ou coupure de courant : le téléphone de secours ne sert que dans un cas sur deux"
     ]
+  },
+  {
+    "titre": "WhatsApp lance protection anticipée contre piratage futur",
+    "texte": "WhatsApp active une nouvelle fonction de protection pour ses trois milliards d’utilisateurs afin de contrer un piratage hypothétique. Un message intercepté aujourd’hui pourrait être décrypté dans une décennie ou plus par des machines futures.",
+    "rubrique": "applis-vie-pratique",
+    "publie_le": "2026-12-23T10:38:45+00:00",
+    "titres_sources": [
+      "WhatsApp déploie une nouvelle protection pour ses 3 milliards d'utilisateurs face à un piratage qui n'existe pas encore",
+      "WhatsApp déploie une nouvelle protection pour ses 3 milliards d'utilisateurs face à un piratage qui n'existe pas encore"
+    ]
+  },
+  {
+    "titre": "Google prévoit de supprimer le SMS sur les smartphones Android",
+    "texte": "Google veut éliminer le SMS sur les appareils Android, la plupart des échanges étant déjà assurés par le protocole RCS. La firme prévoit aussi de retirer l’option qui permettait de forcer l’utilisation du SMS.",
+    "rubrique": "mises-a-jour",
+    "publie_le": "2026-12-23T10:38:45+00:00",
+    "titres_sources": [
+      "Oubliez les SMS : voici comment Google veut les enterrer sur les smartphones Android"
+    ]
   }
 ]
