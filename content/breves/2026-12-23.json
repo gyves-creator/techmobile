@@ -134,5 +134,23 @@
     "titres_sources": [
       "Les SMS surtaxés atteignent 379 millions d’euros en France en 2025"
     ]
+  },
+  {
+    "titre": "Samsung préparerait une fonction Gemini dans One UI 9.5",
+    "texte": "Samsung travaillerait sur une fonction de One UI 9.5 qui permettrait à Gemini d’accéder à l’ensemble des données personnelles. Cette fonctionnalité serait conçue pour lire toutes les informations de l’utilisateur.",
+    "rubrique": "mises-a-jour",
+    "publie_le": "2026-12-23T18:38:48+00:00",
+    "titres_sources": [
+      "One UI 9.5 : Samsung veut donner à Gemini l’accès à vos données personnelles"
+    ]
+  },
+  {
+    "titre": "WhatsApp proposerait des eSIM mobiles dans plus de 150 pays",
+    "texte": "WhatsApp proposerait depuis le 26 novembre 2026 des forfaits eSIM accessibles dans plus de 150 pays, dont la France. Ces offres ne seraient pas toujours les moins chères, mais le signal transmis aux opérateurs resterait élevé.",
+    "rubrique": "forfaits-operateurs",
+    "publie_le": "2026-12-23T18:38:48+00:00",
+    "titres_sources": [
+      "WhatsApp vend des forfaits mobiles en France, le nouveau cauchemar des opérateurs ?"
+    ]
   }
 ]
