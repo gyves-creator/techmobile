@@ -75,5 +75,14 @@
     "titres_sources": [
       "Google Pixel : Now Playing affiche désormais paroles, concerts et stats de vos titres reconnus"
     ]
+  },
+  {
+    "titre": "Fuite de données chez l'opticien Visilab, mots de passe réinitialisés",
+    "texte": "Des données de clients de Visilab seraient tombées entre les mains de pirates. L’opticien a réinitialisé les mots de passe des comptes en ligne et averti les usagers d’éventuelles tentatives d’hameçonnage.",
+    "rubrique": "arnaques-securite",
+    "publie_le": "2026-12-23T14:38:47+00:00",
+    "titres_sources": [
+      "Des données de clients de Visilab tombent aux mains de pirates"
+    ]
   }
 ]
