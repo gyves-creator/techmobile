@@ -1,0 +1,33 @@
+{
+  "slug": "whatsapp-teste-envoi-notifications-e-mail-hors-ligne",
+  "titre": "WhatsApp teste l’envoi de notifications par e‑mail hors ligne",
+  "chapeau": "WhatsApp expérimente une fonction qui enverra des e‑mails pour avertir l’utilisateur lorsque son téléphone est hors ligne. Disponible en version bêta, elle devra être activée manuellement dans les paramètres.",
+  "corps": "## Des e‑mails pour signaler les messages et appels manqués\nWhatsApp prépare une nouveauté qui permettra d’avertir l’utilisateur par courrier électronique dès que son smartphone est éteint, hors réseau ou à court de batterie. Si un message ou un appel n’a pas pu être remis, l’application enverra un e‑mail indiquant le nombre de conversations contenant des messages en attente, le nombre d’appels manqués et le nombre de nouveaux groupes auxquels l’utilisateur a été ajouté pendant son absence. Pour des raisons de confidentialité, ces notifications ne comporteront ni le texte des messages, ni le nom des contacts, ni leurs photos de profil.\n\n## Activation et désactivation de la fonction\nLa fonctionnalité est actuellement déployée dans la version bêta de WhatsApp et n’est pas encore disponible pour l’ensemble des utilisateurs. Elle reste désactivée par défaut. Pour la tester, il faut ouvrir les paramètres du compte, accéder à la section des notifications, associer une adresse e‑mail au compte et activer l’option de rappel. Une fois activée, l’utilisateur pourra recevoir les e‑mails décrits ci‑dessus. La désactivation se fait de la même façon : il suffit de revenir dans les paramètres et de désactiver l’option, ou de se désabonner via le lien prévu dans chaque e‑mail reçu. Cette démarche pourra être reproduite sur tous les smartphones compatibles avec la version bêta de WhatsApp.\n\nL’entreprise précise que l’inscription implique l’acceptation de sa politique de protection des données personnelles.",
+  "mots_cles": [
+    "WhatsApp",
+    "notification email",
+    "bêta",
+    "paramètres",
+    "sécurité"
+  ],
+  "rubrique": "applis-vie-pratique",
+  "publie_le": "2026-12-23T06:08:51+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Mobile_payment_02.JPG/1280px-Mobile_payment_02.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "HLundgaard",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mobile_payment_02.JPG",
+    "legende": "Mobile payment terminal, in Fornebu, Norway. Operated by NFC technology. Telenor.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Mobile payment 02.JPG"
+  },
+  "sources": [
+    {
+      "media": "Siècle Digital",
+      "titre": "WhatsApp pourra bientôt vous envoyer des e-mails et voici pourquoi",
+      "url": "https://siecledigital.fr/2026/12/22/whatsapp-pourra-bientot-vous-envoyer-des-e-mails-et-voici-pourquoi/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

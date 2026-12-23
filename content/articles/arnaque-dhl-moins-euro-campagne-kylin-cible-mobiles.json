@@ -1,0 +1,32 @@
+{
+  "slug": "arnaque-dhl-moins-euro-campagne-kylin-cible-mobiles",
+  "titre": "Arnaque DHL à moins d’un euro : la campagne Kylin cible les mobiles",
+  "chapeau": "Une nouvelle vague d’arnaques par SMS imitant DHL séduit les utilisateurs de smartphones en promettant de régler un frais de moins d’un euro. Le dispositif, nommé Kylin, recueille les coordonnées bancaires et les codes de validation, selon les chercheurs en cybersécurité.",
+  "corps": "## Un faux message de livraison pour moins d’un euro\nUn SMS ou iMessage indique qu’un colis DHL n’a pas pu être livré et propose de payer « moins d’un euro » pour reprogrammer la livraison. Le lien fourni conduit à une copie du site de DHL où l’on demande de confirmer l’adresse et, parfois, de régler 3,99 zlotys (environ 0,90 €). Le paiement affiché n’est qu’une diversion : les escrocs récupèrent les informations de carte bancaire et, parfois, un opérateur humain réclame les codes de validation ou d’autres données confidentielles.\n\n## Une infrastructure mobile‑centrée et très mobile\nLes chercheurs de PXLSec ont localisé le kit de phishing Kylin en Bulgarie et l’ont également documenté en Pologne. Selon le rapport de Zimperium du 17 décembre 2026, 471 nouveaux noms de domaine ont été enregistrés en 25 jours, soit près de 19 adresses par jour. Cette rotation rapide rend les listes noires rapidement obsolètes. Les pages frauduleuses sont optimisées pour les navigateurs mobiles ; la même URL peut afficher une page vide sur un ordinateur, compliquant ainsi l’identification du site suspect.\n\n## Conseils pour éviter le piège\n- Ne cliquez jamais sur un lien contenu dans un SMS annonçant un problème de livraison, même s’il provient d’un expéditeur connu.\n- Vérifiez l’URL en ouvrant le site directement depuis l’application officielle de DHL ou en recherchant le numéro de suivi sur le site officiel.\n- En cas de doute, transférez le SMS au 33700, le service de lutte contre les spams, et signalez l’incident sur cybermalveillance.gouv.fr ou Pharos.\n- Si vous avez déjà saisi des coordonnées bancaires, contactez immédiatement votre banque pour faire opposition et demander le suivi des transactions.\n- Informez votre opérateur mobile afin qu’il puisse bloquer les numéros suspects et renforcer la protection de votre ligne.\n\nCette campagne montre que la moindre incitation financière, même symbolique, suffit à pousser les utilisateurs à divulguer leurs données sensibles. La vigilance reste le meilleur rempart.",
+  "mots_cles": [
+    "phishing",
+    "DHL",
+    "Kylin",
+    "smartphone",
+    "sécurité"
+  ],
+  "rubrique": "arnaques-securite",
+  "publie_le": "2026-12-23T06:08:54+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Post_Tower_Bonn_2009-06-25.jpg/1280px-Post_Tower_Bonn_2009-06-25.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "H005",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Post_Tower_Bonn_2009-06-25.jpg",
+    "legende": "The Post Tower in Bonn during sunset",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "LEBIGDATA.FR",
+      "titre": "Vous attendez un colis DHL ? Cette arnaque à moins d’un euro peut vous coûter cher",
+      "url": "https://www.lebigdata.fr/vous-attendez-un-colis-dhl-cette-arnaque-a-moins-dun-euro-peut-vous-couter-cher"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
