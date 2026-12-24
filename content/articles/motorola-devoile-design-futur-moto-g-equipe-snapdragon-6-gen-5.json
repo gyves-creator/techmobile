@@ -1,0 +1,32 @@
+{
+  "slug": "motorola-devoile-design-futur-moto-g-equipe-snapdragon-6-gen-5",
+  "titre": "Motorola dévoile le design d’un futur Moto G équipé d’un Snapdragon 6 Gen 5",
+  "chapeau": "Un nouveau smartphone de la gamme Moto G est apparu dans la base de données Geekbench avec le processeur Snapdragon 6 Gen 5. Un rendu officiel, partagé par le leaker Evan Blass, révèle un design inédit pour la série.",
+  "corps": "## Un processeur Snapdragon 6 Gen 5 dans la gamme Moto G\nUn appareil récemment repéré dans la base de données de benchmark Geekbench utilise la puce Snapdragon 6 Gen 5, marquant l’arrivée d’un processeur plus récent dans la gamme Moto G.\n\n## Un design inédit avec plaque métallique\nLe leaker Evan Blass a publié une image qui ressemble à un rendu officiel, montrant un nouveau boîtier Moto G. Le bloc photo est entouré d’une plaque métallique, un détail déjà présent sur les modèles Motorola Edge et le premier Motorola Signature. Cette finition rappelle également le Moto G Power (2027), dont plusieurs images ont fuité la semaine précédente, laissant ouverte la possibilité qu’il s’agisse simplement d’un nouveau coloris.\n\n## Deux modèles en cours de développement\nMotorola travaille actuellement sur au moins deux nouveaux téléphones de la gamme Moto G. Le premier serait équipé du Snapdragon 6 Gen 5, tandis que le Moto G Power (2027) devrait embarquer le processeur MediaTek Dimensity 7300e. Aucun détail supplémentaire sur les spécifications ou la date de commercialisation n’a été communiqué.\n\nLes utilisateurs de la gamme Moto G peuvent donc s’attendre à un rafraîchissement esthétique et à l’intégration de processeurs plus performants, même si la confirmation officielle du modèle et de son calendrier reste à venir.",
+  "mots_cles": [
+    "Motorola",
+    "Moto G",
+    "Snapdragon 6 Gen 5",
+    "design",
+    "smartphone"
+  ],
+  "rubrique": "telephones",
+  "publie_le": "2026-12-24T10:08:43+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Motorola_Solutions_IL01_tower.jpg/1280px-Motorola_Solutions_IL01_tower.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "CacioPepeLePu",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Motorola_Solutions_IL01_tower.jpg",
+    "legende": "Motorola Solutions IL01 tower",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "Worldissmall",
+      "titre": "Motorola : un nouveau Moto G dévoile son design dans une image officielle présumée",
+      "url": "https://worldissmall.fr/2026/12/24/motorola-un-nouveau-moto-g-devoile-son-design-dans-une-image-officielle-presumee/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
