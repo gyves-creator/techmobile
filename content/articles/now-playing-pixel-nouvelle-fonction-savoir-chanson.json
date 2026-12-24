@@ -1,0 +1,32 @@
+{
+  "slug": "now-playing-pixel-nouvelle-fonction-savoir-chanson",
+  "titre": "Now Playing Pixel : nouvelle fonction « En savoir plus sur cette chanson »",
+  "chapeau": "Google a commencé à déployer la mise à jour 2026.12.10.x de Now Playing sur certains smartphones Pixel. Elle ajoute une page détaillée d’informations pour chaque titre reconnu.",
+  "corps": "Google a lancé, à partir de la semaine dernière, une mise à jour de la fonction de reconnaissance musicale Now Playing sur les appareils Pixel. Identifiée sous le numéro de version **2026.12.10.x**, elle introduit le bouton « En savoir plus sur cette chanson » dans l’onglet Historique.\n\n## Version 2026.12.10.x disponible via le Play Store\nLa mise à jour est distribuée automatiquement par le Google Play Store. Les utilisateurs peuvent vérifier la présence de la version en ouvrant **Play Store > Mes applications > Mettre à jour** et en recherchant Now Playing. Une fois installée, un nouveau message apparaît dans l’historique : « Appuyez pour en savoir plus sur cette chanson ». Le menu à trois points conserve les fonctions habituelles : lecture, partage, ajout aux favoris ou suppression.\n\n## Accéder à la page d’informations détaillée\nAprès avoir sélectionné un titre, une page plein écran s’ouvre avec la pochette d’album agrandie et plusieurs blocs d’informations (artiste, album, année, etc.). L’affichage complet dépend d’une mise à jour serveur supplémentaire qui s’active progressivement. Pour le moment, la fonction n’est visible que sur un seul modèle Pixel testé, le déploiement restant limité.\n\n## Conseils pratiques\n- Ouvrez le **Google Play Store**, vérifiez que Now Playing est à jour.\n- Activez la fonction dans les paramètres de l’application si elle ne s’affiche pas immédiatement.\n- Patientez quelques jours si la page détaillée n’apparaît pas ; la mise à jour serveur se fait de façon progressive.",
+  "mots_cles": [
+    "Pixel",
+    "Now Playing",
+    "mise à jour",
+    "Google",
+    "musique"
+  ],
+  "rubrique": "mises-a-jour",
+  "publie_le": "2026-12-24T06:08:55+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Googleplex_HQ_%28cropped%29.jpg/1280px-Googleplex_HQ_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Asoundd",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Googleplex_HQ_(cropped).jpg",
+    "legende": "Googleplex Headquarters, Mountain View, US",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "Root Nation",
+      "titre": "Google lance dans Now Playing sur les smartphones Pixel la fonction « En savoir plus sur cette chanson »",
+      "url": "https://root-nation.com/fr/news-fr/it-news-fr/fr-pixel-now-playing-app-rolling-out-tap-to-explore-this-song/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

@@ -1,0 +1,31 @@
+{
+  "slug": "bouygues-telecom-propose-pack-deezer-premium-19-99-mois",
+  "titre": "Bouygues Telecom propose un pack Deezer Premium à 19,99 €/mois",
+  "chapeau": "Bouygues Telecom lance un forfait B&YOU qui inclut Deezer Premium pour 19,99 €/mois, soit presque moitié prix sur l’abonnement musical. Le pack apporte également 170 Go en 5G et reste valable tant que le forfait mobile est conservé.",
+  "corps": "## Pack B&YOU Deezer Premium à 19,99 €/mois\nLe nouveau forfait B&YOU, disponible sans engagement, combine un abonnement mobile 5G de 170 Go et l’accès à Deezer Premium. Le tarif global est de 19,99 €/mois. En comparaison, le forfait 100 Go 5G de Bouygues est facturé 13,99 €/mois, ce qui signifie que l’ajout de Deezer ne coûte que 6 € supplémentaires.\n\n## Économies réalisées\nUn abonnement Deezer Premium coûte 11,99 €/mois, soit 143,88 € sur l’année. En souscrivant au pack, l’utilisateur ne paie que 6 € de plus que le forfait 100 Go, ce qui ramène le coût du service musical à moins de la moitié. L’économie annuelle avoisine les 72 €, équivalente à six mois d’abonnement séparé.\n\n## Conditions d’éligibilité et impact sur le forfait mobile\nL’offre est réservée à la première souscription du forfait B&YOU 170 Go 5G. Le forfait mobile et l’abonnement Deezer sont indissociables : résilier l’un entraîne la perte de l’autre. Si le forfait mobile actuel coûte plus de 8 €/mois, le pack devient immédiatement avantageux, car le total séparé (mobile + Deezer) dépasserait les 19,99 €.\n\n## Démarches pour les abonnés\nPour profiter de l’offre, il suffit de souscrire au forfait B&YOU 170 Go 5G via le site ou l’application Bouygues Telecom. Une fois l’abonnement activé, Deezer Premium apparaît directement sur la facture mensuelle. En cas de résiliation du forfait, il faut anticiper la perte de l’accès à Deezer.",
+  "mots_cles": [
+    "Bouygues Telecom",
+    "Deezer",
+    "forfait mobile",
+    "économies"
+  ],
+  "rubrique": "forfaits-operateurs",
+  "publie_le": "2026-12-24T06:08:51+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Bouygues_Telecom_Deux-Lions_Tours.jpg/1280px-Bouygues_Telecom_Deux-Lions_Tours.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Guillaume70",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bouygues_Telecom_Deux-Lions_Tours.jpg",
+    "legende": "Locaux de Bouygues Telecom dans le quartier des Deux-Lions, à Tours, construits en 2000.",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "Ariase",
+      "titre": "Et si vous changiez de forfait mobile pour payer votre abonnement à Deezer jusqu'à deux fois moins cher ?",
+      "url": "https://www.ariase.com/mobile/actualite/et-si-vous-changiez-de-forfait-mobile-pour-payer-votre-abonnement-a-deezer-jusqu-a-deux-fois-moins-cher"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
