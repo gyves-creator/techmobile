@@ -39,5 +39,14 @@
       "Importante panne Free Mobile en Ardèche : 43 sites touchés à quelques heures du réveillon de Noël",
       "Importante panne Free Mobile en Ardèche : 43 sites touchés à quelques heures du réveillon de Noël"
     ]
+  },
+  {
+    "titre": "Immich : solution pour serveur saturé en RAM et erreur mobile",
+    "texte": "Linformatique.org décrit comment désengorger un serveur Immich dont la RAM est saturée. Il propose d’utiliser la variable IMMICH_VERSION et le mode Remote ML pour corriger l’erreur de version mobile.",
+    "rubrique": "mises-a-jour",
+    "publie_le": "2026-12-24T13:09:32+00:00",
+    "titres_sources": [
+      "Réparer Immich saturé en RAM, erreur version mobile et mise à jour"
+    ]
   }
 ]

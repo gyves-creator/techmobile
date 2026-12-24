@@ -1,0 +1,38 @@
+{
+  "slug": "whatsapp-active-chiffrement-post-quantique-android-ios-web",
+  "titre": "WhatsApp active un chiffrement post‑quantique sur Android, iOS et le Web",
+  "chapeau": "Meta déploie progressivement une seconde couche de chiffrement destinée à résister aux futurs ordinateurs quantiques. La mise à jour s’applique automatiquement aux messages texte individuels et, bientôt, à certains groupes de discussion.",
+  "corps": "## Déploiement progressif sur les trois plateformes\nMeta a commencé à intégrer une protection post‑quantique dans WhatsApp pour les téléphones Android, iOS et la version Web. Cette nouvelle couche s’ajoute au chiffrement de bout en bout déjà en place et vise à rendre illisible, même à l’avenir, tout échange intercepté aujourd’hui. Le déploiement se fait par étapes : les messages privés sont les premiers concernés, suivis de quelques discussions de groupe. Meta indique que les appels seront protégés dans les prochains mois.\n\n## Aucun geste requis de l’utilisateur\nLa mise à jour du chiffrement s’installe automatiquement avec la dernière version de l’application disponible sur le Play Store ou l’App Store. Aucun paramètre n’est à activer et l’interface ne montre aucune icône spécifique. Pour vérifier que la protection est active, il suffit d’ouvrir les informations détaillées d’une conversation.\n\nLe chiffrement post‑quantique vise à contrer le risque que des acteurs malveillants conservent aujourd’hui du trafic chiffré pour le déchiffrer plus tard, lorsqu’une machine quantique suffisamment puissante sera disponible. Meta précise que l’intelligence artificielle a récemment réduit les marges de sécurité du chiffrement actuel, sans toutefois le rendre vulnérable à ce jour. Des agences de sécurité américaines, citées par Meta, ne constatent pas de menace immédiate mais recommandent d’accélérer la transition.\n\n## Restez à jour\nPour bénéficier de cette protection, assurez‑vous que WhatsApp est à jour : ouvrez le magasin d’applications, recherchez WhatsApp et installez la version la plus récente. Aucun autre réglage n’est nécessaire.",
+  "mots_cles": [
+    "WhatsApp",
+    "chiffrement post‑quantique",
+    "sécurité",
+    "mise à jour",
+    "messages"
+  ],
+  "rubrique": "applis-vie-pratique",
+  "publie_le": "2026-12-24T13:08:47+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/How_mobile_payment_tokenization_works.png/1280px-How_mobile_payment_tokenization_works.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Keministi",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:How_mobile_payment_tokenization_works.png",
+    "legende": "This is a simplified example of how mobile payment tokenization works via a mobile phone application with a credit card.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:How mobile payment tokenization works.png"
+  },
+  "sources": [
+    {
+      "media": "01net",
+      "titre": "WhatsApp déploie le chiffrement post-quantique pour renforcer la sécurité de vos conversations",
+      "url": "https://www.01net.com/actualites/whatsapp-deploie-le-chiffrement-post-quantique-pour-renforcer-la-securite-de-vos-conversations.html"
+    },
+    {
+      "media": "fr.martincid",
+      "titre": "WhatsApp protège vos discussions du quantique sans dire lesquelles",
+      "url": "https://fr.martincid.com/technologie/whatsapp-protege-vos-discussions-du-quantique-sans-dire-lesquelles/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
