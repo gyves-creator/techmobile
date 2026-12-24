@@ -48,5 +48,14 @@
     "titres_sources": [
       "Réparer Immich saturé en RAM, erreur version mobile et mise à jour"
     ]
+  },
+  {
+    "titre": "Fuite d’adresse IP possible sous iOS 27.3 malgré le Relais privé",
+    "texte": "Une fuite d’adresse IP, corrigée en août, serait de retour sous iOS 27.3, permettant à certains sites de voir l’adresse réelle de l’iPhone malgré le Relais privé. Des solutions de protection sont proposées.",
+    "rubrique": "mises-a-jour",
+    "publie_le": "2026-12-24T13:17:39+00:00",
+    "titres_sources": [
+      "Alerte iPhone : une fuite d'adresse IP corrigée en août serait de retour, comment vous protéger"
+    ]
   }
 ]
