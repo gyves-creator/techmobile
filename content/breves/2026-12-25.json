@@ -26,5 +26,16 @@
     "titres_sources": [
       "Plus personne n'espérait trouver l'iPhone 17 à ce prix : Amazon le fait pour vous à Noël"
     ]
+  },
+  {
+    "titre": "Faille AirDrop iOS CVE‑2026‑114015 ouvre PDF sans clic",
+    "texte": "Un bug TLS présent dans iOS 27.3 permet d’envoyer un fichier PDF via AirDrop qui s’ouvre automatiquement, même avec le réglage Contacts activé. La faille, identifiée sous le numéro CVE‑2026‑114015, constitue une attaque sans aucune interaction de l’utilisateur.",
+    "rubrique": "mises-a-jour",
+    "publie_le": "2026-12-25T14:08:44+00:00",
+    "titres_sources": [
+      "Faille AirDrop iOS CVE-2026-114015, attaque sans clic",
+      "Une faille iOS permet d’ouvrir un PDF via AirDrop sans clic",
+      "Une faille iOS permet d’ouvrir un PDF via AirDrop sans clic"
+    ]
   }
 ]
