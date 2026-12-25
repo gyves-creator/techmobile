@@ -1,0 +1,33 @@
+{
+  "slug": "immich-resoudre-erreur-version-mobile-saturation-ram",
+  "titre": "Immich : résoudre l’erreur de version mobile et la saturation RAM",
+  "chapeau": "Après une mise à jour automatique depuis la boutique mobile, l’application Immich cesse de se synchroniser. La solution passe par la mise à jour du paramètre IMMICH_VERSION et le réglage du conteneur Docker.",
+  "corps": "## Blocage de synchronisation après mise à jour de l’app\nDes utilisateurs d’Immich signalent que, dès que la version mobile est mise à jour automatiquement, l’application refuse de se synchroniser et affiche un message d’incompatibilité majeure. Le problème survient également lorsque le conteneur dédié au machine learning redémarre en boucle à cause d’un manque de mémoire vive pendant l’indexation de gros imports.\n\n## Correction côté serveur\n1. **Sauvegarder la base** – créez d’abord une copie de la base PostgreSQL.  \n2. **Vérifier les notes** – consultez les notes de version officielles sur le dépôt GitHub d’Immich pour repérer d’éventuels changements dans le fichier *docker‑compose.yml*.  \n3. **Mettre à jour la variable** – ouvrez le fichier *.env* et modifiez la ligne `IMMICH_VERSION` avec la version indiquée dans les notes.  \n4. **Redéployer les conteneurs** – exécutez `docker compose pull` puis `docker compose up -d` pour appliquer la nouvelle version.\n\nCes étapes permettent de réaligner le serveur avec la version mobile et d’éviter les redémarrages liés à la saturation de la RAM. Avant de lancer un nouvel import, vérifiez que l’espace disque disponible est suffisant, notamment sur les NAS modestes, afin de prévenir de nouveaux blocages.\n\n## Conseils de prévention\n- Planifiez une vérification trimestrielle des notes de version et de l’espace disque libre.  \n- En cas de serveur trop limité, pesez l’option d’une mise à niveau matérielle ou d’un stockage cloud (iCloud+ ou solution tierce) selon vos besoins familiaux.",
+  "mots_cles": [
+    "Immich",
+    "synchronisation",
+    "Docker",
+    "NAS",
+    "mise à jour"
+  ],
+  "rubrique": "mises-a-jour",
+  "publie_le": "2026-12-25T10:08:46+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Iphone_%2812620%29.jpg/1280px-Iphone_%2812620%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "DiwangPingkian",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Iphone_(12620).jpg",
+    "legende": "iphone",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Iphone (12620).jpg"
+  },
+  "sources": [
+    {
+      "media": "Linformatique.org",
+      "titre": "Réparer Immich saturé en RAM, erreur version mobile et mise à jour",
+      "url": "https://www.linformatique.org/reparer-immich-sature-ram-erreur-version-mobile-mise-a-jour/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
