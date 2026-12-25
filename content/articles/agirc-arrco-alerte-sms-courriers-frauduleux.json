@@ -1,0 +1,33 @@
+{
+  "slug": "agirc-arrco-alerte-sms-courriers-frauduleux",
+  "titre": "Agirc-Arrco alerte sur des SMS et courriers frauduleux",
+  "chapeau": "L’Agirc-Arrco a publié une mise en garde le 21 décembre 2026 contre des messages et appels usurpant son identité. Ces sollicitations visent à soutirer des données personnelles ou de l’argent, et l’organisme rappelle les bons réflexes aux assurés.",
+  "corps": "## Des messages qui usurpent le nom de l’Agirc‑Arrco\nL’organisme de retraite complémentaire a indiqué que des fraudeurs se servent de son logo et de son nom dans des SMS, des appels téléphoniques, des courriels et même des courriers papier. Les faux envois prétendent souvent offrir des primes exceptionnelles, annoncer des retards de paiement ou communiquer des taux de revalorisation avant leur publication officielle. Aucun conseiller retraite ne demandera jamais vos coordonnées bancaires, mots de passe ou identifiants par ces moyens.\n\n## Les gestes à adopter immédiatement\nNe répondez pas au message et n’ouvrez aucun lien. Vérifiez l’expéditeur en utilisant les coordonnées officielles de l’Agirc‑Arrco, par exemple en tapant directement *agirc-arrco.fr* dans le navigateur. Si vous avez déjà communiqué un numéro de carte, un code ou un identifiant, contactez sans délai votre banque via les canaux habituels pour faire opposition. Le serveur interbancaire d’opposition est joignable 24 h/24 au 0 892 705 705 (numéro surtaxé). Changez ensuite immédiatement les mots de passe concernés, y compris sur les sites où vous les aviez réutilisés. Conservez le SMS, l’e‑mail ou le courrier reçu ainsi que vos relevés bancaires.\n\n## Attention aux appels de suivi\nIl est fréquent que les fraudeurs multiplient les contacts, notamment en proposant un second appel d’un « conseiller bancaire » qui offrirait d’annuler l’opération. La Banque de France rappelle que votre banque n’a besoin d’aucune action de votre part pour bloquer une transaction ; ne validez rien dans votre application bancaire. La demande de remboursement doit être adressée à votre banque dans les 13 mois suivant l’opération, mais il est conseillé d’agir dès la découverte de l’incident.\n\n## Signaler et porter plainte\nLe signalement d’un numéro de téléphone ne bloque pas immédiatement le compte, les opérateurs devant d’abord vérifier les informations. Vous pouvez néanmoins bloquer le numéro vous‑même depuis votre téléphone. Le service de signalement dépend du moyen de paiement : *Perceval* pour les fraudes à la carte bancaire et *Thésée* pour les escroqueries par virement. Une plainte peut être déposée au commissariat ou à la gendarmerie.",
+  "mots_cles": [
+    "Agirc-Arrco",
+    "fraude mobile",
+    "arnaque",
+    "sécurité",
+    "retraite"
+  ],
+  "rubrique": "arnaques-securite",
+  "publie_le": "2026-12-25T06:09:04+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/MSC_2014_Smartphone-Audience_Mueller_MSC2014.jpg/1280px-MSC_2014_Smartphone-Audience_Mueller_MSC2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Marc Müller",
+    "licence": "CC BY 3.0 de",
+    "licence_url": "https://creativecommons.org/licenses/by/3.0/de/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:MSC_2014_Smartphone-Audience_Mueller_MSC2014.jpg",
+    "legende": "50th Munich Security Conference 2014: Diplomacy in a Digital Age: Diplomacy in a Digital Age",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:MSC 2014 Smartphone-Audience Mueller MSC2014.jpg"
+  },
+  "sources": [
+    {
+      "media": "Stéphane Larue",
+      "titre": "Agirc-Arrco : de faux courriers s’ajoutent aux SMS et appels, comment réagir",
+      "url": "https://stephanelarue.com/agirc-arrco-de-faux-courriers-s-ajoutent-aux-sms-et-appels-comment-reagir/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

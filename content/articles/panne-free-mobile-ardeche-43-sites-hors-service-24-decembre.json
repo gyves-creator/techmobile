@@ -1,0 +1,38 @@
+{
+  "slug": "panne-free-mobile-ardeche-43-sites-hors-service-24-decembre",
+  "titre": "Panne Free Mobile en Ardèche : 43 sites hors service le 24 décembre",
+  "chapeau": "Le 24 décembre 2026, Free Mobile a connu une panne majeure dans le sud de l’Ardèche, touchant 43 antennes réparties sur 37 communes. Les abonnés peuvent recourir aux appels Wi‑Fi et déposer une réclamation pour demander une remise de facture.",
+  "corps": "Le réseau Free Mobile s’est interrompu dans le sud de l’Ardèche le 24 décembre 2026, quelques heures avant le réveillon. Le relevé de la matinée indique 43 sites mobiles en panne, répartis dans 37 communes. Aubenas est la commune la plus affectée avec cinq sites, suivie de Thueyts et Labastide‑de‑Virac, deux sites chacune. Les premières coupures ont été enregistrées aux alentours de 10 h.\n\n## Étendue de la panne\n\nLes perturbations concernent principalement l’accès à internet mobile (4G et 5G) dans la plupart des communes, mais les services de téléphonie sont également touchés dans neuf localités : Ailhon, Beaulieu, Darbres, Grospierres, Malarce‑sur‑la‑Thines, Mézilhac, Payzac, Saint‑Sernin et Vernon. Dans les 28 autres communes, seules les données mobiles sont affectées. La présence d’un site en panne ne signifie pas que l’ensemble de la commune est privée de réseau ; une antenne voisine peut assurer une couverture partielle.\n\n## Solutions pour les usagers\n\nFree propose d’activer les appels Wi‑Fi, fonction disponible sur les smartphones compatibles. Il suffit d’aller dans les réglages du réseau mobile ou des données cellulaires et d’activer l’option. Une box Wi‑Fi à domicile ou chez un hôte permet alors de passer et recevoir des appels malgré la panne du réseau mobile. En cas d’urgence, le 112 reste joignable, et le 114 pour les personnes sourdes ou malentendantes. Le service « Mon réseau mobile » de l’Arcep permet de visualiser les antennes en panne autour d’une adresse. Les abonnés disposant d’une seconde carte SIM d’un autre opérateur peuvent également basculer temporairement.\n\n## Déclaration et suivi\n\nDegroupTest indique que la date prévisionnelle de rétablissement des 43 sites est le 31 décembre, sans garantir que la remise en service soit exactement à cette date. Un abonné peut demander une réduction de facture ou une indemnisation en conservant la date et l’heure de la coupure, ainsi que des captures d’écran. La démarche consiste à adresser une réclamation écrite à Free ; le médiateur des communications électroniques ne peut être saisi qu’après cette étape. La carte des pannes mise à jour par Free permet de suivre l’évolution de la situation.",
+  "mots_cles": [
+    "Free Mobile",
+    "panne",
+    "Ardèche",
+    "appels Wi‑Fi",
+    "réclamation"
+  ],
+  "rubrique": "forfaits-operateurs",
+  "publie_le": "2026-12-25T06:08:48+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Mobile_phone_mast.jpg/1280px-Mobile_phone_mast.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Diacius",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mobile_phone_mast.jpg",
+    "legende": "This is a picture of a mobile phone base station, next to the M25, near Cobham services. It is operated by both EE and Three UK.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Mobile phone mast.jpg"
+  },
+  "sources": [
+    {
+      "media": "Stéphane Larue",
+      "titre": "Free en panne en Ardèche : 37 communes touchées, comment appeler pour le réveillon",
+      "url": "https://stephanelarue.com/free-en-panne-en-ardeche-37-communes-touchees-comment-appeler-pour-le-reveillon/"
+    },
+    {
+      "media": "DegroupTest",
+      "titre": "Importante panne Free Mobile en Ardèche : 43 sites touchés à quelques heures du réveillon de Noël",
+      "url": "https://www.degrouptest.com/actualite/importante-panne-free-mobile-en-ardeche-43-sites-touches-a-quelques-heures-du-reveillon-de-noel"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
