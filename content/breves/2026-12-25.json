@@ -37,5 +37,24 @@
       "Une faille iOS permet d’ouvrir un PDF via AirDrop sans clic",
       "Une faille iOS permet d’ouvrir un PDF via AirDrop sans clic"
     ]
+  },
+  {
+    "titre": "iOS 27 indisponible pour certains iPhone, des correctifs proposés",
+    "texte": "Des iPhone rencontrent des difficultés à télécharger iOS 27. Des solutions de contournement sont détaillées, tandis que la mise à jour introduit notamment la possibilité de régler l’effet L.",
+    "rubrique": "mises-a-jour",
+    "publie_le": "2026-12-25T16:08:52+00:00",
+    "titres_sources": [
+      "Vous ne parvenez pas à obtenir la dernière mise à jour iOS sur votre iPhone ? Essayez ces correctifs",
+      "Vous ne parvenez pas à obtenir la dernière mise à jour iOS sur votre iPhone ? Essayez ces correctifs"
+    ]
+  },
+  {
+    "titre": "Hausse de 10 à 40 $ des iPhone 18 Pro en Ouzbékistan",
+    "texte": "Les prix de l’iPhone 18 Pro, Pro Max et DUO ont été révisés en Ouzbékistan. Certaines versions de l’iPhone 18 Pro ont vu leur tarif augmenter de 10 à 40 $ en deux jours.",
+    "rubrique": "telephones",
+    "publie_le": "2026-12-25T16:08:52+00:00",
+    "titres_sources": [
+      "Les nouveaux prix des smartphones iPhone 18 Pro, Pro Max et DUO"
+    ]
   }
 ]
