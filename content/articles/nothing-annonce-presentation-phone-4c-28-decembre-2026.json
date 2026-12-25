@@ -1,0 +1,33 @@
+{
+  "slug": "nothing-annonce-presentation-phone-4c-28-decembre-2026",
+  "titre": "Nothing annonce la présentation du Phone (4c) le 28 décembre 2026",
+  "chapeau": "Le constructeur britannique Nothing a confirmé la date de lancement de son prochain smartphone, le Phone (4c), prévue le 28 décembre 2026 en Inde. Le premier visuel révèle un design épuré, dépourvu des éléments transparents et du système d’éclairage Glyph habituellement associés à la marque.",
+  "corps": "## Date de présentation et premier visuel\nNothing a publié sur le réseau social X la date officielle de l’événement de lancement du Phone (4c), qui se tiendra le 28 décembre 2026 en Inde. Le visuel présenté montre un module photo à deux capteurs intégré dans une forme allongée rappelant une pilule, légèrement incliné. On y voit également un microphone, un flash LED et un panneau arrière texturé. Contrairement aux modèles précédents, le design abandonne les parties transparentes et l’éclairage Glyph qui caractérisaient la gamme.\n\n## Spécifications et prix évoqués par les rumeurs\nSelon les dernières rumeurs, le Phone (4c) serait équipé d’un écran LCD de 6,7 pouces, du processeur MediaTek Dimensity 6300, d’un capteur principal de 50 mégapixels et d’une batterie de 5 200 mAh. Le même fil indique que le prix pourrait être inférieur à l’équivalent de 253 euros en Inde, le plaçant en dessous du Nothing Phone (4b) vendu à 329 euros en France. Aucun de ces éléments n’a été confirmé par le fabricant.\n\n## Disponibilité en France incertaine\nNothing n’a pas encore annoncé si le Phone (4c) sera commercialisé sur le marché français, ni les conditions de précommande ou de distribution. Les utilisateurs français devront attendre une éventuelle annonce officielle pour connaître la date de mise à disposition, le prix local et les modalités d’achat.",
+  "mots_cles": [
+    "Nothing Phone",
+    "lancement",
+    "design",
+    "spécifications",
+    "prix"
+  ],
+  "rubrique": "telephones",
+  "publie_le": "2026-12-25T13:08:41+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Smartphone_di_varie_marche.png/1280px-Smartphone_di_varie_marche.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "The Tech Cheat",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Smartphone_di_varie_marche.png",
+    "legende": "smartphones di varie marche",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Smartphone di varie marche.png"
+  },
+  "sources": [
+    {
+      "media": "Worldissmall",
+      "titre": "Nothing Phone (4c) : son lancement est prévu le 28 décembre et son design se dévoile",
+      "url": "https://worldissmall.fr/2026/12/24/nothing-phone-4c-son-lancement-est-prevu-le-28-decembre-et-son-design-se-devoile/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
