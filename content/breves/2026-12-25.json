@@ -56,5 +56,34 @@
     "titres_sources": [
       "Les nouveaux prix des smartphones iPhone 18 Pro, Pro Max et DUO"
     ]
+  },
+  {
+    "titre": "iOS 27.3 améliore le mode veille et l’app Photos avec IA",
+    "texte": "Depuis le 14 décembre 2026, iOS 27.3 refonte le mode veille et l’application Photos sur les iPhone récents. Les nouveautés comprennent de nouveaux cadrans et des fonctions d’intelligence artificielle intégrées.",
+    "rubrique": "mises-a-jour",
+    "publie_le": "2026-12-25T16:38:43+00:00",
+    "titres_sources": [
+      "iOS 27.3 : Apple améliore le mode En veille et l’application Photos avec de nouveaux cadrans et des fonctions IA",
+      "iOS 27.3 : Apple améliore le mode En veille et l’application Photos avec de nouveaux cadrans et des fonctions IA"
+    ]
+  },
+  {
+    "titre": "Arnaque colis DHL : des escrocs suivent les victimes en temps réel",
+    "texte": "Une campagne de phishing usurpe l’identité de DHL et cible les personnes attendant un colis dans plusieurs pays européens. Les fraudeurs, équipés du kit Kylin, peuvent observer leurs victimes en direct pour les escroquer.",
+    "rubrique": "arnaques-securite",
+    "publie_le": "2026-12-25T16:38:43+00:00",
+    "titres_sources": [
+      "Faux colis DHL, escroc qui vous observe en direct : attention à cette redoutable arnaque qui frappe l'Europe",
+      "Faux colis DHL, escroc qui vous observe en direct : attention à cette redoutable arnaque qui frappe l’Europe"
+    ]
+  },
+  {
+    "titre": "Huawei et Xiaomi dévoilent de nouveaux smartphones triple‑pliables en septembre 2026",
+    "texte": "Au cours d’une semaine de septembre 2026, Huawei a présenté le Mate XT 2, son second smartphone à triple volet. Xiaomi a quant à lui lancé le 18 Fold, élargissant ainsi l’offre de téléphones à plusieurs écrans.",
+    "rubrique": "telephones",
+    "publie_le": "2026-12-25T16:38:43+00:00",
+    "titres_sources": [
+      "Les constructeurs chinois ont prouvé en 2026 que les smartphones n’ont pas besoin d’être pliables pour innover"
+    ]
   }
 ]
