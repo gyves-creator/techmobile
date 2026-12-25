@@ -1,0 +1,33 @@
+{
+  "slug": "cyberattaque-2-7-m-references-amendes-exposees",
+  "titre": "Cyberattaque : 2,7 M de références d'amendes exposées",
+  "chapeau": "Le portail de paiement en ligne des contraventions a été suspendu après la fuite de données concernant près de trois millions d'amendes. Les usagers sont invités à rester vigilants face aux tentatives d'hameçonnage et à surveiller leurs comptes bancaires.",
+  "corps": "## Près de trois millions de références d'amendes concernées\r\nUne intrusion informatique a permis la diffusion d’une archive de 6,3 go contenant 2 731 067 références distinctes de contraventions, couvrant la période du 15 mars 2005 au 19 décembre 2026. Parmi ces dossiers, plus d’un million (1 126 119) renferment des informations bancaires partielles : dates d’expiration des cartes, type de carte, références de transaction et montants des amendes. Aucun numéro complet de carte n’a été relevé, mais le risque de mauvaise utilisation de ces éléments reste présent.\r\n\r\n## Suspension du paiement en ligne et solutions alternatives\r\nFace à la menace, le ministère de l’Intérieur a immédiatement bloqué l’accès au service officiel de télépaiement des amendes. Les automobilistes peuvent toutefois régler leurs contraventions par chèque, via le serveur vocal interactif, chez les buralistes habilités ou sur certains terminaux de la Française des jeux.\r\n\r\n## Risques d’hameçonnage et gestes de prévention\r\nLa diffusion des références d’amendes et des données de paiement crée un terrain propice aux escroqueries. Des fraudeurs pourraient envoyer des SMS ou des courriels prétendant à une amende impayée, contenant des liens vers des sites frauduleux. Pour se protéger, les usagers doivent : éviter de cliquer sur les liens contenus dans des messages inattendus, vérifier directement les informations sur le site officiel de l’ANTAI, et surveiller régulièrement les opérations bancaires. En cas de transaction inconnue, il est recommandé de contacter rapidement son établissement bancaire.\r\n\r\n## Enquête en cours\r\nLe ministère de l’Intérieur a lancé des investigations techniques afin de déterminer l’origine et l’étendue de la fuite. Le site spécialisé FrenchBreaches a identifié l’archive sur un forum cybercriminel le 24 décembre, mais l’authenticité et la provenance exacte des fichiers restent à confirmer.",
+  "mots_cles": [
+    "cyberattaque",
+    "amendes",
+    "données bancaires",
+    "phishing",
+    "paiement en ligne"
+  ],
+  "rubrique": "arnaques-securite",
+  "publie_le": "2026-12-25T18:38:50+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/%C3%89cusson_Minist%C3%A8re_de_l%27Int%C3%A9rieur_-_D%C3%A9minage_-_S%C3%A9curit%C3%A9_Civile.JPG/1280px-%C3%89cusson_Minist%C3%A8re_de_l%27Int%C3%A9rieur_-_D%C3%A9minage_-_S%C3%A9curit%C3%A9_Civile.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "This picture belongs to Xavier Caré . Please credit : Xavier Caré / Wikimedia Commons / CC-BY-SA . If you would like spe",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%C3%89cusson_Minist%C3%A8re_de_l%27Int%C3%A9rieur_-_D%C3%A9minage_-_S%C3%A9curit%C3%A9_Civile.JPG",
+    "legende": "Écusson Ministère de l'Intérieur - Déminage - Sécurité Civile.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Écusson Ministère de l'Intérieur - Déminage - Sécurité Civile.JPG"
+  },
+  "sources": [
+    {
+      "media": "Le Revenu",
+      "titre": "Cyberattaque : près de 3 millions de contraventions concernées par un piratage informatique",
+      "url": "https://www.lerevenu.com/actualite-economique/france/cyberattaque-pres-de-3-millions-de-contraventions-concernees-par-un-piratage-informatique/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
