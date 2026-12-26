@@ -1,0 +1,33 @@
+{
+  "slug": "nrj-mobile-lance-forfait-5g-illimite-17-49-engagement",
+  "titre": "NRJ Mobile lance un forfait 5G illimité à 17,49 € sans engagement",
+  "chapeau": "NRJ Mobile propose un abonnement mobile 5G sans limite de data pour 17,49 € par mois. Le forfait inclut 500 Go en France, 42 Go en roaming, appels, SMS et MMS illimités, et aucune contrainte d’engagement.",
+  "corps": "## Un forfait 5G illimité à 17,49 €\n\nNRJ Mobile commercialise un abonnement mobile 5G à 17,49 € par mois, sans engagement. L’offre comprend une enveloppe de 500 Go de données en France métropolitaine et 42 Go utilisables en itinérance depuis l’Europe et les DOM. Les appels, SMS et MMS sont également illimités en France et vers les mêmes destinations à l’étranger.\n\n## Réseau et performances\n\nLe MVNO s’appuie sur le réseau de Bouygues Telecom, qui couvre 84 % du territoire en 5G et 99 % en 4G. Selon le baromètre nPerf 2025, cet opérateur arrive en première position des performances d’Internet mobile en France. Un frais d’activation d’un euro est appliqué pour la carte SIM, nettement inférieur aux frais habituels de 10 € pratiqués par d’autres opérateurs.\n\n## Activation, portabilité et résiliation\n\nLors de la souscription, l’utilisateur n’a qu’à fournir ses coordonnées et son code RIO, disponible en composant le 3179. NRJ Mobile prend en charge la résiliation du contrat précédent et la portabilité du numéro en quelques jours. Le forfait étant sans engagement, l’abonné peut le résilier à tout moment, sans frais, en changeant d’opérateur ou d’offre.\n\n## Gestion du compte\n\nUn espace client en ligne permet de consulter la consommation, les factures, de demander le renouvellement gratuit de la data et de gérer les options. Le renouvellement de l’enveloppe de données est possible autant de fois que nécessaire, offrant ainsi la possibilité d’alimenter plusieurs appareils sans recourir à une box Internet.",
+  "mots_cles": [
+    "forfait mobile",
+    "5G illimité",
+    "NRJ Mobile",
+    "data roaming",
+    "portabilité"
+  ],
+  "rubrique": "forfaits-operateurs",
+  "publie_le": "2026-12-26T13:08:43+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/A_simcard_mb_ubt.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Tomasz Sienicki [user: tsca , mail: tomasz.sienicki at gmail.com]",
+    "licence": "CC BY 2.5 pl",
+    "licence_url": "https://creativecommons.org/licenses/by/2.5/pl/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:A_simcard_mb_ubt.JPG",
+    "legende": "a SIM card",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:A simcard mb ubt.JPG"
+  },
+  "sources": [
+    {
+      "media": "iPhon.fr",
+      "titre": "Internet illimité en 5G pour moins de 18 € par mois : cet ce forfait mobile va faire un carton en 2027",
+      "url": "https://www.iphon.fr/post/internet-illimite-5g-moins-18-euros-par-mois-nrj-mobile"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
