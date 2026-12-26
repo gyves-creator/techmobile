@@ -84,5 +84,14 @@
     "titres_sources": [
       "Galaxy Fit 4 : tout ce que l’on sait sur le bracelet connecté de Samsung"
     ]
+  },
+  {
+    "titre": "IA accélère les correctifs de sécurité sur iOS et Android",
+    "texte": "Apple a confirmé que l’intelligence artificielle réduit le délai entre la détection de failles et le déploiement de correctifs. Cette dynamique a entraîné une hausse notable du nombre de vulnérabilités corrigées sur iOS et Android.",
+    "rubrique": "mises-a-jour",
+    "publie_le": "2026-12-26T12:08:58+00:00",
+    "titres_sources": [
+      "L’IA accélère la course aux correctifs pour les failles des téléphones"
+    ]
   }
 ]
