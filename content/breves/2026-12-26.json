@@ -25,5 +25,25 @@
     "titres_sources": [
       "Forfaits de Noël pas chers : 5 offres dès 1,99€/mois pour alléger la facture"
     ]
+  },
+  {
+    "titre": "WhatsApp renforce le chiffrement contre les ordinateurs quantiques",
+    "texte": "WhatsApp ajouterait une couche de chiffrement résistante aux futurs ordinateurs quantiques, sans réglage à activer. Cette protection couvrirait pour l’instant les messages échangés via l’application.",
+    "rubrique": "applis-vie-pratique",
+    "publie_le": "2026-12-26T09:08:57+00:00",
+    "titres_sources": [
+      "WhatsApp blinde ses messages contre les futurs ordinateurs quantiques",
+      "WhatsApp blinde ses messages contre les futurs ordinateurs quantiques"
+    ]
+  },
+  {
+    "titre": "Bains de Lavey signale une arnaque par SMS et WhatsApp",
+    "texte": "Les Bains de Lavey auraient alerté leurs clients d’une tentative d’arnaque par SMS et messages WhatsApp contenant de vraies informations de réservation. L’établissement vaudois réagirait en informant les usagers et en recommandant de ne pas répondre aux sollicitations suspectes.",
+    "rubrique": "arnaques-securite",
+    "publie_le": "2026-12-26T09:08:57+00:00",
+    "titres_sources": [
+      "Bains de Lavey: alerte sur une arnaque par SMS",
+      "Bains de Lavey: alerte sur une arnaque par SMS"
+    ]
   }
 ]
