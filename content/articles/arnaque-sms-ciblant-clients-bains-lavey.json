@@ -1,0 +1,33 @@
+{
+  "slug": "arnaque-sms-ciblant-clients-bains-lavey",
+  "titre": "Arnaque par SMS ciblant les clients des Bains de Lavey",
+  "chapeau": "Les Bains de Lavey ont signalé une vague de messages frauduleux par SMS et WhatsApp contenant de vraies informations de réservation. L’établissement précise les mesures à prendre pour éviter toute perte financière.",
+  "corps": "## Des messages frauduleux s’appuient sur des réservations réelles\nDes fraudeurs envoient des SMS ou des messages WhatsApp à des clients qui ont réservé des soins wellness. Les textes reproduisent le nom, le prénom, les dates de réservation et le numéro de contact du client, tout en affichant un numéro de réservation factice. Cette technique vise à donner l’impression d’une communication officielle afin d’inciter les destinataires à fournir leurs coordonnées bancaires ou à effectuer un paiement.\n\n## L’établissement dément toute implication\nDans un communiqué, les Bains de Lavey SA indiquent que ces messages ne proviennent pas de leurs services. Les premières investigations suggèrent que l’origine serait liée à un prestataire tiers, sans qu’il y ait eu de compromission des systèmes informatiques de l’établissement. Aucun paiement n’aurait été compromis à ce stade et les réservations à venir restent inchangées.\n\n## Les consignes de sécurité pour les clients\nL’établissement rappelle qu’il ne demande jamais la transmission de données de carte bancaire par e‑mail, SMS ou messagerie instantanée. En cas de réception d’un message suspect, il conseille de ne cliquer sur aucun lien, de ne communiquer aucune information personnelle ou bancaire et de ne procéder à aucun paiement. Les clients sont invités à vérifier l’authenticité d’une demande en contactant directement les réceptions : +41 (0)24 486 15 28 pour le wellness, +41 (0)24 486 15 15 pour l’hôtel, +41 (0)24 486 15 55 pour les bains, ou par e‑mail à info@bains‑lavey.ch. Il est également recommandé de transférer le SMS frauduleux au 33700 et de le signaler sur le site cybermalveillance.gouv.fr.",
+  "mots_cles": [
+    "arnaque SMS",
+    "Bains de Lavey",
+    "fraude mobile",
+    "sécurité",
+    "conseils"
+  ],
+  "rubrique": "arnaques-securite",
+  "publie_le": "2026-12-26T10:08:44+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Phishing-Gmail.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Amin Sabeti",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Phishing-Gmail.png",
+    "legende": "نمونه‌ای از حمله فیشینگ از طریق جی‌میل",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Phishing-Gmail.png"
+  },
+  "sources": [
+    {
+      "media": "24 heures",
+      "titre": "Bains de Lavey: alerte sur une arnaque par SMS",
+      "url": "https://www.24heures.ch/bains-de-lavey-alerte-sur-une-arnaque-par-sms-140350068075"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
