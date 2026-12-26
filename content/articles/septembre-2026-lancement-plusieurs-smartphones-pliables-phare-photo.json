@@ -1,0 +1,33 @@
+{
+  "slug": "septembre-2026-lancement-plusieurs-smartphones-pliables-phare-photo",
+  "titre": "Septembre 2026 : lancement de plusieurs smartphones pliables et d’un phare photo à plus de 1500 €",
+  "chapeau": "Une semaine de septembre a vu le dévoilement de plusieurs appareils novateurs, dont le premier iPhone pliable et un nouveau modèle photo haut de gamme. Le Xiaomi 17 Ultra, commercialisé en France à partir de 1 503 €, se démarque par son capteur d’un pouce et son prix affiché.",
+  "corps": "## iPhone Duo, le premier iPhone pliable\nApple a présenté l’iPhone Duo, son tout premier smartphone à double écran. L’appareil, annoncé en septembre 2026, marque l’entrée du géant américain sur le segment des téléphones pliables, longtemps dominé par les marques chinoises.\n\n## Huawei Mate XT 2 et Xiaomi 18 Fold, les nouveaux pliables\nHuawei a dévoilé le Mate XT 2, son deuxième modèle à triple volet, poursuivant la stratégie de formats multiples. Xiaomi a, quant à lui, présenté le 18 Fold, un téléphone au format « passeport », conçu pour être plus compact lorsqu’il est replié.\n\n## Honor Robot Phone, une caméra robotisée réservée à la Chine\nHonor a introduit le Robot Phone, équipé d’une caméra escamotable de 200 méga‑pixels montée sur un bras robotisé à trois axes. Le dispositif offre un suivi automatisé des sujets grâce à l’intelligence artificielle et des modes de prise de vue cinématographique. Son épaisseur atteint 9,6 mm, et le prix élevé ainsi que la commercialisation exclusive en Chine limitent sa diffusion, même si un successeur pourrait être lancé à l’international.\n\n## Honor Magic V6, le pliable fin et résistant\nLe Magic V6 d’Honor se distingue par une batterie de 6 660 mAh à base de silicium‑carbone et par ses certifications IP68 et IP69, garantissant une protection contre la poussière et l’immersion prolongée.\n\n## Xiaomi 17 Ultra, le nouveau phare photographique à 1 503 €\nEn collaboration avec Leica, Xiaomi a sorti le 17 Ultra, doté d’un capteur principal de type 1 pouce comparable à ceux des appareils photo compacts premium, ainsi qu’un téléobjectif à zoom optique continu. Le modèle, présenté au Mobile World Congress 2026, est disponible en France à partir de 1 503 €, incluant une version exclusive baptisée Leica Leitzphone. Les critiques soulignent la qualité des clichés en basse lumière et le bokeh naturel, même si les performances vidéo restent perfectibles.\n\nCes annonces montrent que l’innovation ne se limite plus aux écrans pliables : la photographie mobile, la robotisation des caméras et la robustesse des appareils occupent également le devant de la scène.",
+  "mots_cles": [
+    "smartphone pliable",
+    "prix",
+    "photographie mobile",
+    "Huawei",
+    "Xiaomi"
+  ],
+  "rubrique": "telephones",
+  "publie_le": "2026-12-26T06:08:51+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Xiaomi_17_Ultra_%282%29.jpg/1280px-Xiaomi_17_Ultra_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "茅野ふたば",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Xiaomi_17_Ultra_(2).jpg",
+    "legende": "Xiaomi 17 Ultra",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Xiaomi 17 Ultra (2).jpg"
+  },
+  "sources": [
+    {
+      "media": "Worldissmall",
+      "titre": "Les constructeurs chinois ont prouvé en 2026 que les smartphones n’ont pas besoin d’être pliables pour innover",
+      "url": "https://worldissmall.fr/2026/12/25/les-constructeurs-chinois-ont-prouve-en-2026-que-les-smartphones-nont-pas-besoin-detre-pliables-pour-innover/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
