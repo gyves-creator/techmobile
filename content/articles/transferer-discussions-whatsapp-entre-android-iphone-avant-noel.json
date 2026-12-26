@@ -1,0 +1,33 @@
+{
+  "slug": "transferer-discussions-whatsapp-entre-android-iphone-avant-noel",
+  "titre": "Transférer ses discussions WhatsApp entre Android et iPhone avant Noël",
+  "chapeau": "Le passage d’un téléphone Android à un iPhone, ou l’inverse, nécessite de lancer le transfert avant d’activer WhatsApp sur le nouvel appareil et en conservant le même numéro. Voici les étapes à suivre et les limites du processus selon les outils officiels.",
+  "corps": "## Transfert d’un Android vers un iPhone\nPour migrer vos conversations vers un iPhone, l’application **Migrer vers iOS** d’Apple doit être installée sur l’appareil Android. Le téléphone Android doit fonctionner sous Android 5 ou plus récent. L’iPhone doit être neuf ou réinitialisé et disposer d’iOS 15.5 ou plus récent. Une fois ces conditions remplies, ouvrez WhatsApp sur l’iPhone, choisissez *Discussions → Transférer l’historique des discussions → Transférer vers Android*, puis lancez WhatsApp sur l’appareil Android en validant le même numéro de téléphone. Un code QR apparaît sur l’Android, que l’iPhone scanne. Le transfert s’effectue via le Wi‑Fi, sans câble, et conserve la photo de profil, les discussions individuelles et de groupe, les communautés, les médias et les réglages. L’historique des appels reste uniquement sur l’Android.\n\n## Transfert d’un iPhone vers un Android\nLe sens inverse utilise la fonction intégrée de WhatsApp sur l’iPhone. L’appareil Android doit être sous Android 6 ou plus récent. Après avoir lancé le transfert depuis l’iPhone, ouvrez WhatsApp sur l’Android, saisissez le même numéro et validez le code QR affiché. Les mêmes éléments que précédemment sont migrés, à l’exception de l’historique des appels qui demeure sur l’iPhone.\n\n## Conditions à respecter\n* Le numéro de téléphone doit être identique sur les deux appareils. Un changement d’opérateur ne pose pas de problème tant que le **RIO** (Relevé d’Identité Opérateur) est conservé. Pour adopter un nouveau numéro, il faut le déclarer dans WhatsApp sur l’ancien téléphone avant d’entamer le transfert.\n* Les sauvegardes iCloud ou Google Drive ne sont pas compatibles entre les deux systèmes ; seul l’outil de transfert officiel fonctionne.\n* WhatsApp Business n’est pas concerné par ce processus.\n* L’iPhone doit être effacé au préalable si déjà configuré ; la fonction « Transférer sans app » d’Apple ne mentionne pas WhatsApp, le recours à *Migrer vers iOS* reste le seul chemin documenté.\n\n## Ce qui ne passe pas\nL’historique des appels ne migre pas vers l’iPhone, tout comme les messages de paiement et les médias provenant des chaînes de diffusion restent sur l’appareil d’origine. Une fois les discussions créées sur le nouveau téléphone, il est impossible de les fusionner avec l’ancien historique ; la restauration remplace entièrement le contenu présent.",
+  "mots_cles": [
+    "WhatsApp",
+    "transfert",
+    "Android",
+    "iPhone",
+    "numéro"
+  ],
+  "rubrique": "applis-vie-pratique",
+  "publie_le": "2026-12-26T13:38:50+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Mobile_Payment.jpg/1280px-Mobile_Payment.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Richard Tanzer Fotografie / VeroPay",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mobile_Payment.jpg",
+    "legende": "Ein Zahlungsvorgang mittels Smartphone und der VeroPay -App. Dabei wird ein am Display dargestellter EAN-Barcode mit dem Kassenscanner abgelesen und dadurch ein Lastschrifteinzug auf dem Girokonto aus",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Mobile Payment.jpg"
+  },
+  "sources": [
+    {
+      "media": "Selectra",
+      "titre": "Changer de téléphone à Noël : comment transférer WhatsApp d'un Android vers un iPhone, ou l'inverse",
+      "url": "https://selectra.info/telecom/actualites/marche/whatsapp-transfert-2026-iphone-android"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

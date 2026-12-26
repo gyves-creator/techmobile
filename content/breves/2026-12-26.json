@@ -93,5 +93,15 @@
     "titres_sources": [
       "L’IA accélère la course aux correctifs pour les failles des téléphones"
     ]
+  },
+  {
+    "titre": "Comment vérifier et désactiver SafetyCore sur les nouveaux Android",
+    "texte": "Il semblerait que le service SafetyCore, qui analyse les photos, soit activé par défaut sur les nouveaux smartphones Android. Il serait possible de le désactiver via les paramètres de confidentialité du téléphone.",
+    "rubrique": "mises-a-jour",
+    "publie_le": "2026-12-26T13:38:57+00:00",
+    "titres_sources": [
+      "Nouveau smartphone Android sous le sapin ? Comment vérifier et dé ...",
+      "Nouveau smartphone Android sous le sapin ? Comment vérifier et désactiver SafetyCore, ce service discret qui analyse les photos"
+    ]
   }
 ]
