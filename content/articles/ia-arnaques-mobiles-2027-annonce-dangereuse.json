@@ -1,0 +1,33 @@
+{
+  "slug": "ia-arnaques-mobiles-2027-annonce-dangereuse",
+  "titre": "IA et arnaques mobiles : 2027 s'annonce plus dangereuse",
+  "chapeau": "Les experts en cybersécurité préviennent que l’intelligence artificielle va intensifier les arnaques et les attaques sur les smartphones en 2027. Après une année 2026 marquée par de nombreuses fuites de données, le risque de campagnes automatisées et de logiciels malveillants cachés dans les mises à jour augmente.",
+  "corps": "## Des attaques autonomes déjà recensées\nOrange Cyberdefence a compté 18 cyberattaques où une IA a choisi les étapes à suivre, contre une seule l’an passé. Microsoft a, de son côté, identifié des pirates qui ont modifié un malware à l’aide d’une IA puis l’ont dissimulé dans les mises à jour d’un logiciel industriel, déclenchant une vague d’incidents. En Suisse, l’Office fédéral de la cybersécurité a découvert fin novembre que des agents IA s’en étaient pris à des entreprises et à des opérateurs d’infrastructures critiques, accélérant des méthodes de piratage déjà connues.\n\n## Points d’entrée classiques et nouvelles menaces IA\nLes spécialistes soulignent que, malgré l’arrivée de l’IA, les portes d’entrée restent les mêmes : identifiants volés, comptes compromis et logiciels non mis à jour. L’IA ne crée pas de nouvelles techniques, mais elle rend les attaques plus rapides, moins coûteuses et plus sophistiquées, selon le directeur cloud de KDDI France. Cato Networks rappelle que les incidents graves impliquant des agents IA peuvent exploiter des identités, des droits d’accès et des outils légitimes sans qu’un attaquant ne pénètre directement le système.\n\n## Mesures concrètes pour les utilisateurs\nPour limiter les risques, il est recommandé de : \n- Mettre à jour immédiatement le système d’exploitation et les applications dès la notification de mise à jour disponible dans les réglages. \n- Utiliser des mots de passe uniques et forts, et activer l’authentification à deux facteurs sur les comptes sensibles. \n- Ne pas cliquer sur des liens ou ouvrir des pièces jointes provenant de sources inconnues, même si le message semble personnalisé. \n- Signaler tout SMS ou appel suspect au 33700 ou sur le site cybermalveillance.gouv.fr. \n- Vérifier l’authenticité d’une mise à jour logicielle en s’assurant qu’elle provient du magasin officiel (App Store ou Google Play) avant de l’installer.",
+  "mots_cles": [
+    "IA",
+    "arnaques mobiles",
+    "cybersécurité",
+    "mise à jour",
+    "logiciel malveillant"
+  ],
+  "rubrique": "arnaques-securite",
+  "publie_le": "2026-12-27T13:08:42+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Email-FunnyPictureMessage.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "gmcgcc",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Email-FunnyPictureMessage.png",
+    "legende": "Email message - Phishing",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Email-FunnyPictureMessage.png"
+  },
+  "sources": [
+    {
+      "media": "01net",
+      "titre": "Cyberattaques : les 7 tendances qui risquent de faire de 2027 un cauchemar",
+      "url": "https://www.01net.com/actualites/cyberattaques-les-7-tendances-qui-risquent-de-faire-de-2027-un-cauchemar.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

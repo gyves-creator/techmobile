@@ -1,0 +1,32 @@
+{
+  "slug": "samsung-wallet-accepte-cartes-bancaires-sg-france",
+  "titre": "Samsung Wallet accepte les cartes bancaires SG en France",
+  "chapeau": "Samsung Wallet intègre dès décembre les cartes CB et Visa de la Société Générale, ouvrant le paiement mobile aux clients de la banque. Aucun montant minimum et la suppression du plafond de 50 € pour le sans‑contact sont appliqués, le tout protégé par la technologie Knox Vault.",
+  "corps": "## Ajout des cartes SG dans Samsung Wallet\nLes clients de la Société Générale peuvent désormais enregistrer leurs cartes bancaires éligibles dans Samsung Wallet, disponible sur les smartphones et montres connectées de la gamme Galaxy. L’ajout se fait via l’application : il suffit d’ouvrir Samsung Wallet, de sélectionner « Ajouter une carte », de scanner la carte ou de saisir les informations, puis de valider l’opération avec l’empreinte digitale ou le code PIN du dispositif. La fonctionnalité est active dès le 9 décembre 2026, selon le communiqué de Samsung.\n\n## Conditions de paiement et sécurité\nUne fois la carte enregistrée, l’utilisateur peut régler ses achats en magasin d’un simple glissement du doigt. Le paiement est accepté à partir de 1 centime, sans exigence de montant minimum. De plus, le plafond habituel de 50 € imposé aux paiements sans contact par carte physique n’est plus appliqué ; les seules limites restent celles fixées par la banque sur la carte elle‑même. La protection des données repose sur Samsung Knox Vault, qui isole les informations bancaires dans un environnement matériel sécurisé du téléphone. Le numéro complet de la carte n’apparaît jamais à l’écran et n’est ni conservé sur les serveurs de Samsung, ni exploité à des fins commerciales.\n\n## Autres services regroupés dans Samsung Wallet\nEn plus des cartes bancaires, Samsung Wallet centralise les cartes de fidélité, les titres de transport, les billets d’avion ou de cinéma et les identifiants stockés via Samsung Pass. Chaque transaction éligible génère des points Samsung Rewards, convertibles en remises sur les produits et services du groupe. Cette extension renforce l’offre de paiement mobile et simplifie la gestion des différents documents numériques au quotidien.",
+  "mots_cles": [
+    "Samsung Wallet",
+    "paiement mobile",
+    "Société Générale",
+    "sécurité",
+    "smartphone"
+  ],
+  "rubrique": "applis-vie-pratique",
+  "publie_le": "2026-12-27T13:08:45+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Samsung_headquarters.jpg/1280px-Samsung_headquarters.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Oskar Alexanderson",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Samsung_headquarters.jpg",
+    "legende": "The Samsung headquarters",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "Le Mag Jeux High-Tech",
+      "titre": "Samsung Wallet devient enfin compatible avec les cartes bancaires SG en France",
+      "url": "https://lemagjeuxhightech.com/actualites/samsung-wallet-devient-enfin-compatible-avec-les-cartes-bancaires-sg-en-france/99074/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
