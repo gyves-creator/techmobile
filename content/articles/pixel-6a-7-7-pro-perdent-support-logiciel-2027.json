@@ -1,0 +1,31 @@
+{
+  "slug": "pixel-6a-7-7-pro-perdent-support-logiciel-2027",
+  "titre": "Pixel 6a, 7 et 7 Pro perdent le support logiciel en 2027",
+  "chapeau": "Google annonce la fin des mises à jour pour le Pixel 6a en juillet 2027 et pour les Pixel 7 et 7 Pro en octobre 2027. Les modèles les plus récents, dont le Pixel 11, restent couverts jusqu’en 2033.",
+  "corps": "## Pixel 6a, 7 et 7 Pro arrêtés en 2027\nGoogle précise que le Pixel 6a, lancé en juillet 2022, ne recevra plus de mises à jour du système d’exploitation ni de correctifs de sécurité à partir de juillet 2027, conformément à sa politique de cinq ans. Les Pixel 7 et 7 Pro, commercialisés aux États‑Unis en octobre 2022, suivront le même calendrier et seront déconnectés en octobre 2027. En décembre, les Pixel 6 et 6 Pro ont reçu leur dernière mise à jour, marquant la fin du support pour ces appareils également.\n\n## Les modèles récents qui restent à jour\nLes appareils de la série A, moins chers, bénéficient d’un délai supplémentaire : le Pixel 7a continuera de recevoir des correctifs jusqu’à la mi‑2028. Quant aux tout derniers smartphones, la gamme Pixel 11 (Pixel 11, Pixel 11 Pro et Pixel 11 Pro XL) lancée en août 2026, bénéficie d’une politique de mise à jour de sept ans, garantissant des mises à jour jusqu’en août 2033. Le Pixel 10a, également annoncé récemment, est prévu pour être maintenu jusqu’en 2033.\n\n## Que faire si votre téléphone perd le support ?\nSi vous possédez un Pixel 6a, 7 ou 7 Pro, le retrait du support signifie l’absence de nouvelles fonctionnalités Android et, surtout, l’absence de correctifs en cas de découverte d’une faille de sécurité. Il est recommandé de vérifier la version actuelle via **Paramètres > Système > Mise à jour du système** et, le cas échéant, d’envisager le remplacement de l’appareil pour rester protégé. Les utilisateurs des modèles encore pris en charge peuvent continuer à installer les mises à jour disponibles de la même façon.\n\n## Pourquoi cette échéance importe aux utilisateurs\nUne fois le support arrêté, le téléphone ne pourra plus garantir la compatibilité avec les applications récentes et restera vulnérable aux menaces émergentes. La politique de mise à jour de Google, clairement affichée sur le site officiel, permet aux utilisateurs de planifier leur prochain achat en connaissance de cause.",
+  "mots_cles": [
+    "Pixel 6a",
+    "mise à jour Android",
+    "fin de support",
+    "sécurité mobile"
+  ],
+  "rubrique": "mises-a-jour",
+  "publie_le": "2026-12-27T06:08:50+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Pixel_9_%26_Pixel_9_Pro_Hands-On_Impressions_%28ShoAndTech%29_%282160p_24fps_VP9_LQ-160kbit_Opus%29-00.02.08.000.png/1280px-Pixel_9_%26_Pixel_9_Pro_Hands-On_Impressions_%28ShoAndTech%29_%282160p_24fps_VP9_LQ-160kbit_Opus%29-00.02.08.000.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "ShoAndTech",
+    "licence": "CC BY 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pixel_9_%26_Pixel_9_Pro_Hands-On_Impressions_(ShoAndTech)_(2160p_24fps_VP9_LQ-160kbit_Opus)-00.02.08.000.png",
+    "legende": "Video about the Google Pixel 9 family.",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "Indigo Buzz",
+      "titre": "Ces téléphones Google Pixel perdront les mises à jour logicielles et le support en 2027",
+      "url": "https://indigobuzz.fr/2026/12/ces-telephones-google-pixel-perdront-les-mises-a-jour-logicielles-et-le-support-en-2027.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

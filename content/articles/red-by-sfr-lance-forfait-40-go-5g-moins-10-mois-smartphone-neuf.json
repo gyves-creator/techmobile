@@ -1,0 +1,33 @@
+{
+  "slug": "red-by-sfr-lance-forfait-40-go-5g-moins-10-mois-smartphone-neuf",
+  "titre": "RED by SFR lance un forfait 40 Go 5G à moins de 10 €/mois avec smartphone neuf",
+  "chapeau": "Après l’achat d’un nouveau téléphone, RED by SFR propose un forfait mobile de 40 Go en 5G à moins de 10 € par mois. L’offre, sans engagement, inclut appels, SMS et MMS illimités ainsi la portabilité du numéro.",
+  "corps": "## Un forfait 40 Go en 5G sans engagement\nRED by SFR commercialise un abonnement de 40 Go utilisables en 5G sur le réseau SFR, qui couvre 99 % du territoire en 4G/4G+. Le prix indiqué est inférieur à 10 € mensuels, à condition d’acquérir un smartphone neuf auprès de l’opérateur. Aucun engagement de durée n’est requis, ce qui permet de résilier à tout moment sans pénalité. Les communications vocales, les SMS et les MMS sont illimités, y compris depuis les pays de l’Union européenne et les départements d’outre‑mer où 30 Go restent disponibles sans frais additionnels.\n\n## Gestion du forfait et options internationales\nL’abonnement peut être activé et suivi depuis l’application RED&Moi ou l’espace client en ligne. L’utilisateur peut modifier le volume de données ou la vitesse du réseau ; les changements sont appliqués à la prochaine remise à zéro du forfait. Une option internationale, facturée 5 € par mois, ajoute 20 Go utilisables aux États‑Unis, au Canada, en Suisse et en Andorre, ainsi que 50 Go supplémentaires dans l’UE et les DOM. \n\n## Portabilité et démarches pratiques\nLors du changement d’opérateur, RED by SFR prend en charge la conservation du numéro grâce au code RIO, fourni gratuitement depuis la ligne à migrer. L’abonné n’a donc pas à effectuer lui‑même les formalités de résiliation. Pour souscrire, il suffit de choisir le modèle de smartphone souhaité, de valider l’offre dans l’application ou sur le site, puis de suivre les instructions d’activation du forfait.\n\n## Ce que l’utilisateur doit vérifier\nAvant de finaliser l’achat, il est recommandé de confirmer le tarif exact affiché, car il peut varier selon les promotions en cours. Il convient également de contrôler régulièrement la consommation de données via l’application afin d’éviter les dépassements, surtout si l’on utilise le streaming haute définition ou le partage de connexion.",
+  "mots_cles": [
+    "forfait mobile",
+    "5G",
+    "RED by SFR",
+    "données 40 Go",
+    "sans engagement"
+  ],
+  "rubrique": "forfaits-operateurs",
+  "publie_le": "2026-12-27T06:08:53+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/SFR_color_-_onager-R.jpg/1280px-SFR_color_-_onager-R.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Unknown author Unknown author",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:SFR_color_-_onager-R.jpg",
+    "legende": "Illustration of one of the sons lassoing an onager while the father and the family ass look on. Red channel of cropped scan .",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:SFR color - onager-R.jpg"
+  },
+  "sources": [
+    {
+      "media": "Les Numériques",
+      "titre": "RED by SFR : 40 Go en 5G pour moins de 10 €/mois après l’achat d’un smartphone",
+      "url": "https://www.lesnumeriques.com/forfait-mobile/red-by-sfr-40-go-en-5g-pour-moins-de-10-mois-apres-l-achat-d-un-smartphone-n269996.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
