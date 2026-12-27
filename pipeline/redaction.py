@@ -62,6 +62,15 @@ Réponds UNIQUEMENT avec un objet JSON valide, sans texte autour :
 }"""
 
 
+STYLE = ("\n\nSTYLE D'ÉCRITURE DU SITE :\n{}\nCe style ne porte que sur le ton et la construction des phrases : toutes les règles "
+         "ci-dessus restent prioritaires (faits vérifiés, neutralité, rien d'inventé, format de réponse). Ne cite jamais le nom d'un média.")
+
+
+def avec_persona(consignes, cfg):
+    persona = str((cfg.get("ia") or {}).get("persona") or "").strip()
+    return consignes + STYLE.format(persona) if persona else consignes
+
+
 class EchecRedaction(Exception):
     pass
 
@@ -197,6 +206,7 @@ def rediger(evenement, rubrique, cfg, journal=print):
         return _simulation(evenement, rubrique), "simulation"
 
     consignes = CONSIGNES + ("\n\nRÈGLES SPÉCIFIQUES À CETTE RUBRIQUE :\n" + rubrique["consignes"] if rubrique.get("consignes") else "")
+    consignes = avec_persona(consignes, cfg)
     messages = [
         {"role": "system", "content": consignes},
         {"role": "user", "content": _message_utilisateur(evenement, rubrique)},

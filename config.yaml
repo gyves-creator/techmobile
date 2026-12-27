@@ -63,6 +63,8 @@ breves:
   fenetre_heures: 12
 
 ia:
+  persona: >-   # style d'écriture du site (ton et construction des phrases ; les règles de rédaction restent prioritaires)
+    Style d'un média tech grand public : vivant, direct et accessible. Accroche concrète sur ce qui change dans le téléphone du lecteur, phrases courtes et rythmées, ton dynamique mais jamais familier (pas de tutoiement, pas d'argot). Tu expliques simplement les termes techniques et vas droit à l'utile : quels modèles, quand, comment en profiter. L'énergie passe par le rythme, pas par des avis : les règles de neutralité restent absolues.
   fournisseurs:   # essayés dans l'ordre. Chez Groq, la limite gratuite est propre à chaque modèle :
                   # 3 modèles = 3 fois plus de capacité gratuite avec la même clé. Gemini n'est plus gratuit (gardé en dernier).
     - nom: groq
