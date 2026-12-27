@@ -110,5 +110,14 @@
     "titres_sources": [
       "Samsung en 2026 : les réussites et les déceptions de l’année"
     ]
+  },
+  {
+    "titre": "Vodafone victime d’un piratage affectant 25 000 clients au Royaume-Uni",
+    "texte": "Vodafone aurait été piraté au Royaume-Uni, exposant potentiellement les données personnelles et bancaires d’environ 25 000 clients. Les informations compromises concerneraient des coordonnées bancaires, selon les premières constatations.",
+    "rubrique": "arnaques-securite",
+    "publie_le": "2026-12-27T18:08:37+00:00",
+    "titres_sources": [
+      "Vodafone piraté : les données bancaires de milliers de clients potentiellement compromises"
+    ]
   }
 ]
