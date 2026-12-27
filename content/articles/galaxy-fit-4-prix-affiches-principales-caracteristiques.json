@@ -1,0 +1,33 @@
+{
+  "slug": "galaxy-fit-4-prix-affiches-principales-caracteristiques",
+  "titre": "Galaxy Fit 4 : prix affichés et principales caractéristiques",
+  "chapeau": "Un revendeur azerbaïdjanais a publié la fiche technique du futur Galaxy Fit 4, révélant un prix de 159,99 manats (environ 88 €). En France, un tarif de 79,90 € est indiqué, mais aucune annonce officielle n’a encore été faite par Samsung.",
+  "corps": "## Prix affichés en France et à l'étranger\nUn site de vente en ligne d’Azerbaïdjan propose le Galaxy Fit 4 à 159,99 manats, soit environ 88 € au taux de change actuel. En France, le site Dealabs indique un prix de 79,90 €, soit 10 € de plus que le modèle précédent à sa sortie. Aucun de ces tarifs n’a été confirmé par Samsung, qui n’a pas encore communiqué de prix officiel.\n\n## Principales spécifications techniques\nLe nouveau bracelet présente un écran amélioré, bien que la taille exacte ne soit pas précisée. La capacité de la batterie passe de 210 mAh à 237 mAh, ce qui devrait offrir une autonomie supérieure, même si le fabricant n’a pas publié de chiffre d’autonomie. La fiche technique ne mentionne pas la présence du NFC, la technologie de paiement sans contact, et le dossier déposé auprès de la FCC ne le confirme pas non plus.\n\n## Couleurs et variantes\nLe revendeur ne montre que la version noire du Galaxy Fit 4. Des visuels antérieurs laissent entrevoir des déclinaisons en blanc et bleu clair, tandis que d’autres sources évoquent des coloris noir, argent et vert pour le marché européen.\n\n## Absence de date de lancement officielle\nSamsung n’a donné aucune indication sur la date de mise en vente du Galaxy Fit 4. Les utilisateurs souhaitant acquérir ce modèle devront attendre une annonce officielle du constructeur, qui pourrait intervenir lors d’un futur événement produit. En attendant, il est recommandé de surveiller les communications de Samsung via son site web ou ses réseaux sociaux.",
+  "mots_cles": [
+    "Galaxy Fit 4",
+    "prix",
+    "batterie",
+    "écran",
+    "NFC"
+  ],
+  "rubrique": "telephones",
+  "publie_le": "2026-12-27T17:08:41+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Various_smartphones_-_Android%2C_Blackberry%2C_Windows_Phone%2C_and_iOS.jpg/1280px-Various_smartphones_-_Android%2C_Blackberry%2C_Windows_Phone%2C_and_iOS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Carlos Varela",
+    "licence": "CC BY 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Various_smartphones_-_Android,_Blackberry,_Windows_Phone,_and_iOS.jpg",
+    "legende": "Display of several smartphone OSes",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Various smartphones - Android, Blackberry, Windows Phone, and iOS.jpg"
+  },
+  "sources": [
+    {
+      "media": "Android-MT",
+      "titre": "Galaxy Fit 4 : la fiche technique fuite chez un revendeur, 79,90 € attendus en France",
+      "url": "https://android-mt.ouest-france.fr/news/galaxy-fit-4-la-fiche-technique-fuite-chez-un-revendeur-7990-e-attendus-en-france/237446/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
