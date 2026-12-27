@@ -25,5 +25,24 @@
     "titres_sources": [
       "Téléphonie mobile : la fin de la 2G tourne une page de l’histoire des télécommunications en France"
     ]
+  },
+  {
+    "titre": "Huawei ouvre les précommandes du Nova 17 View, lancement le 5 janvier",
+    "texte": "Huawei a lancé les précommandes du Nova 17 View, son nouveau smartphone à écran ultra‑large. La présentation officielle est prévue le 5 janvier en Chine, avec le design et les coloris déjà dévoilés.",
+    "rubrique": "telephones",
+    "publie_le": "2026-12-27T12:09:00+00:00",
+    "titres_sources": [
+      "Le troisième smartphone à écran large de Huawei a une date de lancement",
+      "Huawei lance encore un smartphone à écran ultra large, s'inspirant de l'iPhone Duo, sans se plier"
+    ]
+  },
+  {
+    "titre": "Apple Pay domine les paiements mobiles en Afrique du Sud",
+    "texte": "Des banques sud‑africaines déclarent que plus de 80 % des transactions de portefeuille numérique de leurs clients s’effectuent via Apple Pay. Ce taux place Apple Pay comme le principal moyen de paiement mobile dans le pays.",
+    "rubrique": "applis-vie-pratique",
+    "publie_le": "2026-12-27T12:09:00+00:00",
+    "titres_sources": [
+      "Apple Pay is king in South Africa"
+    ]
   }
 ]
