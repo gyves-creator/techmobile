@@ -62,5 +62,23 @@
     "titres_sources": [
       "Site des amendes suspendu : payer votre contravention à temps et reconnaître le faux SMS"
     ]
+  },
+  {
+    "titre": "Galaxy Fit 4 repéré en Azerbaïdjan, prix 159,99 manats",
+    "texte": "Le Galaxy Fit 4 est visible chez un revendeur azerbaïdjanais à 159,99 manats, avec ses caractéristiques détaillées (écran, batterie, résistance à l’eau). En France, le modèle devrait être commercialisé autour de 79,90 €.",
+    "rubrique": "telephones",
+    "publie_le": "2026-12-27T15:08:42+00:00",
+    "titres_sources": [
+      "Galaxy Fit 4 : la fiche technique fuite chez un revendeur, 79,90 € attendus en France"
+    ]
+  },
+  {
+    "titre": "iOS corrige une faille d’accès à la caméra d’iPhone",
+    "texte": "Une faille d’iOS laissait une application refusée accéder à la caméra de l’iPhone, le point vert d’indication s’éteignant. Le correctif a été déployé le 26 octobre 2026 et nécessite la version iOS correspondante.",
+    "rubrique": "arnaques-securite",
+    "publie_le": "2026-12-27T15:08:42+00:00",
+    "titres_sources": [
+      "Une appli pouvait filmer avec la caméra de votre iPhone malgré votre refus, et le point vert s'éteignait"
+    ]
   }
 ]
