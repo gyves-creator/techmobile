@@ -1,0 +1,33 @@
+{
+  "slug": "aeroports-cote-azur-victime-fuite-donnees-via-prestataire-isoskele",
+  "titre": "Aéroports de la Côte d’Azur victime d’une fuite de données via son prestataire Isoskèle",
+  "chapeau": "Une cyberattaque ciblant le sous‑traitant Isoskèle a exposé les coordonnées personnelles de milliers de passagers. L’aéroport a suspendu les échanges avec le prestataire et a alerté les autorités.",
+  "corps": "## Fuite de coordonnées personnelles\nL’aéroport de la Côte d’Azur a confirmé que des informations telles que le prénom, le nom, la date de naissance, l’adresse électronique, l’adresse postale, le numéro de téléphone et le numéro de référence client ont été consultées par des cybercriminels. Aucun numéro de carte bancaire n’a été compromis, mais la combinaison de ces données suffit à créer des messages ou appels d’hameçonnage très crédibles. L’incident provient d’une intrusion chez Isoskèle, filiale du groupe La Poste qui assure la relation client et le marketing pour l’aéroport.\n\n## Réactions de l’aéroport et mesures prises\nDès la détection de l’anomalie, l’opérateur a interrompu tous les flux de données avec le prestataire et a renouvelé les identifiants d’accès aux systèmes interconnectés. L’aéroport a notifié la violation à la CNIL, conformément aux exigences du RGPD, et a informé l’ANSSI, qui suit les investigations. Les autorités ont été saisies pour déterminer l’ampleur exacte de la liste des personnes touchées.\n\n## Risques pour les usagers\nAvec les informations divulguées, des fraudeurs peuvent envoyer des SMS de confirmation de parking ou se faire passer pour des conseillers voyage, en s’appuyant sur le nom complet, la date de naissance et le numéro de téléphone de la victime. Ce type d’attaque, souvent appelé « smishing », repose sur la légitimité apparente du message et peut conduire à la remise de données supplémentaires ou à des paiements frauduleux.\n\n## Que faire en cas de message suspect ?\n- Ne cliquez jamais sur un lien contenu dans un SMS ou un courriel inattendu.\n- Transférez tout SMS suspect au 33700, le numéro dédié au signalement d’arnaques.\n- Déclarez l’incident sur le site cybermalveillance.gouv.fr ou via Pharos.\n- Contactez votre opérateur mobile pour bloquer d’éventuels appels frauduleux.\n- Changez les mots de passe associés aux comptes concernés, surtout si vous avez réutilisé le même identifiant ailleurs.",
+  "mots_cles": [
+    "cyberattaque",
+    "fuite de données",
+    "Isoskèle",
+    "phishing mobile",
+    "CNIL"
+  ],
+  "rubrique": "arnaques-securite",
+  "publie_le": "2026-12-27T10:08:40+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Phishing_Stadtsparkasse_M%C3%BCnchen.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "unbekannt; wahrscheinlich: Betrüger",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Phishing_Stadtsparkasse_M%C3%BCnchen.png",
+    "legende": "Phishing-E-Mail mit Sparkassenaussehen",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Phishing Stadtsparkasse München.png"
+  },
+  "sources": [
+    {
+      "media": "Linformatique.org",
+      "titre": "Aéroports de la Côte d’Azur touché via une attaque externe",
+      "url": "https://www.linformatique.org/aeroports-cote-azur-cyberattaque-clients-vigilance/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
