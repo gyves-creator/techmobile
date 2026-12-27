@@ -119,5 +119,14 @@
     "titres_sources": [
       "Vodafone piraté : les données bancaires de milliers de clients potentiellement compromises"
     ]
+  },
+  {
+    "titre": "2026 : l'État français perd le contrôle de nombreuses bases de données",
+    "texte": "En 2026, des fichiers de police, registres bancaires, bases fiscales, cadastrales et scolaires ont été compromis, touchant la plupart des services administratifs. L'incident révèle une perte de maîtrise des données personnelles par le gouvernement.",
+    "rubrique": "arnaques-securite",
+    "publie_le": "2026-12-27T18:09:11+00:00",
+    "titres_sources": [
+      "2026, l'année où l'État français a perdu le contrôle de nos données personnelles"
+    ]
   }
 ]
