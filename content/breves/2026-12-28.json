@@ -124,5 +124,33 @@
       "Un NRO de Free hors service à Orgeval",
       "Panne Free : des dizaines d'antennes mobiles hors service et des abonnés privés de fibre autour d'Angers"
     ]
+  },
+  {
+    "titre": "Apple lance les iPhone 18 Pro et Pro Max en septembre 2026",
+    "texte": "Apple a commercialisé les iPhone 18 Pro et Pro Max en septembre 2026. Aucun modèle successeur à l’iPhone 17 n’a été présenté lors de cet événement.",
+    "rubrique": "telephones",
+    "publie_le": "2026-12-28T15:38:43+00:00",
+    "titres_sources": [
+      "iPhone 18 : on en sait plus sur la date où le prochain smartphone de la gamme sera disponible",
+      "iPhone 18 : on en sait plus sur la date où le prochain smartphone de la gamme sera disponible"
+    ]
+  },
+  {
+    "titre": "WhatsApp ajoute une protection contre les attaques quantiques",
+    "texte": "WhatsApp a intégré une nouvelle couche de chiffrement pour contrer les futures capacités de décryptage des ordinateurs quantiques. La mesure vise également à bloquer les attaques consistant à collecter les messages aujourd’hui pour les déchiffrer plus tard.",
+    "rubrique": "applis-vie-pratique",
+    "publie_le": "2026-12-28T15:38:43+00:00",
+    "titres_sources": [
+      "WhatsApp renforce son chiffrement avec une protection contre les futures attaques quantiques"
+    ]
+  },
+  {
+    "titre": "Étiquette énergie des smartphones en Europe depuis juin 2025",
+    "texte": "Depuis juin 2025, l’étiquette énergie, appliquée à tous les smartphones commercialisés en Europe, classe la batterie, la résistance aux chutes et la réparabilité de A à G. Ces six critères sont consultables dans la base EPREL.",
+    "rubrique": "telephones",
+    "publie_le": "2026-12-28T15:38:43+00:00",
+    "titres_sources": [
+      "L’étiquette énergie des smartphones révèle six critères clés"
+    ]
   }
 ]
