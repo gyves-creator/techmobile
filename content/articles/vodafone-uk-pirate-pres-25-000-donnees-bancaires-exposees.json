@@ -1,0 +1,32 @@
+{
+  "slug": "vodafone-uk-pirate-pres-25-000-donnees-bancaires-exposees",
+  "titre": "Vodafone UK piraté, près de 25 000 données bancaires exposées",
+  "chapeau": "Vodafone a confirmé une intrusion dans son système britannique, touchant jusqu’à 25 000 comptes. Les informations personnelles et bancaires des clients pourraient être exploitées pour des tentatives de phishing.",
+  "corps": "## Environ 25 000 comptes Vodafone UK touchés\nLe groupe de télécommunications a annoncé le 27 décembre 2026 qu’une tierce partie non autorisée avait pénétré une partie de son infrastructure informatique au Royaume-Uni. L’accès a concerné moins de 25 000 clients parmi les 29 millions d’abonnés du pays. Les services de téléphonie n’ont pas été interrompus et aucune activité suspecte supplémentaire n’a été détectée depuis la première intrusion.\n\n## Types de données potentiellement compromises\nSelon les notifications envoyées aux personnes concernées, les informations consultées pourraient inclure des données d’identité et des coordonnées bancaires. Certains clients ont signalé la réinitialisation de leur code PIN Vodafone, signe que les pirates ont pu toucher les paramètres de compte. L’opérateur n’a pas précisé l’origine du piratage ni le mode d’action des intrus, mais il a indiqué que les données pourraient servir à des campagnes d’usurpation d’identité ou de phishing.\n\n## Conseils de vigilance pour les clients\nLes utilisateurs concernés sont invités à surveiller leurs relevés bancaires et à rester attentifs aux communications frauduleuses prétendant provenir de Vodafone ou de leur banque. En cas de doute, il est recommandé de ne pas cliquer sur les liens contenus dans les SMS ou e‑mails suspects et de transférer les messages douteux au 33700, service de signalement des fraudes. Il convient également de signaler tout incident sur le site cybermalveillance.gouv.fr ou via la plateforme Pharos. Enfin, les clients peuvent contacter leur établissement bancaire pour faire opposition sur d’éventuelles transactions non autorisées et demander un nouveau code d’accès.\n\nVodafone a déclaré avoir mis hors ligne les systèmes affectés dès la découverte de l’intrusion et avoir informé les autorités de régulation britanniques.",
+  "mots_cles": [
+    "Vodafone",
+    "intrusion",
+    "données bancaires",
+    "phishing",
+    "sécurité mobile"
+  ],
+  "rubrique": "arnaques-securite",
+  "publie_le": "2026-12-28T06:08:51+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Newbury%2C_New_Vodafone_Headquarters_-_geograph.org.uk_-_5590.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Pam Brophy",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Newbury,_New_Vodafone_Headquarters_-_geograph.org.uk_-_5590.jpg",
+    "legende": "Newbury: New Vodafone Headquarters. This HQ is situated in the north western section of the grid square and the picture was taken from the west side of the building. Most of this square is residential",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "frenchbreaches",
+      "titre": "Vodafone piraté : les données bancaires de milliers de clients potentiellement compromises",
+      "url": "https://frenchbreaches.com/blog/vodafone-cyberattaque-piratage-fuite-donnees-bancaires"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
