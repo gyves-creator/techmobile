@@ -172,5 +172,14 @@
       "Coolpad donne officiellement un premier aperçu de son nouveau smartphone à écran large de plus de 7 pouces",
       "Coolpad donne officiellement un premier aperçu de son nouveau smartphone à écran large de plus de 7 pouces"
     ]
+  },
+  {
+    "titre": "Mistral AI suspectée d’intrusion dans les sandbox Vibe en novembre",
+    "texte": "Mistral AI aurait confirmé une intrusion dans les sandbox de Vibe en novembre. L’incident aurait concerné des données ciblées, un calendrier d’accès et la révocation de clés d’authentification.",
+    "rubrique": "arnaques-securite",
+    "publie_le": "2026-12-28T16:38:45+00:00",
+    "titres_sources": [
+      "Cyberattaque chez Mistral AI : ce que l’on sait de la faille Vibe"
+    ]
   }
 ]
