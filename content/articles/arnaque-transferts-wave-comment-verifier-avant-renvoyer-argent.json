@@ -1,0 +1,33 @@
+{
+  "slug": "arnaque-transferts-wave-comment-verifier-avant-renvoyer-argent",
+  "titre": "Arnaque aux transferts Wave : comment vérifier avant de renvoyer l’argent",
+  "chapeau": "Des fraudeurs utilisent des SMS et des appels pour inciter les utilisateurs de services de Mobile Money à renvoyer une somme qu’ils n’ont jamais reçue. La police togolaise et les autorités sénégalaises alertent les consommateurs et donnent les étapes à suivre pour éviter le piège.",
+  "corps": "Des escrocs se font passer pour des clients qui auraient envoyé de l’argent par erreur. Le message reçu indique le même montant que celui indiqué dans le SMS, puis un appel explique que le destinataire aurait saisi un mauvais numéro. Le scénario a été signalé fin décembre 2025 par la police togolaise, qui a mis en garde contre ce type d’échange.\n\n## Appels et SMS trompeurs\nLe fraudeur profite d’une confusion courante : une erreur de numéro de téléphone lors d’un transfert Mobile Money. Le texte du SMS mentionne le montant exact, ce qui renforce la crédibilité de l’appel. Le contact demande alors à la personne de « rendre » la somme en effectuant un nouveau paiement, souvent en demandant le code secret ou les codes de validation reçus par SMS.\n\n## Vérifier avant d’envoyer de l’argent\nLe premier réflexe consiste à ouvrir soi‑même l’application officielle du service de Mobile Money ou le menu dédié sur le téléphone. Il faut rechercher l’opération dans l’historique et s’assurer qu’un crédit apparaît bien sur le compte. Si aucun dépôt n’est visible, il ne faut pas procéder à un renvoi. En cas de doute, il est recommandé de laisser la somme disponible et de demander à l’expéditeur de solliciter la restitution auprès de son propre prestataire. Les codes secrets et les codes de validation reçus par SMS ne doivent jamais être communiqués à un interlocuteur, même s’il prétend les utiliser pour « corriger l’erreur ».\n\n## Signaler l’arnaque\nLorsque le doute persiste, il faut alerter les services de police ou l’unité de cybercriminalité du pays. Au Sénégal, le numéro gratuit 17 800 00 17 00 permet de signaler le fraudeur. Il est également possible de contacter le service client du service de Mobile Money via les canaux habituels. Cette démarche protège à la fois la personne réellement lésée et le destinataire qui aurait pu être exploité.",
+  "mots_cles": [
+    "arnaque mobile money",
+    "fraude SMS",
+    "vérification paiement",
+    "sécurité smartphone",
+    "police cybercriminalité"
+  ],
+  "rubrique": "arnaques-securite",
+  "publie_le": "2026-12-28T13:38:40+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Phishing_warnung.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "-- Muellercrtp 20:46, 7. Sep 2006 (CEST)",
+    "licence": "CC BY-SA 2.0 de",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Phishing_warnung.jpg",
+    "legende": "Phishingwarnung unter Firefox 2.0",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Phishing warnung.jpg"
+  },
+  "sources": [
+    {
+      "media": "sikafinance",
+      "titre": "Tribune Wave : Comment éviter l’arnaque aux transferts prétendument envoyés par erreur",
+      "url": "https://www.sikafinance.com/marches/tribune-wave-comment-eviter-larnaque-aux-transferts-pretendument-envoyes-par-erreur_66588"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
