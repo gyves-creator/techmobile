@@ -77,5 +77,23 @@
       "Plus de gigas en Europe sans payer plus cher : ce qui change pour les forfaits mobiles au 1er janvier 2027",
       "Plus de gigas en Europe sans payer plus cher : ce qui change pour les forfaits mobiles au 1er janvier 2027"
     ]
+  },
+  {
+    "titre": "Apple corrige une faille zero‑day, mise à jour recommandée",
+    "texte": "Apple a publié une mise à jour corrective pour une faille zero‑day ciblant ses appareils. Tous les utilisateurs d’iPhone et d’iPad sont invités à installer la dernière version pour éliminer la vulnérabilité.",
+    "rubrique": "arnaques-securite",
+    "publie_le": "2026-12-28T12:38:44+00:00",
+    "titres_sources": [
+      "Sécurité : Apple vient de corriger une faille zero-day liée à des attaques ciblées"
+    ]
+  },
+  {
+    "titre": "Nothing dévoile le Phone (4c), son modèle le plus abordable",
+    "texte": "Nothing a présenté le Phone (4c), le smartphone le moins cher de sa gamme. Le prix, les caractéristiques techniques, les coloris disponibles et la date de lancement ont été communiqués.",
+    "rubrique": "telephones",
+    "publie_le": "2026-12-28T12:38:44+00:00",
+    "titres_sources": [
+      "Nothing Phone (4c) officiellement présenté : que propose le smartphone le plus abordable de la marque"
+    ]
   }
 ]
