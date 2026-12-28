@@ -1,0 +1,32 @@
+{
+  "slug": "iphone-18-standard-prevu-10-mars-2027-production-cours",
+  "titre": "iPhone 18 standard prévu le 10 mars 2027, production en cours",
+  "chapeau": "Apple a lancé les iPhone 18 Pro et Pro Max en septembre 2026 et prépare la mise en vente du modèle standard pour le 10 mars 2027. Le calendrier de production et le partage de pièces entre les variantes pourraient impacter les stocks au lancement.",
+  "corps": "Apple a présenté les iPhone 18 Pro le 9 septembre 2026, ouvert les précommandes trois jours plus tard et commercialisé les deux modèles Pro le 18 septembre en France. Le modèle standard, appelé iPhone 18, devrait être disponible le 10 mars 2027, selon le divulgâcheur Early Apple sur X. La même source indique que l’iPhone 18e, variante attendue au même moment, suivra le même calendrier.\n\n## Calendrier de lancement de l’iPhone 18\nLe 10 mars 2027 tombe un mercredi, jour qui a déjà servi à Apple pour la commercialisation de l’iPhone 17e (présenté le 2 mars 2026, précommandes le 4 mars, vente le 11 mars). Le journaliste Mark Gurman avait évoqué un lancement en février ou mars 2027, avec une présentation prévue d’ici mars, accompagnée de nouveaux MacBook et iPad. Le divulgâcheur chinois Fixed Focus Digital avait initialement prévu le début de la production en série fin novembre, puis fin octobre, avant de la repousser au début du mois de janvier.\n\n## Production et partage de composants\nLes fournisseurs ont déjà accumulé les pièces, selon le journal taïwanais Economic Daily News. Les trois smartphones – iPhone 18, 18e et Air 2 – passeraient d’une phase d’essai à une petite série, avant d’atteindre la production à plein régime d’ici fin mars 2027. Les iPhone 18 et 18e partageraient le même châssis, le dos en verre, la carte mère, la puce A20 et la batterie, ce qui devrait simplifier la chaîne d’approvisionnement.\n\n## Impact pour les utilisateurs\nSi le 10 mars correspond à la mise en vente, le démarrage tardif de la production en série pourrait entraîner une disponibilité limitée au lancement. Les personnes souhaitant acquérir le nouveau modèle devront surveiller les annonces officielles d’Apple et se préparer à précommander dès l’ouverture des ventes. Pour éviter les arnaques, il est recommandé de passer par le site officiel d’Apple ou l’application Apple Store.",
+  "mots_cles": [
+    "iPhone 18",
+    "date de sortie",
+    "production",
+    "Apple",
+    "mise à jour"
+  ],
+  "rubrique": "telephones",
+  "publie_le": "2026-12-28T17:08:44+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Aerial_view_of_Apple_Park_dllu.jpg/1280px-Aerial_view_of_Apple_Park_dllu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Daniel L. Lu (user:dllu)",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Apple_Park_dllu.jpg",
+    "legende": "Aerial view of Apple Park , the corporate headquarters of Apple Inc. , located in Cupertino , California . The roof is covered in solar panels with an output of 17 MW p , making it one of the biggest ",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "BuzzArena",
+      "titre": "iPhone 18 : on en sait plus sur la date où le prochain smartphone de la gamme sera disponible",
+      "url": "https://www.buzzarena.com/iphone-18-on-en-sait-plus-sur-la-date-ou-le-prochain-smartphone-de-la-gamme-sera-disponible-4570462"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
