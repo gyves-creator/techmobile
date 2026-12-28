@@ -181,5 +181,14 @@
     "titres_sources": [
       "Cyberattaque chez Mistral AI : ce que l’on sait de la faille Vibe"
     ]
+  },
+  {
+    "titre": "AirDrop : une faille peut compromettre le compte Apple via un ancien appareil",
+    "texte": "Une faille de sécurité liée à AirDrop pourrait permettre l’accès à un compte Apple via un iPad ou un Mac ancien laissé inutilisé. Même un iPhone à jour ne suffit pas à protéger l’ensemble du compte.",
+    "rubrique": "arnaques-securite",
+    "publie_le": "2026-12-28T18:08:43+00:00",
+    "titres_sources": [
+      "AirDrop : votre iPhone à jour ne suffit pas à protéger votre compte Apple"
+    ]
   }
 ]
