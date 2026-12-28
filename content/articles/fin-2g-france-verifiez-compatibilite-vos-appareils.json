@@ -1,0 +1,33 @@
+{
+  "slug": "fin-2g-france-verifiez-compatibilite-vos-appareils",
+  "titre": "Fin de la 2G en France : vérifiez la compatibilité de vos appareils",
+  "chapeau": "Le réseau mobile de deuxième génération disparaît progressivement, les dernières antennes de SFR et Bouygues Telecom ayant été désactivées le 15 décembre 2026. Les abonnés doivent s’assurer que leurs téléphones, tablettes ou objets connectés fonctionnent sur la 4G ou la VoLTE pour conserver la voix.",
+  "corps": "## Extinction du réseau 2G\nAprès plus de trente ans d’existence, la 2G quitte le paysage français. Orange a clôturé la majeure partie de son réseau le 20 octobre 2026, ce qui a entraîné la perte du service pour les clients de Free Mobile qui utilisent ses infrastructures. SFR et Bouygues Telecom ont désactivé leurs dernières antennes le 15 décembre 2026 en métropole. D'après l'Arcep, près de 1,7 million de cartes SIM étaient encore installées dans des appareils exclusivement compatibles 2G à la fin juin 2026.\n\n## Quels équipements sont concernés ?\nParmi les appareils concernés, on compte plus d’un million de téléphones et tablettes, ainsi que environ 620 000 objets communicants. Des alarmes domestiques, des systèmes de téléassistance, des terminaux de paiement et les appels d’urgence des ascenseurs utilisent encore la 2G. La Fédération des ascenseurs estimait en juin 2025 que 230 000 ascenseurs dépendaient de cette technologie.\n\n## Que faire pour ne pas perdre la voix ?\nLes opérateurs recommandent de vérifier la compatibilité des appareils avec la VoLTE, la fonction qui permet les appels sur le réseau 4G. Cette vérification se fait dans les réglages du téléphone, généralement sous « Appels » ou « Réseau mobile ». En cas de doute, il suffit de contacter le service client de son opérateur qui pourra indiquer si le modèle supporte la VoLTE ou s’il faut le remplacer. Les objets fixes (alarmes, ascenseurs, terminaux de paiement) doivent être remplacés par des équipements compatibles 4G ou 5G ; les entreprises et copropriétés sont invitées à planifier cette mise à jour pour éviter toute interruption de service.\n\n## Impact sur les forfaits et la facturation\nLa libération des fréquences 2G permet aux opérateurs de renforcer leurs réseaux 4G et 5G, ce qui peut se traduire par une meilleure couverture et des débits plus élevés. Aucun changement tarifaire n’est annoncé dans le cadre de cette extinction, mais les utilisateurs qui conservent un appareil 2G uniquement verront leurs services de téléphonie désactivés.\n\nEn résumé, la fin de la 2G impose aux abonnés de s’assurer que leurs appareils sont capables de passer aux réseaux plus récents, de contacter leur opérateur en cas de problème et de prévoir le remplacement des équipements qui ne supportent plus la 4G.",
+  "mots_cles": [
+    "2G",
+    "compatibilité",
+    "VoLTE",
+    "opérateurs",
+    "réseaux mobiles"
+  ],
+  "rubrique": "forfaits-operateurs",
+  "publie_le": "2026-12-28T10:08:47+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Zoomed_in_shot_of_mobile_phone_mast.jpg/1280px-Zoomed_in_shot_of_mobile_phone_mast.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Kernow Skies",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Zoomed_in_shot_of_mobile_phone_mast.jpg",
+    "legende": "Zoomed in shot of mobile phone mast",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Zoomed in shot of mobile phone mast.jpg"
+  },
+  "sources": [
+    {
+      "media": "Entrevue",
+      "titre": "Téléphonie mobile : la fin de la 2G tourne une page de l’histoire des télécommunications en France",
+      "url": "https://entrevue.fr/sciences-tech/telephonie-mobile-la-fin-de-la-2g-tourne-une-page-de-lhistoire/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
