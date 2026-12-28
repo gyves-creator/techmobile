@@ -1,0 +1,32 @@
+{
+  "slug": "whatsapp-planifier-envoi-vos-v-ux-nouvel-an",
+  "titre": "WhatsApp : planifier l’envoi de vos vœux de Nouvel An",
+  "chapeau": "WhatsApp propose désormais la programmation de messages, ce qui évite la corvée du 1er janvier. Les utilisateurs peuvent préparer leurs vœux à l’avance et choisir l’heure d’envoi, tout en restant limités aux messages individuels.",
+  "corps": "## Programmer un message individuel\nWhatsApp a intégré, il y a quelques semaines, une fonction de planification d’envoi. L’utilisateur ouvre la discussion, rédige son texte de bonne année, puis effectue un appui long sur le bouton d’envoi. Un module apparaît, permettant de sélectionner la date et l’heure souhaitées. Une fois confirmé, le texte apparaît avec la mention « Vous avez planifié un message. Voir » en bas de la conversation. La même opération doit être répétée pour chaque contact.\n\n## Gestion des messages planifiés\nPour vérifier ou supprimer un message programmé, il faut accéder aux « Informations détaillées » de la conversation, puis à la section « Messages planifiés ». Un appui long sur le message permet de le copier ou de le supprimer. L’édition d’un message déjà programmé n’est pas encore possible.\n\n## Diffusion à plusieurs contacts, mais sans planification\nWhatsApp conserve la possibilité d’envoyer le même texte à plusieurs destinataires via une liste de diffusion. Cette fonction crée un envoi individuel à chaque contact sans former un groupe. Sur iOS, on crée la liste depuis l’onglet Discussion, en appuyant sur le bouton « + » puis « Nouvelle diffusion ». Cependant, la planification n’est pas disponible pour les listes de diffusion, qui restent limitées à un envoi immédiat.\n\n## Conseils pratiques pour le Nouvel An\nCommencez dès maintenant à préparer vos messages afin de libérer le 1er janvier. Vérifiez chaque planification dans les informations détaillées pour éviter les doublons. Si vous devez envoyer le même texte à un grand nombre de contacts, utilisez la liste de diffusion, mais prévoyez d’envoyer le message manuellement au moment voulu.",
+  "mots_cles": [
+    "WhatsApp",
+    "planification de messages",
+    "liste de diffusion",
+    "vœux de Nouvel An"
+  ],
+  "rubrique": "applis-vie-pratique",
+  "publie_le": "2026-12-28T13:08:47+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Samsung_Galaxy_Note_10_%28Wiki%29.jpg/1280px-Samsung_Galaxy_Note_10_%28Wiki%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "嘉傑",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Samsung_Galaxy_Note_10_(Wiki).jpg",
+    "legende": "Wikimedia screenshots on Samsung Galaxy Note 10 smartphones",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Samsung Galaxy Note 10 (Wiki).jpg"
+  },
+  "sources": [
+    {
+      "media": "01net",
+      "titre": "« Bonne année ! » : comment bien utiliser WhatsApp pour esquiver la corvée des vœux ?",
+      "url": "https://www.01net.com/astuces/bonne-annee-comment-bien-utiliser-whatsapp-pour-esquiver-la-corvee-des-voeux.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
