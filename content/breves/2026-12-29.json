@@ -7,5 +7,24 @@
     "titres_sources": [
       "Ce n’est pas une erreur, ce forfait mobile qui s’adapte à votre consommation est à seulement 6,99 euros aujourd’hui"
     ]
+  },
+  {
+    "titre": "WhatsApp ajoute un bouton animé impossible à masquer",
+    "texte": "Une mise à jour automatique de WhatsApp ajouterait un bouton animé sur l’écran principal, impossible à masquer. Cette fonction apparaîtrait sur tous les appareils où la mise à jour est installée.",
+    "rubrique": "applis-vie-pratique",
+    "publie_le": "2026-12-29T10:39:15+00:00",
+    "titres_sources": [
+      "WhatsApp passe en force : il est impossible de virer cette fonction qui pollue l'écran principal",
+      "WhatsApp passe en force : il est impossible de virer cette fonction qui pollue l'écran principal"
+    ]
+  },
+  {
+    "titre": "Google Messages : faille RCS bloquée dans les versions récentes",
+    "texte": "Une faille de Google Messages sur Android permettait à des messages RCS piégés d’ouvrir une porte aux pirates. Les versions récentes de l’application auraient corrigé la vulnérabilité.",
+    "rubrique": "arnaques-securite",
+    "publie_le": "2026-12-29T10:39:15+00:00",
+    "titres_sources": [
+      "Ni lien ni clic : comment une faille de Google Messages ouvrait la porte aux pirates sur Android"
+    ]
   }
 ]
