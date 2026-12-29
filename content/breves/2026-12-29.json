@@ -64,5 +64,14 @@
     "titres_sources": [
       "Panne d’internet : 6 choses que votre Wi-Fi sait faire sans connexion"
     ]
+  },
+  {
+    "titre": "Le Journal du Geek déploie son application mobile iPhone et Android",
+    "texte": "Le Journal du Geek lance une nouvelle application mobile disponible sur iPhone et Android. L’application propose des contenus et conseils liés à la technologie mobile.",
+    "rubrique": "applis-vie-pratique",
+    "publie_le": "2026-12-29T15:38:41+00:00",
+    "titres_sources": [
+      "Le Journal du Geek sort sa nouvelle application mobile sur iPhone et Android"
+    ]
   }
 ]
