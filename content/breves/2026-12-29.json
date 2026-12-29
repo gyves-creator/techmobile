@@ -73,5 +73,15 @@
     "titres_sources": [
       "Le Journal du Geek sort sa nouvelle application mobile sur iPhone et Android"
     ]
+  },
+  {
+    "titre": "Arnaque au faux conseiller bancaire : consignes pour comptables",
+    "texte": "Un faux avis de virement, daté du 29 décembre 2026, a circulé dans plusieurs entreprises, imitant un conseiller bancaire. Les services comptables et financiers doivent identifier les indices du faux avis, suivre la procédure de paiement et notifier la CNIL sous 72 heures.",
+    "rubrique": "arnaques-securite",
+    "publie_le": "2026-12-29T16:08:46+00:00",
+    "titres_sources": [
+      "Faux conseiller bancaire en entreprise : que prévoir",
+      "Arnaque au faux conseiller bancaire en entreprise : ce que doivent prévoir les services comptables et financiers après le faux avis de virement du 29 décembre 2026"
+    ]
   }
 ]
