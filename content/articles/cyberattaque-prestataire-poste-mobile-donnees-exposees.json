@@ -1,0 +1,33 @@
+{
+  "slug": "cyberattaque-prestataire-poste-mobile-donnees-exposees",
+  "titre": "Cyberattaque sur le prestataire de La Poste Mobile, données exposées",
+  "chapeau": "Un éditeur de logiciels logistiques, Infflux, a été victime d’une intrusion informatique qui a compromis les données personnelles de clients de La Poste Mobile. La fuite ouvre la porte à des campagnes d’hameçonnage ciblées, notamment autour de faux avis de livraison.",
+  "corps": "## Données personnelles exposées\nL’entreprise Infflux, qui assure la gestion et le suivi des commandes pour La Poste Mobile, a constaté une intrusion dans ses systèmes. Selon le prestataire, les informations divulguées comprennent les noms, prénoms, adresses postales de livraison, adresses électroniques et numéros de téléphone des abonnés. Les coordonnées bancaires et les mots de passe n’ont pas été touchés, précise Infflux. La Commission nationale de l’informatique et des libertés (CNIL) a été informée conformément aux obligations légales.\n\n## Risque d’hameçonnage ciblé\nAvec ces éléments, des fraudeurs peuvent créer des messages très crédibles, par exemple des faux avis de livraison ou des demandes de paiement de taxes douanières. Certains utilisent même l’intelligence artificielle pour générer des voix ou des visuels falsifiés, rendant l’arnaque plus difficile à repérer. La menace s’adresse à tout client de La Poste Mobile ayant récemment passé une commande.\n\n## Réactions et conseils aux usagers\nInfflux a déclaré avoir immédiatement engagé des mesures de sécurisation. Pour les abonnés, la vigilance reste le meilleur bouclier. Il est recommandé de ne jamais cliquer sur un lien reçu par SMS ou e‑mail, même s’il semble provenir du transporteur ou de l’opérateur. En cas de doute, il faut consulter directement le site officiel du transporteur ou de La Poste Mobile. Les SMS suspects peuvent être transférés au 33700, service dédié aux signalements d’arnaques. Il est également conseillé de signaler l’incident sur le site cybermalveillance.gouv.fr ou via Pharos, et d’avertir son opérateur si une tentative de fraude est détectée.",
+  "mots_cles": [
+    "cyberattaque",
+    "fuite de données",
+    "phishing",
+    "La Poste Mobile",
+    "Infflux"
+  ],
+  "rubrique": "arnaques-securite",
+  "publie_le": "2026-12-29T06:08:44+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/LA_POSTE_%D8%A8%D8%B1%D9%8A%D8%AF_%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8.jpg/1280px-LA_POSTE_%D8%A8%D8%B1%D9%8A%D8%AF_%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "TIM97HA",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:LA_POSTE_%D8%A8%D8%B1%D9%8A%D8%AF_%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8.jpg",
+    "legende": "LA POSTE بريد المغرب AL BARID BANK البريد بنك BARID CASH بريد كاش",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:LA POSTE بريد المغرب.jpg"
+  },
+  "sources": [
+    {
+      "media": "Entrevue",
+      "titre": "Cyberattaque chez un prestataire de La Poste Mobile : des données clients exposées, le risque d’arnaques est réel",
+      "url": "https://entrevue.fr/sciences-tech/cybersecurite/cyberattaque-chez-un-prestataire-de-la-poste-mobile-des-donnees-clients/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

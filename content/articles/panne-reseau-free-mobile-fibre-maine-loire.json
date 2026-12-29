@@ -1,0 +1,33 @@
+{
+  "slug": "panne-reseau-free-mobile-fibre-maine-loire",
+  "titre": "Panne du réseau Free Mobile et fibre dans le Maine-et-Loire",
+  "chapeau": "Le lundi 28 décembre 2026, Free a connu une panne majeure touchant 43 sites mobiles autour d’Angers et plusieurs équipements fibre. Les abonnés concernés voient leurs connexions 4G/5G et, pour certains, leur Freebox, interrompues ou dégradées.",
+  "corps": "## 43 sites mobiles hors service autour d'Angers\nLe lundi 28 décembre, à 12 h 55, Free a déclaré 43 sites mobiles en incident : 42 dans le Maine-et-Loire et un en Loire‑Atlantique, selon l’Observatoire Free Mobile. Il ne s’agit pas de travaux programmés mais d’un incident technique dont l’origine reste inconnue. Les coupures concernent les réseaux 4G et 5G. Selon la localisation, certains usagers peuvent encore capter le signal d’une antenne voisine, mais la qualité de la connexion peut être réduite.\n\n## Quatre équipements fibre affectés dans le secteur du Lac de Maine\nParallèlement, quatre équipements du réseau fibre de Free, situés dans le secteur du Lac de Maine à Angers, sont signalés comme indisponibles depuis le début d’après‑midi. Les abonnés Freebox raccordés à ces équipements perdent l’accès à Internet, à la télévision et à la téléphonie fixe. Les zones concernées comprennent Angers, La Possonnière, Loireauxence et Montrelais.\n\n## État du rétablissement\nLe site RNC Mobile ne répertorie plus les incidents mobiles à 15 h, indiquant une reprise progressive du service mobile. La date de rétablissement prévue initialement pour les sites mobiles était le 4 janvier 2027, mais le réseau semble déjà en cours de remise en service. En revanche, les équipements fibre restent hors ligne au moment de la rédaction.\n\n## Que faire en cas de coupure ?\nLes abonnés peuvent consulter la carte des antennes 4G/5G de Free pour identifier les sites proches de leur domicile. En cas de problème persistant, il est recommandé de signaler l’incident via le suivi des pannes de Free ou de contacter le service client. Pour les utilisateurs de la fibre, vérifier l’état des équipements sur le site Free‑Réseau et, si nécessaire, envisager une connexion de secours (Wi‑Fi public, données mobiles) jusqu’au rétablissement complet.",
+  "mots_cles": [
+    "Free",
+    "panne mobile",
+    "fibre optique",
+    "Maine-et-Loire",
+    "Angers"
+  ],
+  "rubrique": "forfaits-operateurs",
+  "publie_le": "2026-12-29T06:08:52+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Cell_Tower_in_Stykkish%C3%B3lmur.jpg/1280px-Cell_Tower_in_Stykkish%C3%B3lmur.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Kevin Kandlbinder",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cell_Tower_in_Stykkish%C3%B3lmur.jpg",
+    "legende": "Cell Tower in Stykkishólmur",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Cell Tower in Stykkishólmur.jpg"
+  },
+  "sources": [
+    {
+      "media": "DegroupTest",
+      "titre": "Panne Free : des dizaines d'antennes mobiles hors service et des abonnés privés de fibre autour d'Angers",
+      "url": "https://www.degrouptest.com/actualite/panne-free-des-dizaines-d-antennes-mobiles-hors-service-et-des-abonnes-prives-de-fibre-autour-d-angers"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
