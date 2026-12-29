@@ -1,0 +1,33 @@
+{
+  "slug": "arnaques-whatsapp-messenger-comment-pirates-usurpent-vos-proches",
+  "titre": "Arnaques sur WhatsApp et Messenger : comment les pirates usurpent vos proches",
+  "chapeau": "Des fraudeurs prennent le contrôle de comptes WhatsApp et Messenger pour piéger l’entourage de leurs victimes. Ils demandent codes de vérification ou virements sous prétexte d’une urgence, notamment pendant les fêtes.",
+  "corps": "## Contrôle des comptes WhatsApp et Messenger\nDes pirates accèdent à des comptes WhatsApp ou Messenger d’un proche et envoient des messages à son entourage. Le message se présente comme une demande d’aide urgente : le téléphone du proche serait bloqué et le service client demanderait un code d’authentification pour le débloquer. Le pirate utilise alors le code reçu pour s’emparer du compte de la victime. Dans d’autres scénarios, l’escroc réclame directement un virement, par exemple 1 268 €, en prétextant une limite de virements instantanés atteinte, ou incite à cliquer sur un lien frauduleux sous couvert d’un problème de paiement.\n\n## Risques pour l’utilisateur\nLe code de vérification, lorsqu’il est communiqué, permet au fraudeur de prendre le contrôle du compte de messagerie. Une fois le compte compromis, il peut répéter l’opération auprès de plusieurs contacts, créant un effet boule de neige. Les victimes peuvent perdre de l’argent, voir leurs données personnelles exposées et voir leurs contacts sollicités à leur tour.\n\n## Réflexes à adopter\n* Si un message vous paraît provenir d’un proche, appelez la personne directement, de préférence par téléphone, pour vérifier la demande.  \n* Ne communiquez jamais un code de vérification ou d’authentification, même si le message semble urgent.  \n* Refusez de cliquer sur des liens inconnus ou de procéder à un virement sans confirmation indépendante.  \n* En cas de doute, prévenez la personne dont le compte a été piraté afin qu’elle puisse alerter son opérateur ou le service concerné.",
+  "mots_cles": [
+    "arnaque mobile",
+    "WhatsApp",
+    "Messenger",
+    "code de vérification",
+    "fraude"
+  ],
+  "rubrique": "arnaques-securite",
+  "publie_le": "2026-12-29T17:08:41+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Safety%2C_security_key_to_social_media_use_%284999991%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "U.S. Army USA-GB by Payton Porter",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Safety,_security_key_to_social_media_use_(4999991).jpg",
+    "legende": "Practice OPSEC while online, on the phone, or while spending leisure time in social settings, because the adversary could be watching and listening to every word. The internet is at our fingertips wit",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Safety, security key to social media use (4999991).jpg"
+  },
+  "sources": [
+    {
+      "media": "01net",
+      "titre": "Vague d’arnaques pendant les fêtes : attention à ces messages malveillants sur WhatsApp et Messenger",
+      "url": "https://www.01net.com/actualites/vague-darnaques-pendant-les-fetes-attention-a-ces-messages-malveillants-sur-whatsapp-et-messenger.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
