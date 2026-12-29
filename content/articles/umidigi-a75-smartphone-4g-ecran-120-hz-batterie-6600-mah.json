@@ -1,0 +1,33 @@
+{
+  "slug": "umidigi-a75-smartphone-4g-ecran-120-hz-batterie-6600-mah",
+  "titre": "Umidigi A75 : smartphone 4G à écran 120 Hz et batterie 6600 mAh",
+  "chapeau": "Umidigi a présenté le A75, un appareil Android abordable destiné au marché européen. Le modèle mise sur une grande autonomie, un affichage fluide et la présence du NFC, absent sur les versions hors UE.",
+  "corps": "Umidigi lance le A75, un smartphone 4G conçu pour les utilisateurs qui recherchent un appareil complet sans prix élevé. La version européenne intègre le NFC, technologie non disponible sur les déclinaisons destinées à d’autres régions.\n\n## Écran de 6,7 pouces avec rafraîchissement 120 Hz\nL’appareil propose une dalle de 6,7 inches affichant une résolution de 1 604 × 720 pixels. La fréquence de 120 Hz rend le défilement des pages, des réseaux sociaux et des animations Android plus fluide.\n\n## Batterie de 6600 mAh, poids 199 g et épaisseur 7,99 mm\nSous le verre, le A75 embarque une batterie de 6 600 mAh, ce qui promet une autonomie largement supérieure à la moyenne des téléphones à ce prix. Malgré cette capacité, le poids reste raisonnable à 199 grammes et l’appareil mesure seulement 7,99 mm d’épaisseur.\n\n## Processeur MediaTek Helio G81 et connectivité 4G LTE\nLe cœur du téléphone est le MediaTek Helio G81, un SoC à huit cœurs orienté vers les usages quotidiens comme la navigation, la messagerie et le streaming vidéo. Aucun modem 5G n’est présent ; le A75 se limite à la 4G LTE, suffisante pour la plupart des besoins actuels.\n\n## NFC disponible uniquement pour l’Europe\nSelon le site officiel du constructeur, la fonction NFC est intégrée uniquement sur les modèles commercialisés dans l’Union européenne. Elle permet la lecture de tags, les paiements sans contact et l’appairage d’accessoires compatibles. Les utilisateurs peuvent activer le NFC depuis les paramètres de connexion sans fil.",
+  "mots_cles": [
+    "Umidigi A75",
+    "smartphone 4G",
+    "batterie 6600 mAh",
+    "écran 120 Hz",
+    "NFC"
+  ],
+  "rubrique": "telephones",
+  "publie_le": "2026-12-29T13:09:32+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Smartphone_Use.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Océanos y dados",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Smartphone_Use.jpg",
+    "legende": "Foto: bohed, Pixabay.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Smartphone Use.jpg"
+  },
+  "sources": [
+    {
+      "media": "Planet Sans fil",
+      "titre": "Umidigi A75 : un smartphone 4G avec une batterie de 6 600 mAh et un écran 120 Hz",
+      "url": "https://www.planet-sansfil.com/telephonie/umidigi-a75-smartphone-4g-nfc/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

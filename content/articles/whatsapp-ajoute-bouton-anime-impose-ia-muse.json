@@ -1,0 +1,33 @@
+{
+  "slug": "whatsapp-ajoute-bouton-anime-impose-ia-muse",
+  "titre": "WhatsApp ajoute un bouton animé imposé pour l'IA Muse",
+  "chapeau": "Depuis la mise à jour de décembre 2026, l'application WhatsApp affiche en permanence une icône animée au bas de l'écran principal. Cette icône invite les utilisateurs à installer Muse, l'agent d'intelligence artificielle de Meta, et ne peut pas être masquée.",
+  "corps": "## Un bouton animé qui s'impose sur l'écran principal\nLa dernière version de WhatsApp, diffusée automatiquement sur iOS et Android, introduit une icône animée dans le coin inférieur droit de la liste des discussions. L'animation montre un petit personnage qui secoue la tête de gauche à droite, visible entre les boutons \"Nouvelle discussion\" et \"Meta AI\". L'icône ne peut pas être désactivée ou masquée depuis les réglages de l'application.\n\n## Muse, l'agent IA de Meta, reste inactif tant qu'il n'est pas installé\nEn appuyant sur cette nouvelle icône, l'utilisateur est redirigé vers la page de téléchargement de Muse, présentée comme un assistant personnel capable de faire des réservations, d'économiser de l'argent ou d'accomplir des tâches diverses. Tant que l'application Muse n'est pas installée, configurée et ouverte, l'icône reste présentée mais ne collecte aucune donnée ni n'analyse les conversations. Aucun comportement intrusif n'est signalé tant que l'utilisateur ne lance pas l'installation.\n\n## Que faire face à cette modification ?\nL'icône étant intégrée au code de l'application, il n'existe actuellement aucun moyen de la masquer depuis l'interface de WhatsApp. Les utilisateurs qui ne souhaitent pas installer Muse peuvent simplement l'ignorer et continuer à utiliser la messagerie comme d'habitude. Si l'icône devient gênante, il est possible de signaler le problème via le centre d'aide de WhatsApp, accessible depuis les paramètres de l'application.\n\n## Impact sur l'expérience quotidienne\nCette mise à jour modifie l'apparence de l'écran d'accueil de WhatsApp, ajoutant un élément visuel supplémentaire qui occupe de l'espace et attire l'attention. Elle ne modifie pas les fonctions de messagerie existantes, mais introduit une porte d'entrée vers un service d'intelligence artificielle qui reste optionnel. Les utilisateurs devront donc décider s'ils souhaitent explorer Muse ou simplement cohabiter avec l'icône jusqu'à une éventuelle évolution de l'application.",
+  "mots_cles": [
+    "WhatsApp",
+    "Muse",
+    "IA",
+    "bouton animé",
+    "mise à jour"
+  ],
+  "rubrique": "applis-vie-pratique",
+  "publie_le": "2026-12-29T13:08:49+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Hipay.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Hipay",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hipay.png",
+    "legende": "Consumers pay RMB with their Mobile phones Local currency payment in local shops using Hipay . Hipay is a payment service provider based in France.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Hipay.png"
+  },
+  "sources": [
+    {
+      "media": "L'Avenir",
+      "titre": "WhatsApp passe en force : il est impossible de virer cette fonction qui pollue l'écran principal",
+      "url": "https://www.lavenir.net/actu/conso/multimedia/2026/12/29/whatsapp-passe-en-force-il-est-impossible-de-virer-cette-fonction-qui-pollue-lecran-principal-25OYDHOEXFG37DY4MQTCEENXBA/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

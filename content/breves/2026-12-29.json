@@ -26,5 +26,15 @@
     "titres_sources": [
       "Ni lien ni clic : comment une faille de Google Messages ouvrait la porte aux pirates sur Android"
     ]
+  },
+  {
+    "titre": "Android pourrait connecter casque Bluetooth aux écrans d’avion",
+    "texte": "Android pourrait bientôt permettre de connecter un casque Bluetooth aux écrans de divertissement des avions, à condition que l’appareil soit équipé d’un système compatible. Cette fonctionnalité serait incluse dans une prochaine mise à jour du système d’exploitation.",
+    "rubrique": "mises-a-jour",
+    "publie_le": "2026-12-29T13:09:38+00:00",
+    "titres_sources": [
+      "Android pourrait bientôt connecter votre casque Bluetooth aux écrans des avions",
+      "Android pourrait bientôt connecter votre casque Bluetooth aux écrans des avions"
+    ]
   }
 ]
