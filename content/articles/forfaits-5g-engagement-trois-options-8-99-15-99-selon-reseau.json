@@ -1,0 +1,33 @@
+{
+  "slug": "forfaits-5g-engagement-trois-options-8-99-15-99-selon-reseau",
+  "titre": "Forfaits 5G sans engagement : trois options de 8,99 à 15,99 € selon le réseau",
+  "chapeau": "Trois opérateurs virtuels proposent des forfaits 5G sans engagement, avec des volumes de données compris entre 200 Go et 350 Go. Le prix varie de 8,99 € à 15,99 € selon le réseau choisi.",
+  "corps": "## Offres 5G sans engagement\n\n- **Lyca Mobile** (réseau Bouygues Telecom) : 250 Go en 5G, appels et SMS illimités en France, 14 Go utilisables dans l’Union européenne, carte SIM ou eSIM offerte, tarif de 8,99 € par mois.\n- **YouPrice** (réseau Orange) : 200 Go en 5G, appels, SMS et MMS illimités en France, 20 Go utilisables dans l’Union européenne et les DOM, carte SIM ou eSIM fournie, tarif de 11,99 € par mois.\n- **RED by SFR** (réseau SFR) : 35 Go utilisables depuis 138 destinations hors Europe (États‑Unis, Japon, Maroc, etc.), 250 Go à 350 Go en 5G en France, appels et SMS illimités, tarif de 15,99 € par mois.\n\nTous les forfaits incluent la 5G sous réserve de couverture et d’un téléphone compatible. Aucun frais d’activation n’est facturé la première année.\n\n## Vérifier la couverture et conserver son numéro\n\nAvant de changer d’opérateur, il est recommandé de consulter la carte de couverture mise à disposition gratuitement par l’**Arcep** afin de vérifier quel réseau offre la meilleure réception à domicile, au travail et lors des déplacements. Pour garder son numéro, il suffit d’appeler le **3179** depuis la ligne actuelle afin d’obtenir le code **RIO** ; le nouvel opérateur se charge du transfert. Aucun démarchage de résiliation n’est nécessaire de la part de l’abonné.\n\nCes trois offres restent disponibles sans engagement, ce qui permet de les tester et de revenir à un autre opérateur si la couverture ou les services ne correspondent pas aux attentes.",
+  "mots_cles": [
+    "forfait 5G",
+    "sans engagement",
+    "eSIM",
+    "RIO",
+    "ARCEP"
+  ],
+  "rubrique": "forfaits-operateurs",
+  "publie_le": "2026-12-30T17:08:44+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Lyca_Mobile_pens%2C_Hillegersberg%2C_Rotterdam_%282023%29_02.jpg/1280px-Lyca_Mobile_pens%2C_Hillegersberg%2C_Rotterdam_%282023%29_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Donald Trung Quoc Don (Chữ Hán: 徵國單) - Wikimedia Commons - © CC BY-SA 4.0 International . ( Want to use this image? ) Or",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Lyca_Mobile_pens,_Hillegersberg,_Rotterdam_(2023)_02.jpg",
+    "legende": "A package of Lyca Mobile-branded pens, that is located in the Rotterdammer neighbourhood of 110-Morgen, Hillegersberg-Schiebroek.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Lyca Mobile pens, Hillegersberg, Rotterdam (2023) 02.jpg"
+  },
+  "sources": [
+    {
+      "media": "Clubic",
+      "titre": "Quel forfait mobile choisir ? Nos 3 offres 5G sans engagement dès 8,99 €, sur trois réseaux différents",
+      "url": "https://www.clubic.com/bons-plans-646195-quel-forfait-mobile-choisir-nos-3-offres-5g-sans-engagement-des-8-99-sur-trois-reseaux-differents.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
