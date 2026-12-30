@@ -17,5 +17,15 @@
       "Les iPhone sous iOS 27 ouvrent des sites bloqués par Microsoft Defender",
       "Les iPhone sous iOS 27 ouvrent des sites bloqués par Microsoft Defender"
     ]
+  },
+  {
+    "titre": "Android adoptera un chiffrement quantique dès janvier 2027",
+    "texte": "Google a annoncé que les connexions des applications Android passeront à un chiffrement résistant aux ordinateurs quantiques en janvier 2027. Le nouveau protocole s’appliquera à tous les appareils, même aux smartphones fonctionnant sous Android 17 ou antérieur.",
+    "rubrique": "mises-a-jour",
+    "publie_le": "2026-12-30T10:38:46+00:00",
+    "titres_sources": [
+      "Android : même votre vieux smartphone privé d'Android 18 va résister aux ordinateurs quantiques",
+      "Android : même votre vieux smartphone privé d’Android 18 va résister aux ordinateurs quantiques"
+    ]
   }
 ]
