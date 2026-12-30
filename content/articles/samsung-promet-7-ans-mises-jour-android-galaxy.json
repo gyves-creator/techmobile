@@ -1,0 +1,33 @@
+{
+  "slug": "samsung-promet-7-ans-mises-jour-android-galaxy",
+  "titre": "Samsung promet 7 ans de mises à jour Android pour ses Galaxy",
+  "chapeau": "Samsung annonce que les modèles actuels de ses gammes Galaxy S, Z et A recevront sept ans de mises à jour majeures et de correctifs de sécurité. Cette promesse touche directement la durée d’utilisation du téléphone et les gestes à adopter pour préserver sa batterie.",
+  "corps": "## Sept ans de mises à jour majeures garantis\nSamsung s’engage à fournir, pour les smartphones de la série Galaxy S, Z et A commercialisés aujourd’hui, au moins sept ans de mises à jour majeures du système Android ainsi que des correctifs de sécurité. Un appareil acheté fin 2026 devrait donc continuer à recevoir des versions officielles jusqu’en 2033. Les mises à jour se téléchargent depuis les paramètres du téléphone, sous *Paramètres > Système > Mise à jour du système* puis *Télécharger et installer*.\n\n## La batterie, facteur limitant\nMême avec un support logiciel prolongé, la capacité de la batterie lithium‑ion diminue avec les cycles de charge. Chez les utilisateurs intensifs, la perte notable peut apparaître après deux à trois ans et devenir marquée vers la quatrième ou cinquième année. Samsung recommande de garder la charge entre 20 % et 80 % et de réserver les charges à 100 % aux journées très exigeantes. Baisser la luminosité ou activer le mode d’économie d’énergie réduit également l’usure.\n\n## Fragilités des modèles pliables\nLes Galaxy Z Fold 8 et autres pliables sont certifiés IP48, ce qui signifie qu’ils résistent à la poussière de moins d’un millimètre mais ne sont pas totalement étanches. L’écran interne n’est pas protégé par le verre Gorilla Glass, et la charnière est conçue pour supporter au moins 200 000 pliages. Malgré ces spécifications, une utilisation brutale ou l’infiltration de poussière peut endommager la dalle ou la charnière.\n\n## Conseils pratiques pour prolonger la durée de vie\nOutre les réglages de charge, une coque solide protège contre les chocs, les rayures et limite l’entrée de poussière. Les mises à jour logicielles, lorsqu’elles sont installées régulièrement, peuvent corriger des problèmes d’autonomie ou de performance. Les utilisateurs doivent donc vérifier les notifications de mise à jour et les appliquer dès qu’elles sont disponibles.",
+  "mots_cles": [
+    "Samsung",
+    "mise à jour Android",
+    "batterie",
+    "Galaxy",
+    "pliable"
+  ],
+  "rubrique": "mises-a-jour",
+  "publie_le": "2026-12-30T08:38:45+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Smartphone_cracked_screen.jpg/1280px-Smartphone_cracked_screen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Sygmoral",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Smartphone_cracked_screen.jpg",
+    "legende": "Cracked smartphone screen, with garden reflected on it.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Smartphone cracked screen.jpg"
+  },
+  "sources": [
+    {
+      "media": "Tom's Hardware",
+      "titre": "Samsung promet 7 ans de mises à jour sur ses smartphones, mais tiennent-ils aussi longtemps ?",
+      "url": "https://www.tomshardware.fr/samsung-promet-7-ans-de-mises-a-jour-sur-ses-smartphones-mais-tiennent-ils-aussi-longtemps/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
