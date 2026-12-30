@@ -1,0 +1,33 @@
+{
+  "slug": "fuites-donnees-comment-reagir-proteger-apres-cyberattaque",
+  "titre": "Fuites de données : comment réagir et se protéger après une cyberattaque",
+  "chapeau": "Après les récentes cyberattaques sur des entreprises et des administrations, de nombreux particuliers reçoivent une notification de fuite de leurs données personnelles. Voici les gestes à adopter pour limiter les risques et sécuriser son téléphone.",
+  "corps": "## Obligation de notification sous 72 heures\nLorsque le Règlement Général sur la Protection des Données (RGPD) s’applique, l’entité victime d’une intrusion doit informer les personnes concernées dans les trois jours suivant l’incident. Cette alerte précise quelles informations ont été compromises, souvent le nom, l’adresse e‑mail ou le numéro de téléphone. Elle ne signifie pas que le compte a été piraté, mais indique un risque accru d’usages frauduleux.\n\n## Lire la notification et vérifier les sources\nIl est recommandé de lire attentivement le document reçu pour identifier les données concernées. En cas de doute, l’utilisateur doit contacter directement l’organisme mentionné, en utilisant les coordonnées officielles disponibles sur son site web. Cette démarche permet d’éviter les pièges de l’ingénierie sociale, où les escrocs utilisent les informations divulguées pour rendre leurs appels ou e‑mails plus crédibles.\n\n## Mesures de protection immédiates\n- Ne pas cliquer sur les liens contenus dans un message suspect et ne jamais communiquer d’informations personnelles par téléphone, consigne de la Commission nationale de l’informatique et des libertés (CNIL). \n- Se connecter directement au site officiel du service concerné en tapant l’adresse dans le navigateur, plutôt qu’en suivant un lien.\n- Si des coordonnées bancaires sont mentionnées, prévenir immédiatement la banque et surveiller les mouvements du compte.\n- Modifier sans délai tout mot de passe qui aurait pu être exposé, puis le changer sur tous les services où il était réutilisé.\n- Rester vigilant pendant les semaines suivantes : les fraudeurs peuvent lancer des campagnes de phishing ou des appels téléphoniques personnalisés en s’appuyant sur les données récupérées.\n\n## Signaler et obtenir de l’aide\nEn cas de doute, le signalement sur le site cybermalveillance.gouv.fr ou via la plateforme Pharos permet d’obtenir un accompagnement. Les SMS frauduleux peuvent être transférés au numéro 33700. Enfin, il est conseillé d’informer son opérateur mobile afin qu’il puisse surveiller d’éventuelles activités anormales liées au numéro de téléphone.",
+  "mots_cles": [
+    "fuite de données",
+    "cyberattaque",
+    "phishing",
+    "CNIL",
+    "sécurité mobile"
+  ],
+  "rubrique": "arnaques-securite",
+  "publie_le": "2026-12-30T17:38:42+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Paris_-_IMG20260403163139.jpg/1280px-Paris_-_IMG20260403163139.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "El Pantera",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Paris_-_IMG20260403163139.jpg",
+    "legende": "Paris - National Commission on Informatics and Liberty",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Paris - IMG20260403163139.jpg"
+  },
+  "sources": [
+    {
+      "media": "Midi Libre",
+      "titre": "Cyberattaques : \"être concerné par une fuite ne veut pas dire qu’on a été piraté\"… Que faire quand nos données sont dans la nature ?",
+      "url": "https://www.midilibre.fr/2026/12/30/cyberattaques-etre-concerne-par-une-fuite-ne-veut-pas-dire-quon-a-ete-pirate-que-faire-quand-nos-donnees-sont-dans-la-nature-13725470.php"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
