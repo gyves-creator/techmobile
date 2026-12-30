@@ -45,5 +45,27 @@
     "titres_sources": [
       "Android : 8 réglages antivol à activer avant qu’on vous pique le téléphone"
     ]
+  },
+  {
+    "titre": "Samsung prépare One UI 9.5 avec design Liquid Glass et IA",
+    "texte": "One UI 9.5, présentée comme une révision, ajoute le design Liquid Glass, des améliorations photo, d’intelligence artificielle et de sécurité aux appareils Galaxy. Son déploiement en France est différé.",
+    "rubrique": "mises-a-jour",
+    "publie_le": "2026-12-30T16:08:45+00:00",
+    "titres_sources": [
+      "One UI 9.5 : la prochaine mise à jour de Samsung est tellement riche en nouveautés qu’elle aurait mérité un nouveau numéro",
+      "One UI 9.5 : la prochaine mise à jour de Samsung est tellement riche en nouveautés qu’elle aurait mérité un nouveau numéro",
+      "One UI 9.5 : la prochaine mise à jour de Samsung est tellement riche en nouveautés qu’elle aurait mérité un nouveau numéro"
+    ]
+  },
+  {
+    "titre": "iOS 27.4 prévu en janvier avec évolution de Dynamic Island",
+    "texte": "Apple travaille sur iOS 27.4, prévu pour janvier, qui introduira une modification de Dynamic Island parmi d’autres nouveautés. La mise à jour sera disponible sur les iPhone compatibles.",
+    "rubrique": "mises-a-jour",
+    "publie_le": "2026-12-30T16:08:45+00:00",
+    "titres_sources": [
+      "iOS 27.4 : vous allez adorer cette nouveauté disponible en janvier sur iPhone",
+      "iOS 27.4 : vous allez adorer cette nouveauté disponible en janvier sur iPhone",
+      "iOS 27.4 : vous allez adorer cette nouveauté disponible en janvier sur iPhone"
+    ]
   }
 ]

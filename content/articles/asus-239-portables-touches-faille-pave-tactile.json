@@ -1,0 +1,32 @@
+{
+  "slug": "asus-239-portables-touches-faille-pave-tactile",
+  "titre": "ASUS : 239 portables touchés par une faille du pavé tactile",
+  "chapeau": "Une vulnérabilité du pilote du pavé tactile affecte 239 modèles d'ordinateurs portables ASUS. La marque ne prévoit pas de correctif et recommande d'arrêter l'usage ou d'appliquer un outil de remédiation.",
+  "corps": "## Modèles concernés\n\nLa faille, répertoriée sous le numéro CVE‑2026‑137719, se trouve dans le composant **ASGCoInstaller** du pilote **ASUS Smart Gesture**. Elle touche principalement des modèles anciens : plusieurs variantes des séries X555 et X556, les Zenbook UX305FA, UX303LA, UX303UA, les Transformer Book T100TA, T100HA, T200TA, ainsi que les PC gaming de la gamme ROG comme les GL552, G551, G501JW, G752VY et le GX700VO. Des modèles plus récents, tels que le ROG Strix G18 ou le Zenbook Duo, ne sont pas répertoriés.\n\n## Comment se protéger\n\nASUS indique que la faille ne s’exploite pas à distance ; elle requiert déjà un compte limité sur la machine pour escalader les privilèges jusqu’au niveau SYSTEM. En pratique, cela signifie qu’un logiciel malveillant déjà présent peut prendre le contrôle complet du PC.\n\nPour les utilisateurs concernés, la marque propose l’utilitaire **ASGCoInstallerRemediation**, téléchargeable depuis la page d’assistance d’ASUS. L’outil désinstalle le pilote fautif et empêche son ré‑installation. En l’absence de cet outil, l’alternative consiste à désactiver le pilote via le Gestionnaire de périphériques.\n\nAfin de vérifier si son ordinateur est concerné, il faut :\n1. Ouvrir le menu Démarrer, taper **msinfo32** et valider.\n2. Identifier la ligne « System Model » et la comparer à la liste publiée sur le site cve.org.\n3. Contrôler la version du pilote ; si elle correspond à l’une des 17 versions répertoriées, le risque est présent.\n\nDans le doute, ASUS recommande de cesser d’utiliser le portable jusqu’à ce que l’utilitaire de remédiation soit appliqué. Les utilisateurs qui ne peuvent pas changer d’appareil immédiatement doivent veiller à ne pas installer de logiciels non vérifiés et à garder leurs protections antivirus à jour.\n\n## Réflexes à adopter\n\n- Télécharger l’outil de remédiation depuis le site officiel d’ASUS.\n- Désactiver le pilote ASUS Smart Gesture si l’utilitaire n’est pas disponible.\n- Ne pas exécuter de programmes provenant de sources inconnues.\n- Signaler tout comportement suspect à l’assistance technique d’ASUS.",
+  "mots_cles": [
+    "ASUS",
+    "faille",
+    "pavé tactile",
+    "sécurité",
+    "ordinateur portable"
+  ],
+  "rubrique": "arnaques-securite",
+  "publie_le": "2026-12-30T16:08:39+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/ASUSTeK_Computer_headquarters_20150711.jpg/1280px-ASUSTeK_Computer_headquarters_20150711.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "翁維德 (Wei-Te Wong)",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:ASUSTeK_Computer_headquarters_20150711.jpg",
+    "legende": "Headquarters of ASUSTeK Computer Inc.",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "HardwareCooking",
+      "titre": "Accueil News 239 portables ASUS touchés par une faille sans correctif : la marque...",
+      "url": "https://www.hardwarecooking.fr/239-portables-asus-faille-touchpad-cve-2026-137719/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
