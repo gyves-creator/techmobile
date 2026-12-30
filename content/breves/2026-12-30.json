@@ -110,5 +110,14 @@
       "Plus de 2 000 sites web exposent en ce moment les iPhone qui ne sont pas à jour à de redoutables kits de piratage",
       "Plus de 2 000 sites web exposent en ce moment les iPhone qui ne sont pas à jour à de redoutables kits de piratage"
     ]
+  },
+  {
+    "titre": "Bug de variabilité cardiaque sur Galaxy Watch après One UI 9 Watch",
+    "texte": "Une mise à jour One UI 9 Watch aurait réduit de moitié la mesure de la variabilité cardiaque sur certaines Galaxy Watch. Samsung annoncerait préparer un correctif pour rétablir la précision du suivi cardio.",
+    "rubrique": "mises-a-jour",
+    "publie_le": "2026-12-30T18:38:43+00:00",
+    "titres_sources": [
+      "Bug sur les montres Samsung ? Une mesure du cœur divisée par deux depuis la dernière mise à jour"
+    ]
   }
 ]
