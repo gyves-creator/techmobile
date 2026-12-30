@@ -1,0 +1,32 @@
+{
+  "slug": "iphone-18-18e-air-2-montrent-maquettes-apple",
+  "titre": "iPhone 18, 18e et Air 2 : ce que montrent les maquettes d’Apple",
+  "chapeau": "Des maquettes non officielles publiées par des leakers laissent entrevoir trois nouveaux iPhone qui pourraient arriver début 2027. Elles indiquent des changements d’écran, de batterie et de capteurs, ainsi que l’abandon du verre sur le dos de l’iPhone 18.",
+  "corps": "Apple n’a pas confirmé les modèles présentés, mais les maquettes diffusées par plusieurs leakers donnent un aperçu des évolutions attendues.\n\n## iPhone 18 et iPhone 18e : écran 6,3 pouces et batterie de 4 430 mAh\nLes deux modèles partagent un écran de 6,3 pouces, contre 6,1 pouces pour l’iPhone 17e. Selon le leaker Fixed Focus Digital, la capacité de la batterie serait de 4 430 mAh, ce qui représente une hausse notable par rapport aux générations précédentes. L’iPhone 18 maintiendrait un taux de rafraîchissement de 120 Hz, tandis que l’iPhone 18e resterait à 60 Hz.\n\n## Design et appareil photo : dos plat, ultra‑grand‑angle 48 MP\nLes maquettes montrent un dos lisse sans le « pilule de verre » utilisé depuis l’iPhone 16. Le flash et le microphone seraient placés à droite du module photo. Un deuxième capteur, un ultra‑grand‑angle de 48  mégapixels, apparaît sur l’iPhone 18, identique à celui des modèles Pro. Aucun téléobjectif n’est visible, ce qui suggère l’absence de zoom optique. Le terme *Dynamic Island* désigne la zone interactive qui remplacerait l’encoche traditionnelle.\n\n## iPhone Air 2 : batterie augmentée et épaisseur incertaine\nL’iPhone Air 2 verrait sa batterie passer d’environ 3 149 mAh à près de 3 500 mAh, selon les informations relayées. Les dimensions exactes restent floues : certains leakers évoquent une épaisseur de 5,2 mm, d’autres de 5,6 mm. Le design du dos resterait proche de l’actuel, avec les mêmes emplacements pour le flash et le microphone.\n\nCes éléments, bien que non officiels, donnent aux utilisateurs une idée des améliorations possibles en matière d’affichage, d’autonomie et de capteurs photo pour la gamme qui pourrait être commercialisée au premier semestre 2027.",
+  "mots_cles": [
+    "iPhone 18",
+    "iPhone Air 2",
+    "maquette",
+    "batterie",
+    "écran"
+  ],
+  "rubrique": "telephones",
+  "publie_le": "2026-12-30T15:08:44+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Aerial_view_of_Apple_Park_dllu.jpg/1280px-Aerial_view_of_Apple_Park_dllu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Daniel L. Lu (user:dllu)",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Apple_Park_dllu.jpg",
+    "legende": "Aerial view of Apple Park , the corporate headquarters of Apple Inc. , located in Cupertino , California . The roof is covered in solar panels with an output of 17 MW p , making it one of the biggest ",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "LesMobiles.com",
+      "titre": "iPhone 18, iPhone 18e et iPhone Air 2 : une photo de maquettes dévoile la future gamme d’Apple",
+      "url": "https://www.lesmobiles.com/actualite/iphone-18-iphone-18e-et-iphone-air-2-une-photo-de-maquettes-devoile-la-future-gamme-d-apple"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
