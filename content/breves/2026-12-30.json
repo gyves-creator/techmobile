@@ -7,5 +7,15 @@
     "titres_sources": [
       "Google déploie d'ici fin janvier 2027 un chiffrement résistant aux ordinateurs quantiques sur les appareils compatibles dès Android 12"
     ]
+  },
+  {
+    "titre": "iOS 27 permettrait de contourner Microsoft Defender sur iPhone",
+    "texte": "Les iPhone fonctionnant sous iOS 27 pourraient ouvrir des sites que Microsoft Defender bloque, y compris des pages de phishing. Le contournement serait assuré par la fonction Connectivity Assist d’Apple, qui utilise les données mobiles.",
+    "rubrique": "mises-a-jour",
+    "publie_le": "2026-12-30T10:08:48+00:00",
+    "titres_sources": [
+      "Les iPhone sous iOS 27 ouvrent des sites bloqués par Microsoft Defender",
+      "Les iPhone sous iOS 27 ouvrent des sites bloqués par Microsoft Defender"
+    ]
   }
 ]
