@@ -1,0 +1,33 @@
+{
+  "slug": "whatsapp-bloquera-messagerie-iphone-vulnerables-janvier-2027",
+  "titre": "WhatsApp bloquera la messagerie sur iPhone vulnérables dès janvier 2027",
+  "chapeau": "À partir de janvier 2027, WhatsApp interdira l’accès à la messagerie sur les iPhone dont le système d’exploitation présente des failles de sécurité. La seule solution pour les utilisateurs est d’installer les correctifs d’iOS proposés par Apple, même si l’application est à jour.",
+  "corps": "WhatsApp a annoncé que, dès le mois de janvier 2027, les comptes installés sur des iPhone fonctionnant avec une version d’iOS jugée vulnérable seront bloqués. Meta a déjà commencé à déconnecter les comptes qui montrent des signes de piratage et indique que la création d’un nouveau compte nécessitera également un iOS sécurisé.\n\n## Versions iOS concernées\n\nLes versions identifiées comme présentant des failles sont : iOS 17 jusqu’à 17.4.4, iOS 18.4 jusqu’à 18.7.6, ainsi que certaines versions antérieures comme iOS 15.8.6, qui reste compatible avec l’application mais n’est pas protégée. Apple a publié les correctifs suivants : iOS 15.8.7 pour les appareils encore sur iOS 15, iOS 16.7.15 pour ceux sous iOS 16, iOS 15.8.8 pour les iPhone 6s, 6s Plus, 7, 7 Plus et SE 1ᵉ gén., iOS 16.7.16 pour les iPhone 8, 8 Plus et X, iOS 18.7.13 pour les XS, XS Max et XR, et iOS 27.3.1 pour les iPhone 11 et modèles ultérieurs ainsi que les SE 2ᵉ et 3ᵉ générations.\n\n## Alertes et blocage de compte\n\nSur les iPhone concernés, WhatsApp affiche dès maintenant un bandeau d’alerte en haut de la liste des discussions, invitant à mettre à jour le smartphone même en l’absence d’activité suspecte. « Les comptes exposés à un risque immédiat peuvent être déconnectés plus tôt » précise la page d’assistance de WhatsApp. Le blocage s’appliquera quel que soit le niveau de mise à jour de l’application, qui continue de chiffrer les messages de bout en bout mais ne protège pas contre une extraction de données directement depuis le téléphone.\n\n## Comment mettre à jour son iPhone\n\nPour vérifier la version installée, ouvrez **Réglages > Général > Mise à jour logicielle**. Si une mise à jour apparaît, connectez l’iPhone au Wi‑Fi, branchez-le à une source d’alimentation et lancez l’installation. Apple recommande de sauvegarder les données au préalable, par exemple via iCloud ou iTunes. Une fois le correctif installé, WhatsApp reprend son fonctionnement normal et la création de nouveaux comptes devient possible.\n\nEn cas de doute, il est conseillé de sauvegarder les discussions dans iCloud via **Paramètres > Discussions > Sauvegarder** avant de procéder à la mise à jour.",
+  "mots_cles": [
+    "WhatsApp",
+    "iOS",
+    "mise à jour",
+    "sécurité",
+    "iPhone"
+  ],
+  "rubrique": "mises-a-jour",
+  "publie_le": "2026-12-31T10:09:02+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Camera_and_video_screen_at_Sainsbury%27s_self_checkout_2022.jpg/1280px-Camera_and_video_screen_at_Sainsbury%27s_self_checkout_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Folkestonesurvey",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Camera_and_video_screen_at_Sainsbury%27s_self_checkout_2022.jpg",
+    "legende": "Picture shows a screen which shows what is actually filmed, similar to a mirror. Photographed with a smartphone. The arm holding the smartphone is wisible on the screen as well as the screen of the sm",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Camera and video screen at Sainsbury's self checkout 2022.jpg"
+  },
+  "sources": [
+    {
+      "media": "BuzzArena",
+      "titre": "WhatsApp va bloquer l’accès à la messagerie sur certains iPhone dès janvier, une mise à jour de l’application ne suffira pas",
+      "url": "https://www.buzzarena.com/whatsapp-va-bloquer-lacces-a-la-messagerie-sur-certains-iphone-des-janvier-une-mise-a-jour-de-lapplication-ne-suffira-pas-4570578"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
