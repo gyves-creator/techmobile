@@ -46,5 +46,15 @@
     "titres_sources": [
       "IA sur smartphone : comment ça fonctionne et à quoi ça sert ?"
     ]
+  },
+  {
+    "titre": "La tuile Données mobiles disparait des réglages rapides des Pixel",
+    "texte": "Sur les smartphones Google Pixel, le raccourci Données mobiles disparaît des réglages rapides à chaque redémarrage. Google avait annoncé un correctif en octobre, mais le problème persiste.",
+    "rubrique": "mises-a-jour",
+    "publie_le": "2026-12-31T12:08:56+00:00",
+    "titres_sources": [
+      "Google Pixel : la tuile Données mobiles disparaît des Réglages rapides à chaque redémarrage, malgré un correctif annoncé en octobre",
+      "Google Pixel : la tuile données mobiles disparaît des réglages rapides à chaque redémarrage, malgré un correctif annoncé en octobre"
+    ]
   }
 ]
