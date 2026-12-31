@@ -1,0 +1,32 @@
+{
+  "slug": "samsung-galaxy-s21-ultra-reconditionne-354-99-chez-certideal",
+  "titre": "Samsung Galaxy S21 Ultra reconditionné à 354,99 € chez CertiDeal",
+  "chapeau": "Le Samsung Galaxy S21 Ultra, modèle phare de 2021, est proposé en version reconditionnée à 354,99 € sur le site CertiDeal. L’offre s’accompagne d’une garantie de 30 mois et d’un service après‑vente français.",
+  "corps": "## Des performances toujours d’actualité\nLe S21 Ultra, même s’il a quelques années, conserve des caractéristiques remarquables. Son capteur principal de 108 méga‑pixels permet de saisir des détails très fins, tandis que le zoom optique 10× facilite les prises de vue à distance, que ce soit des paysages ou des activités sportives. L’écran AMOLED de 6,8 pouces offre une grande surface pour le streaming vidéo ou la lecture, et les 128 Go de stockage laissent largement de la place pour les applications et les souvenirs.\n\n## Un prix attractif avec garanties\nSur la plateforme CertiDeal, le téléphone reconditionné est affiché à 354,99 €. Le reconditionnement consiste à remettre à neuf un appareil usagé, à le tester et à le certifier conforme aux standards du fabricant. L’achat bénéficie d’un délai de rétractation de 30 jours et d’une garantie commerciale de 30 mois, prise en charge par un service après‑vente basé en France. L’enseigne indique disposer de dix ans d’expérience dans ce domaine et assure que le reconditionnement est réalisé en interne.\n\n## Facilités de reprise et économies supplémentaires\nCertiDeal propose également de racheter les anciens smartphones des clients, ce qui permet de réduire le coût final. Selon la même source, le prix final peut descendre en dessous de 270 € après prise en compte du rachat, offrant ainsi une alternative économique aux modèles neufs, souvent beaucoup plus chers.\n\n## Comment profiter de l’offre\nLes intéressés peuvent se rendre sur le site de CertiDeal, choisir le Samsung Galaxy S21 Ultra reconditionné et vérifier la disponibilité. Il suffit ensuite de valider la commande, de profiter du délai de rétractation de 30 jours et de la garantie de 30 mois. En cas de problème, le service après‑vente français est joignable pour un échange ou une réparation.",
+  "mots_cles": [
+    "Samsung Galaxy S21 Ultra",
+    "reconditionné",
+    "prix",
+    "garantie",
+    "reprise"
+  ],
+  "rubrique": "telephones",
+  "publie_le": "2026-12-31T06:09:28+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/GalaxyS21_%28cropped%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Marcusph",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:GalaxyS21_(cropped).png",
+    "legende": "Galaxy S21 series vector",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "20 Minutes",
+      "titre": "Ce Samsung Galaxy S21 Ultra reconditionné atteint un prix canon sur ce site spécialisé",
+      "url": "https://www.20minutes.fr/guide-achat/high-tech-image/4272016-20261230-samsung-galaxy-s21-ultra-reconditionne-atteint-prix-canon-site-specialise"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

@@ -1,0 +1,33 @@
+{
+  "slug": "escroqueries-mobiles-ia-phishing-gestes-protection",
+  "titre": "Escroqueries mobiles : IA, phishing et gestes de protection",
+  "chapeau": "Les cybercriminels utilisent l’intelligence artificielle pour rendre leurs arnaques plus crédibles, notamment sur mobile. Face à ces menaces, des gestes simples permettent de protéger ses données et son argent.",
+  "corps": "Les escroqueries évoluent rapidement : vidéos truquées, messages générés sans faute et voix imitant des proches sont désormais monnaie courante. Cette évolution rend plus difficile la détection d’une tentative de fraude sur le téléphone.\n\n## L’IA au service des escrocs\nL’intelligence artificielle générative permet de créer des contenus visuels et sonores très réalistes. Un escroc peut ainsi envoyer un appel où la voix d’un proche ou d’un conseiller bancaire semble authentique, ou diffuser une vidéo où une personne apparaît dire ce qu’il veut. Le principe reste l’usurpation d’identité : l’auteur se fait passer pour une personne de confiance afin d’obtenir un transfert d’argent.\n\n## Phishing et usurpation d’identité\nLe hameçonnage, ou phishing, consiste à envoyer un message qui se fait passer pour une banque, un opérateur ou un service public. Le texte annonce souvent la suspension d’un compte, un colis bloqué ou une facture impayée, puis propose un lien pour « régulariser » la situation. La règle d’or reste la même : ne jamais cliquer sur le lien et ne jamais communiquer d’informations confidentielles.\n\n## Réactions concrètes pour l’utilisateur\n- Vérifier l’identité de l’interlocuteur par un autre canal : rappeler le proche sur son numéro habituel ou poser une question dont la réponse ne figure pas en ligne.\n- Ne pas transmettre de documents, coordonnées bancaires ou mots de passe aux assistants conversationnels.\n- En cas de SMS suspect, le transférer au 33700 et le signaler sur le site cybermalveillance.gouv.fr.\n- Faire opposition auprès de sa banque dès le moindre doute et prévenir son opérateur si le compte téléphonique semble compromis.\n- Garder à l’esprit que les tentatives touchent aussi les particuliers : messagerie, réseaux sociaux, téléphone ou compte bancaire peuvent être ciblés.",
+  "mots_cles": [
+    "arnaque mobile",
+    "IA",
+    "phishing",
+    "sécurité",
+    "cybersécurité"
+  ],
+  "rubrique": "arnaques-securite",
+  "publie_le": "2026-12-31T06:08:48+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Quoka.de_Phishing_Versuch.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "UsualyWeJustSayPlease",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Quoka.de_Phishing_Versuch.jpg",
+    "legende": "Ein typischer Betrugsversuch auf Quoka , bei dem ein angeblicher Käufer einen Anbieter eines Kleinanzeigen-Artikels zur Eingabe von Kreditkartendaten verleiten will.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Quoka.de Phishing Versuch.jpg"
+  },
+  "sources": [
+    {
+      "media": "France-Antilles Guadeloupe",
+      "titre": "Cyberattaques, arnaques à l’IA, fraudes bancaires : les réflexes pour protéger son argent",
+      "url": "https://www.guadeloupe.franceantilles.fr/actualite/vielocale/cyberattaques-arnaques-a-lia-fraudes-bancaires-les-reflexes-pour-proteger-son-argent-1104640.php"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
