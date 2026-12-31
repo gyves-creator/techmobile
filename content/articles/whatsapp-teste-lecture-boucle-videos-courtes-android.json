@@ -1,0 +1,33 @@
+{
+  "slug": "whatsapp-teste-lecture-boucle-videos-courtes-android",
+  "titre": "WhatsApp teste la lecture en boucle des vidéos courtes sur Android",
+  "chapeau": "Une nouvelle fonction expérimentale permet de relancer automatiquement les courtes vidéos dans les discussions. Disponible dans la version bêta 2.27.1.5, elle n’est encore proposée qu’à une partie des testeurs Android.",
+  "corps": "## Une option de boucle réservée aux bêta‑testeurs\nWhatsApp a introduit, dans sa version bêta 2.27.1.5 disponible sur le Google Play Store, une fonction qui relance automatiquement les vidéos de courte durée dès la fin de la lecture. Cette fonctionnalité s’applique aux messages individuels, aux groupes et aux chaînes, mais uniquement aux contenus qualifiés de « courts ». Les vidéos plus longues continuent de s’arrêter normalement, même si l’option est activée.\n\n## Où la trouver et comment la désactiver\nL’option apparaît dans les réglages de l’application, sous la section dédiée aux discussions ou à la lecture vidéo. Elle se présente sous la forme d’une case à cocher ou d’un interrupteur portant une mention relative aux vidéos courtes et à la lecture en boucle. Pour la désactiver, il suffit de revenir dans le même menu et de désactiver le commutateur. Aucun réglage caché ne permet de faire apparaître l’option si le compte n’a pas encore été sélectionné pour le test.\n\n## Déploiement progressif et disponibilité en France\nSelon Android‑MT, la fonction est encore en phase de déploiement progressif. Elle n’est proposée qu’à une partie des utilisateurs inscrits au programme bêta, et aucune confirmation ne précise qu’elle soit déjà active en France. Ainsi, même avec la version bêta installée, certains appareils ne verront pas l’option tant que le compte n’a pas été inclus dans le test.\n\nEn parallèle, la même mise à jour bêta ajoute la possibilité de lire les vidéos à double vitesse. Un appui long sur le côté droit de l’écran d’un statut ou d’une vidéo dans une discussion lance la lecture en 2 ×. Cette fonction est disponible dès que la version bêta est installée, sans réglage supplémentaire.\n\nLes utilisateurs qui souhaitent profiter de la boucle ou de la lecture accélérée doivent donc installer la version bêta 2.27.1.5 depuis le Play Store, vérifier la présence de l’option dans les réglages, et activer ou désactiver selon leurs préférences.",
+  "mots_cles": [
+    "WhatsApp",
+    "Android",
+    "bêta",
+    "lecture en boucle",
+    "vidéos courtes"
+  ],
+  "rubrique": "applis-vie-pratique",
+  "publie_le": "2026-12-31T13:08:55+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/P059743-338264.jpg/1280px-P059743-338264.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "European Commission",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:P059743-338264.jpg",
+    "legende": "A person using a smartphone to make a payment",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:P059743-338264.jpg"
+  },
+  "sources": [
+    {
+      "media": "Android-MT",
+      "titre": "Du nouveau sur WhatsApp Android : comment activer la lecture en boucle des vidéos ?",
+      "url": "https://android-mt.ouest-france.fr/tutoriel/du-nouveau-sur-whatsapp-android-comment-activer-la-lecture-en-boucle-des-videos/237883/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

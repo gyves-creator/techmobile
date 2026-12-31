@@ -1,0 +1,33 @@
+{
+  "slug": "free-maintient-prix-forfaits-historiques-jusqu-2027",
+  "titre": "Free maintient les prix de ses forfaits historiques jusqu’en 2027",
+  "chapeau": "À quelques jours du 1er janvier 2027, Free n’a annoncé aucune hausse pour ses forfaits à 2 € et à 19,99 €. Le petit forfait bénéficie d’une promesse de stabilité, tandis que le tarif du forfait plus complet reste en suspens.",
+  "corps": "Free ne prévoit aucune augmentation de ses deux forfaits mobiles historiques à l’approche de 2027. Le prix de 2 € et celui de 19,99 € restent donc inchangés pour les abonnés, même si le sort du forfait à 19,99 € n’est pas encore confirmé.\n\n## Le forfait à 19,99 € : même tarif, plus de services\nEn 2012, le forfait à 19,99 € offrait seulement 3 Go d’internet en 3G avant de subir une réduction de débit. Aujourd’hui, pour le même prix, les abonnés disposent de 350 Go en 5G+ – soit plus de 100 fois le volume initial – ainsi que d’un accès à plus de 300 chaînes de télévision, d’un VPN intégré (outil qui chiffre la connexion pour protéger la navigation) et d’une option eSIM (SIM embarquée qui évite la carte physique, notamment pour les montres connectées). Aucun changement de tarif n’a été annoncé à ce jour.\n\n## Le forfait à 2 € : promesse de stabilité\nLe petit forfait à 2 € a également évolué. Grâce à l’option Booster, les utilisateurs bénéficient d’appels illimités et d’un gigaoctet d’internet mobile sans frais supplémentaires. Lors d’un spectacle à l’Olympia le 18 septembre 2024, le fondateur Xavier Niel a déclaré : \"Nous ne changerons jamais les prix du forfait à 2 euros.\" Cette affirmation a été confirmée par Thomas Reynaud, directeur général d’Iliad, la maison mère de Free.\n\n## Historique de l’engagement\nFree avait annoncé en 2022 qu’il maintiendrait les prix de ces deux forfaits pendant cinq ans, rappelant l’engagement initial de 2012. Un communiqué du 10 janvier 2023 précisait que l’opérateur « maintient son engagement pour les 4 prochaines années », portant ainsi la promesse jusqu’au début de 2027.\n\n## Que faire concrètement ?\nLes abonnés n’ont aucune démarche à entreprendre pour l’instant : il suffit de vérifier régulièrement l’application Free ou le site client pour être informé d’éventuelles évolutions. En cas de doute, il est possible de contacter le service client de Free.",
+  "mots_cles": [
+    "Free",
+    "forfaits mobiles",
+    "prix stable",
+    "eSIM",
+    "VPN"
+  ],
+  "rubrique": "forfaits-operateurs",
+  "publie_le": "2026-12-31T13:09:00+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Op%C3%A9rateur_Pam_Building.jpg/1280px-Op%C3%A9rateur_Pam_Building.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Pam Building",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Op%C3%A9rateur_Pam_Building.jpg",
+    "legende": "Opérateur Pam Building sur la ligne de production",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Opérateur Pam Building.jpg"
+  },
+  "sources": [
+    {
+      "media": "Ariase",
+      "titre": "Free avait promis de ne pas augmenter le prix de ses forfaits mobiles jusqu'en 2027 : et maintenant ?",
+      "url": "https://www.ariase.com/mobile/actualite/free-avait-promis-de-ne-pas-augmenter-le-prix-de-ses-forfaits-mobiles-jusqu-en-2027-et-maintenant"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
