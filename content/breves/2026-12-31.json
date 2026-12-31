@@ -65,5 +65,24 @@
     "titres_sources": [
       "Nothing OS 5.0 : quand arrive la mise à jour sur les Phone (4b) et CMF Phone 2 Pro ?"
     ]
+  },
+  {
+    "titre": "Baisse du trafic SMS pour les vœux du Nouvel An",
+    "texte": "Le nombre de SMS de vœux du Nouvel An a chuté de cinq fois depuis 2016, selon JeChange. En 2014, près de 1,4 milliard de messages avaient été envoyés en deux jours, une évolution qui modifie l’impact sur les forfaits et la nuit du 31 décembre.",
+    "rubrique": "forfaits-operateurs",
+    "publie_le": "2026-12-31T13:19:09+00:00",
+    "titres_sources": [
+      "Les vœux de bonne année ne passent plus par SMS : un client en envoie 5 fois moins qu'en 2016"
+    ]
+  },
+  {
+    "titre": "Fin des mises à jour pour 35 smartphones Android en 2027",
+    "texte": "Trente‑cinq modèles Android reconditionnés atteindront la fin de leurs mises à jour en 2027, indique Meilleure‑Innovation.com. Samsung ne prolonge la sécurité du Galaxy S22 qu’à fin janvier, tandis que Google la maintient pour le Pixel 7 jusqu’en octobre.",
+    "rubrique": "mises-a-jour",
+    "publie_le": "2026-12-31T13:19:09+00:00",
+    "titres_sources": [
+      "Reconditionné : ces 35 smartphones Android arrivent au bout de leurs mises à jour en 2027",
+      "Reconditionné : ces 35 smartphones Android arrivent au bout de leurs mises à jour en 2027"
+    ]
   }
 ]
