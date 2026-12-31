@@ -1,0 +1,32 @@
+{
+  "slug": "faux-avis-contravention-antai-comment-eviter-piege",
+  "titre": "Faux avis de contravention ANTAI : comment éviter le piège",
+  "chapeau": "Des messages frauduleux usurpent le nom de l’Agence nationale de traitement automatisé des infractions pour soutirer des données bancaires. La vigilance et quelques gestes simples permettent de déjouer l’arnaque.",
+  "corps": "## Des SMS se faisant passer pour l’ANTAI\nDes avis de contravention fictifs circulent depuis plusieurs jours, affichant des montants à payer et, parfois, le nom complet du destinataire ainsi que le numéro d’immatriculation du véhicule. Le texte incite à cliquer sur un lien « Accéder au dossier d’infraction » ou « Payer mon amende ». Le site ouvert reproduit l’apparence officielle de l’ANTAI, mais il enregistre les coordonnées bancaires saisies.\n\n## Le contexte de l’attaque\nLe 24 décembre, le site de l’ANTAI a été victime d’une cyberattaque qui a entraîné une indisponibilité de six jours. Depuis, le nombre de messages frauduleux utilisant le nom et le logo de l’agence a fortement augmenté. Certains messages affichent des montants majorés (par exemple 135 € devenus 286,99 € puis 375 €) et menacent de retirer des points du permis, créant une pression psychologique sur la victime.\n\n## Signes qui permettent de repérer l’arnaque\n* L’ANTAI n’envoie jamais de SMS ; les communications officielles se font uniquement par courrier ou via le site sécurisé.\n* Le lien proposé ne conduit pas vers le domaine officiel *antaidroit.gouv.fr* mais vers une adresse différente, souvent très proche visuellement.\n* Le message réclame un paiement immédiat, parfois en promettant un remboursement si la somme est réglée sous 12 heures.\n* Le texte comporte des fautes de mise en forme ou des mentions de pénalités qui ne figurent pas dans les procédures habituelles.\n\n## Que faire en cas de doute ?\nNe cliquez jamais sur le lien. Si vous avez reçu le SMS, transférez‑le au 33700, service de signalement des spams. Vous pouvez également déclarer l’incident sur le site cybermalveillance.gouv.fr ou Pharos. En cas de saisie de vos coordonnées bancaires, contactez immédiatement votre banque pour faire opposition et demander le suivi d’une éventuelle fraude. Enfin, informez votre opérateur mobile afin qu’il bloque le numéro expéditeur.",
+  "mots_cles": [
+    "arnaque",
+    "ANTAI",
+    "SMS frauduleux",
+    "sécurité mobile"
+  ],
+  "rubrique": "arnaques-securite",
+  "publie_le": "2026-12-31T17:08:34+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Corte_de_EE.UU._rechaza_apelaci%C3%B3n_de_NSO_Group_en_litigio_contra_WhatsApp.jpg/1280px-Corte_de_EE.UU._rechaza_apelaci%C3%B3n_de_NSO_Group_en_litigio_contra_WhatsApp.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Gibrán Aquino",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Corte_de_EE.UU._rechaza_apelaci%C3%B3n_de_NSO_Group_en_litigio_contra_WhatsApp.jpg",
+    "legende": "Illustration depicting Pegasus spyware spying. Made for the entry \"US Court rejects NSO Group 's appeal in litigation against WhatsApp \" from the blog Contenido libre de R3D: Red en defensa de los der",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Corte de EE.UU. rechaza apelación de NSO Group en litigio contra WhatsApp.jpg"
+  },
+  "sources": [
+    {
+      "media": "01net",
+      "titre": "Amende impayée : attention à ces faux messages de l’ANTAI qui pourraient vous coûter très cher",
+      "url": "https://www.01net.com/actualites/amende-impayee-attention-a-ces-faux-messages-de-lantai-qui-pourraient-vous-couter-tres-cher.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
