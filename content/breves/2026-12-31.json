@@ -131,5 +131,15 @@
     "titres_sources": [
       "Arnaque Agirc-Arrco : les 3 réflexes pour bloquer l'usurpation avant le virement"
     ]
+  },
+  {
+    "titre": "Le kit d’attaque d0wnp0ur vise 350 M d’iPhone sous iOS 27",
+    "texte": "Un nouveau kit d’exploitation nommé d0wnp0ur cible environ 350 millions d’iPhone encore sous iOS 27.3, détecté quatorze heures après la diffusion d’un exploit public. Le code malveillant est déjà présent sur des sites actifs.",
+    "rubrique": "mises-a-jour",
+    "publie_le": "2026-12-31T18:38:42+00:00",
+    "titres_sources": [
+      "Le kit d’attaque d0wnp0ur cible 350 millions d’iPhone sous iOS 27",
+      "Le kit d’attaque d0wnp0ur cible 350 millions d’iPhone sous iOS 27"
+    ]
   }
 ]
