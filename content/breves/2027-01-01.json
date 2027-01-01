@@ -26,5 +26,14 @@
     "titres_sources": [
       "One UI 9.5 : les 3 principales nouveautés à surveiller sur votre appareil Samsung"
     ]
+  },
+  {
+    "titre": "Plaud, l’assistant de notes IA, victime d’un piratage",
+    "texte": "Le service de prise de notes Plaud, assisté par IA, aurait été piraté, exposant de nombreuses données d’utilisateurs. L’incident s’ajoute aux piratages de décembre 2026, dont ceux d’IKEA, de la franc‑maçonnerie et de Canal+.",
+    "rubrique": "arnaques-securite",
+    "publie_le": "2027-01-01T10:38:36+00:00",
+    "titres_sources": [
+      "Plaud, le roi de la prise de notes assisté par IA, s'est pirater de nombreuses données"
+    ]
   }
 ]
