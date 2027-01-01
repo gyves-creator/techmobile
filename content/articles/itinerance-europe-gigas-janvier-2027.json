@@ -1,0 +1,33 @@
+{
+  "slug": "itinerance-europe-gigas-janvier-2027",
+  "titre": "Itinérance en Europe : des gigas en plus dès janvier 2027",
+  "chapeau": "À partir du 1 janvier 2027, le tarif de gros appliqué à l’itinérance en Europe passe de 1,10 € à 1 € par gigaoctet. Cette réduction oblige les opérateurs à garantir un volume minimum de données plus important pour certains forfaits mobiles.",
+  "corps": "## Baisse du tarif de gros à 1 € le gigaoctet\r\nLe régulateur français, l’Arcep, a annoncé que le plafond du tarif de gros – le prix que les opérateurs payent entre eux lorsqu’un client utilise le réseau d’un autre opérateur à l’étranger – descend de 1,10 € à 1 € hors taxes par gigaoctet dès le 1 janvier 2027. Ce tarif sert de base de calcul pour définir le quota minimal de données que les opérateurs doivent mettre à disposition de leurs abonnés en itinérance dans les pays de l’Union européenne, ainsi que l’Islande et le Liechtenstein.\r\n\r\n## Qui bénéficie du nouveau minimum de données\r\nLe calcul concerne les forfaits avec internet illimité ou avec un volume de données national jugé « important » au regard du prix. Pour ces offres, l’opérateur peut proposer une enveloppe européenne plus petite que l’enveloppe nationale, mais il doit respecter un plancher fixé par la règle du tarif de gros. En pratique, le minimum correspond à deux fois le prix hors taxes du service, divisé par le plafond du tarif de gros. Ainsi, pour un abonnement à 12 € TTC (soit 10 € HT), le minimum passe d’environ 18,18 Go en 2026 à 20 Go en 2027, soit un gain théorique d’un peu plus de 1,8 Go. Si le forfait offrait déjà 25 Go ou plus en Europe, l’opérateur n’est pas tenu d’ajouter de données supplémentaires.\r\n\r\nLes cartes prépayées sont soumises à un calcul différent et ne sont pas concernées par cette hausse du minimum. De même, les forfaits qui ne prévoient aucune restriction européenne bénéficient déjà de l’enveloppe nationale en itinérance et ne voient pas leur quota modifié.\r\n\r\n## Que faire en tant qu’abonné\r\nVérifiez les conditions de votre forfait dans les documents fournis par votre opérateur ou sur son espace client. Si votre offre relève des catégories mentionnées, le nouveau minimum de données s’appliquera automatiquement dès le 1 janvier 2027, sans action supplémentaire. En cas de doute, contactez le service client pour connaître le volume garanti en itinérance. Aucun supplément ne sera facturé pour ces gigas additionnels, mais ils restent limités au minimum légal et ne constituent pas un « bonus » supplémentaire.\r\n\r\nEn résumé, la baisse du tarif de gros entraîne une légère hausse du quota minimum pour les forfaits concernés, offrant ainsi un peu plus de marge lors de vos déplacements en Europe.",
+  "mots_cles": [
+    "itinérance",
+    "tarif de gros",
+    "forfait mobile",
+    "Arcep",
+    "données"
+  ],
+  "rubrique": "forfaits-operateurs",
+  "publie_le": "2027-01-01T10:08:42+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Image_ARCEP_Togo_02.jpg/1280px-Image_ARCEP_Togo_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Manamarthe",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Image_ARCEP_Togo_02.jpg",
+    "legende": "Siège ARCEP Togo",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Image ARCEP Togo 02.jpg"
+  },
+  "sources": [
+    {
+      "media": "Android-MT",
+      "titre": "Forfait mobile : plus de gigas en Europe dès janvier 2027, mais pas pour tout le monde",
+      "url": "https://android-mt.ouest-france.fr/news/forfait-mobile-plus-de-gigas-en-europe-des-janvier-2027-mais-pas-pour-tout-le-monde/237962/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
