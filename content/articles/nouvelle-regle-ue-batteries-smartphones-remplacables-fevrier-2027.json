@@ -1,0 +1,33 @@
+{
+  "slug": "nouvelle-regle-ue-batteries-smartphones-remplacables-fevrier-2027",
+  "titre": "Nouvelle règle UE : batteries de smartphones remplaçables dès février 2027",
+  "chapeau": "À compter du 18 février 2027, le règlement européen impose la possibilité de remplacer la batterie d’un téléphone pendant toute sa durée de vie. Cette mesure touche les modèles commercialisés en Europe, dont la France, et pourrait influencer les fabricants exportant depuis l’Inde.",
+  "corps": "## Entrée en vigueur le 18 février 2027\nL’article 11 du Règlement batterie de l’UE (2023/1542) devient obligatoire le 18 février 2027. Tout appareil équipé d’une batterie portable devra permettre à l’utilisateur de la retirer et de la remplacer sans endommager le téléphone. Le fabricant devra proposer la batterie de rechange pendant au moins cinq ans après la fin de la commercialisation du modèle, à un prix « équitable », et chaque batterie devra porter un code QR identifiant le produit.\n\n## Deux voies de conformité pour les smartphones\nLe règlement d’écoconception des téléphones et tablettes (2023/1670) prime sur la règle batterie. Les constructeurs peuvent choisir :\n- de concevoir une batterie que l’utilisateur peut changer ; ou\n- d’opter pour une batterie plus robuste, réservée aux techniciens, à condition qu’elle conserve au moins 83 % de sa capacité après 500 cycles de charge complets et 80 % après 1 000 cycles, tout en affichant la norme d’étanchéité IP67 (protection contre la poussière et l’immersion jusqu’à 1 mètre).\n\n## Qui est concerné ?\nLes smartphones haut de gamme d’Apple et de Samsung semblent répondre aux exigences de durabilité et d’étanchéité, ce qui les placerait dans la catégorie des appareils « exemptés » de l’obligation de batterie amovible. En revanche, les modèles milieu de gamme et les téléphones économiques seront plus susceptibles d’être soumis à la contrainte de batteries remplaçables. Les appareils conçus pour les environnements humides (ex. : téléphones lavables) et les wearables comme les montres connectées restent exclus de l’obligation.\n\n## Impact au-delà de l’Europe\nMême si la règle ne s’applique pas en Inde, le pays fabrique une grande partie des smartphones destinés à l’export. Les constructeurs pourraient donc adapter leurs lignes de production pour satisfaire le marché européen, influençant indirectement les modèles vendus ailleurs.\n\n## Que faire en pratique ?\nLes utilisateurs peuvent vérifier la présence d’un QR code sur la batterie de leur téléphone et se renseigner auprès du fabricant sur la disponibilité des pièces de rechange pendant cinq ans. En cas de doute, il est conseillé de consulter le site du fabricant ou le service client pour connaître les conditions de remplacement.",
+  "mots_cles": [
+    "réglementation UE",
+    "batterie remplaçable",
+    "smartphone",
+    "IP67",
+    "rechange"
+  ],
+  "rubrique": "international",
+  "publie_le": "2027-01-01T13:09:06+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Smartphone_use_at_railway_station.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Rawpixel.com",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Smartphone_use_at_railway_station.jpg",
+    "legende": "People using smartphones at a railway station",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Smartphone use at railway station.jpg"
+  },
+  "sources": [
+    {
+      "media": "Analytics Insight",
+      "titre": "The Return of Replaceable Phone Batteries: What the EU’s February 2027 Rule Means Globally",
+      "url": "https://www.analyticsinsight.net/technology/the-return-of-replaceable-phone-batteries-what-the-eus-february-2027-rule-means-globally"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

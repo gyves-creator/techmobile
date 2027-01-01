@@ -1,0 +1,32 @@
+{
+  "slug": "ia-smartphone-fonctions-locales-cloud-parametres-confidentialite",
+  "titre": "IA sur smartphone : fonctions locales, cloud et paramètres de confidentialité",
+  "chapeau": "L'intelligence artificielle s’est intégrée aux smartphones pour retoucher des photos, traduire des conversations ou optimiser la batterie. Selon la fonction, le traitement s’effectue sur l’appareil, dans le cloud ou de façon hybride, ce qui influe sur la connexion et la protection des données.",
+  "corps": "## Fonctions d’IA locales et hors ligne\nLes assistants vocaux, la retouche d’image ou la suggestion de texte peuvent fonctionner entièrement sur le téléphone. Dans ce cas, les modèles d’apprentissage automatique sont déjà installés et aucune connexion Internet n’est requise. L’avantage : les services restent disponibles même sans réseau et les données restent sur l’appareil, ce qui limite les risques d’exposition.\n\n## Traitement dans le cloud et exigences de connexion\nPour des requêtes plus lourdes, comme la traduction instantanée de longues conversations ou l’analyse détaillée d’une photo, le smartphone envoie les informations à des serveurs distants. Ce mode nécessite une connexion active et implique que les données transitent hors du dispositif. Les fabricants décrivent ce procédé comme un « hybrid » : les tâches simples restent locales, les plus complexes sont déléguées au cloud.\n\n## Comment contrôler le partage de données\nLes utilisateurs peuvent vérifier quels services utilisent le cloud en accédant aux réglages de confidentialité. Sur iOS, il faut ouvrir **Réglages > Confidentialité > Intelligence artificielle** et désactiver les options « Private Cloud Compute ». Sous Android, le chemin est généralement **Paramètres > Vie privée > IA et services cloud**, où chaque fonction (traduction, retouche, assistant) peut être basculée en mode hors ligne. Il est recommandé de lire les autorisations demandées par chaque application et de désactiver le partage de photos, voix ou texte si la confidentialité prime.\n\n## Impact sur l’autonomie de la batterie\nLes traitements réalisés localement consomment davantage de ressources processeur, ce qui peut réduire l’autonomie. En revanche, le recours au cloud dépend de la qualité du réseau ; une mauvaise connexion peut entraîner une consommation supplémentaire. Ajuster les paramètres pour privilégier le mode hors ligne sur les fonctions les moins critiques permet de concilier performance et durée de vie de la batterie.",
+  "mots_cles": [
+    "intelligence artificielle",
+    "smartphone",
+    "confidentialité",
+    "cloud",
+    "paramètres"
+  ],
+  "rubrique": "applis-vie-pratique",
+  "publie_le": "2027-01-01T13:08:36+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/HA0478-006_%286011470974%29.jpg/1280px-HA0478-006_%286011470974%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "We have moved! Please visit /highwaysengland",
+    "licence": "CC BY 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:HA0478-006_(6011470974).jpg",
+    "legende": "Smartphone showing map app",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "LesMobiles.com",
+      "titre": "IA sur smartphone : comment ça fonctionne et à quoi ça sert ?",
+      "url": "https://www.lesmobiles.com/dossier/ia-sur-smartphone-comment-ca-fonctionne-et-a-quoi-ca-sert"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
