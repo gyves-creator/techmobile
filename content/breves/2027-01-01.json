@@ -35,5 +35,15 @@
     "titres_sources": [
       "Plaud, le roi de la prise de notes assisté par IA, s'est pirater de nombreuses données"
     ]
+  },
+  {
+    "titre": "Google prépare un chiffrement quantique pour Android 12",
+    "texte": "Google prévoit d’introduire, dès janvier, un chiffrement résistant aux ordinateurs quantiques sur Android 12 et versions ultérieures. La mise à jour s’appliquera automatiquement aux anciens appareils pour sécuriser les connexions des applications.",
+    "rubrique": "mises-a-jour",
+    "publie_le": "2027-01-01T13:49:55+00:00",
+    "titres_sources": [
+      "Android 12 et versions ultérieures : Google prévoit un chiffrement résistant aux ordinateurs quantiques",
+      "Android 12 et versions ultérieures : Google prévoit un chiffrement résistant aux ordinateurs quantiques"
+    ]
   }
 ]
