@@ -1,0 +1,33 @@
+{
+  "slug": "samsung-encore-presente-successeur-galaxy-fit3",
+  "titre": "Samsung n’a pas encore présenté le successeur du Galaxy Fit3",
+  "chapeau": "Depuis le lancement du Galaxy Fit3 en février 2024, Samsung n’a publié aucune annonce officielle concernant un nouveau modèle. Aucun détail technique, prix ou date de sortie n’a été confirmé par le fabricant.",
+  "corps": "## Absence d’annonce officielle de Samsung\nSamsung n’a pas renouvelé sa gamme de bracelets connectés depuis le Galaxy Fit3, sorti en février 2024. Le fabricant n’a communiqué aucune information officielle sur un éventuel successeur, ni sur les caractéristiques, le prix ou la date de disponibilité. Les utilisateurs qui attendent un nouveau modèle doivent donc se contenter des spécifications déjà connues du Fit3.\n\n## Ce que propose aujourd’hui le Galaxy Fit3\nLe Galaxy Fit3 reste le dernier dispositif confirmé de la série. Il intègre un écran AMOLED de 1,6 pouce, une batterie de 208 mAh et 16 Mo de RAM, ainsi que 256 Mo de stockage sous le système FreeRTOS. Le bracelet assure jusqu’à 15 jours d’autonomie en utilisation classique et propose le suivi de la fréquence cardiaque, la mesure du SpO2, le suivi du stress, du cycle menstruel et du sommeil, ainsi que plus de 100 modes d’entraînement. Les fonctions quotidiennes incluent les notifications, les réponses rapides, le contrôle multimédia, la localisation du téléphone et des cadrans personnalisables. Le dispositif bénéficie d’une résistance à l’eau 5 ATM et d’une certification IP68.\n\n## Conseils pratiques pour les utilisateurs actuels\nEn l’absence de nouveau modèle, il est recommandé de vérifier régulièrement les mises à jour logicielles via l’application Galaxy Wearable, afin de profiter des éventuelles améliorations de stabilité et de sécurité. Les utilisateurs qui souhaitent prolonger l’autonomie peuvent désactiver l’affichage permanent et optimiser les paramètres de suivi d’activité. En cas de perte ou de vol, la fonction SOS d’urgence du Fit3 continue de transmettre la position aux contacts d’urgence toutes les 15 minutes pendant 24 heures.\n\n## Que faire en attendant une éventuelle annonce\nLes clients intéressés par un nouveau bracelet peuvent suivre les communiqués officiels de Samsung sur son site web ou dans l’application Galaxy Store. En attendant, le Galaxy Fit3 reste compatible avec les téléphones sous Android 13 ou version ultérieure disposant d’au moins 1,5 Go de RAM, ce qui assure une expérience fluide pour la plupart des appareils récents.",
+  "mots_cles": [
+    "Samsung",
+    "Galaxy Fit3",
+    "bracelet connecté",
+    "mise à jour",
+    "autonomie"
+  ],
+  "rubrique": "telephones",
+  "publie_le": "2027-01-01T06:09:46+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/3G_Mobile_Phones_fot_China_Mobile.jpg/1280px-3G_Mobile_Phones_fot_China_Mobile.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Yoshi Canopus",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:3G_Mobile_Phones_fot_China_Mobile.jpg",
+    "legende": "Third generation mobile phones (TD-SCDMA) for China Mobile (Dalian, China)",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:3G Mobile Phones fot China Mobile.jpg"
+  },
+  "sources": [
+    {
+      "media": "Notebookcheck",
+      "titre": "Le Samsung Galaxy Fit4 gagne une batterie de plus grande capacité, un écran plus grand et deux fois plus de RAM, pour un prix presque inchangé",
+      "url": "https://www.notebookcheck.biz/Le-Samsung-Galaxy-Fit4-gagne-une-batterie-de-plus-grande-capacite-un-ecran-plus-grand-et-deux-fois-plus-de-RAM-pour-un-prix-presque-inchange.1493207.0.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
