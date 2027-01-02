@@ -1,0 +1,32 @@
+{
+  "slug": "panne-bouygues-telecom-gironde-internet-mobile-interrompus",
+  "titre": "Panne Bouygues Telecom en Gironde : internet et mobile interrompus",
+  "chapeau": "Depuis environ sept heures, les abonnés de Bouygues Telecom en Gironde ne disposent plus d’accès à internet, à la téléphonie mobile et, pour certains, à la télévision. La coupure affecte la fibre, les box et la 5G, sans explication officielle de l’opérateur à ce stade.",
+  "corps": "## Zones concernées\r\nLes signalements se concentrent dans la métropole bordelaise, notamment à Mérignac, Pessac et Talence, ainsi qu’à Bordeaux même. Au nord‑est du département, les communes de Libourne et Coutras sont également touchées. Le site de suivi test.fr indiquait, à l’heure de rédaction, 620 alertes pour l’internet fixe, 247 pour le mobile et 19 pour la télévision dans la Gironde.\r\n\r\n## Services impactés\r\nLa panne touche les lignes fibre et les box, ainsi que le réseau mobile, y compris la 5G. Certains foyers ont perdu simultanément internet, téléphone fixe et télévision. Au niveau national, le nombre total d’alertes déclarées atteignait 1 157 dans la matinée, reflétant l’ampleur du dysfonctionnement.\r\n\r\n## Que faire en cas de coupure\r\nBouygues Telecom met à disposition une page de suivi de l’état du réseau où les abonnés peuvent vérifier la situation et s’inscrire aux alertes. Le compte officiel de l’opérateur sur X, sous le nom bouyguestelecom, diffuse également les informations en temps réel. En cas de problème persistant, le guide « Bouygues Telecom en panne : que faire » propose des étapes pour identifier un souci local ou un incident réseau, ainsi que les démarches à suivre pour demander une éventuelle indemnisation. Les utilisateurs peuvent ainsi tester leur ligne, signaler la panne via le formulaire dédié et rester informés des évolutions.",
+  "mots_cles": [
+    "Bouygues Telecom",
+    "panne",
+    "Gironde",
+    "internet",
+    "mobile"
+  ],
+  "rubrique": "forfaits-operateurs",
+  "publie_le": "2027-01-02T12:28:34+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Bouygues_Telecom_Deux-Lions_Tours.jpg/1280px-Bouygues_Telecom_Deux-Lions_Tours.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Guillaume70",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bouygues_Telecom_Deux-Lions_Tours.jpg",
+    "legende": "Locaux de Bouygues Telecom dans le quartier des Deux-Lions, à Tours, construits en 2000.",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "Stéphane Larue",
+      "titre": "Bouygues Telecom en panne : internet et mobile lâchent en Gironde",
+      "url": "https://stephanelarue.com/bouygues-telecom-en-panne-internet-et-mobile-lachent-en-gironde/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
