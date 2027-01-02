@@ -7,5 +7,16 @@
     "titres_sources": [
       "Binance met en garde : les utilisateurs d’iPhone et d’iPad doivent mettre à jour leur système, des attaquants exploitent des failles d’iOS pour créer des outils d ..."
     ]
+  },
+  {
+    "titre": "Nouvelle option « Synchroniser immédiatement » dans iOS 27",
+    "texte": "iOS 27 introduirait une fonction affichant le nombre total de photos et vidéos ainsi que les contenus partagés dans la photothèque. En bas de la liste, l’option « Synchroniser immédiatement » permettrait de lancer la synchronisation sans délai.",
+    "rubrique": "mises-a-jour",
+    "publie_le": "2027-01-02T13:38:39+00:00",
+    "titres_sources": [
+      "Astuce iOS 27 : comment accélérer la synchronisation de vos photos ?",
+      "Astuce iOS 27 : comment accélérer la synchronisation de vos photos ?",
+      "Astuce iOS 27 : comment accélérer la synchronisation de vos photos ?"
+    ]
   }
 ]
