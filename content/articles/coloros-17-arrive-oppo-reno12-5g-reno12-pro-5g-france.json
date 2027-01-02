@@ -1,0 +1,33 @@
+{
+  "slug": "coloros-17-arrive-oppo-reno12-5g-reno12-pro-5g-france",
+  "titre": "ColorOS 17 arrive sur les OPPO Reno12 5G et Reno12 Pro 5G en France",
+  "chapeau": "Le système d’exploitation ColorOS 17, basé sur Android 17, sera déployé en France au premier trimestre 2027 pour les modèles OPPO Reno12 5G et Reno12 Pro 5G. Le calendrier reste imprécis : la mise à jour pourrait commencer en janvier et s’étendre jusqu’en mars, et certains déclinaisons, comme les versions vendues via un opérateur ou les modèles F/FS, ne sont pas assurées.",
+  "corps": "## Calendrier de déploiement en France\nOPPO a indiqué que la mise à jour vers ColorOS 17 sera disponible en France au cours du premier trimestre 2027. Le déploiement se fera par vagues, les modèles les plus récents étant mis à jour en priorité. Pour les Reno12, seuls les appareils identifiés comme Reno12 5G et Reno12 Pro 5G figurent dans le calendrier officiel. La marque précise que la première vague pourrait arriver dès janvier, mais qu’une seconde vague est également envisagée en mars. Aucun mois précis n’est confirmé et le planning peut évoluer selon le modèle, la région ou l’opérateur.\n\nLes appareils vendus en exclusivité par un opérateur suivent le calendrier de cet opérateur, et non celui d’OPPO. Les variantes Reno12 F et Reno12 FS ne sont pas mentionnées dans le planning français, ce qui laisse planer le doute sur leur éligibilité.\n\n## Nouvelles fonctions de ColorOS 17\nColorOS 17 introduit le « Living Flow Design », une interface plus translucide avec des animations réactives au toucher. Deux services d’intelligence artificielle sont annoncés : AI Mind Pilot, qui organise les informations à partir d’une simple requête, et OSee, qui analyse le contenu de la caméra pour proposer l’outil adéquat. OPPO indique que certaines fonctions d’IA arriveront plus tard en Europe, voire ne seront pas disponibles.\n\n## Fin du cycle majeur et sécurité\nLes Reno12 et Reno12 Pro, lancés en 2024 sous Android 14, devraient recevoir Android 17 comme dernière mise à jour majeure, si le rythme de trois ans de mises à jour annoncé par le site Les Mobiles est respecté. Les correctifs de sécurité, en revanche, sont prévus jusqu’en 2028.\n\n## Que faire pour vérifier la mise à jour ?\nLes utilisateurs peuvent consulter la disponibilité de la mise à jour en ouvrant **Réglages > Système > Mise à jour du système** (ou l’équivalent selon la surcouche). Il est également recommandé de vérifier le nom exact du modèle dans **Réglages > À propos du téléphone** afin de confirmer qu’il s’agit bien d’un Reno12 5G ou Reno12 Pro 5G avant d’attendre le téléchargement.",
+  "mots_cles": [
+    "OPPO",
+    "ColorOS 17",
+    "Reno12",
+    "mise à jour",
+    "Android 17"
+  ],
+  "rubrique": "mises-a-jour",
+  "publie_le": "2027-01-02T06:08:59+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/The_OPPO_Watch_Series_3.jpg/1280px-The_OPPO_Watch_Series_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "X-SHLIED",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:The_OPPO_Watch_Series_3.jpg",
+    "legende": "​OPPO Watch 3 系列",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:The OPPO Watch Series 3.jpg"
+  },
+  "sources": [
+    {
+      "media": "droidsoft",
+      "titre": "ColorOS 17 : quand arrive la mise à jour sur les OPPO Reno12 en France ?",
+      "url": "https://droidsoft.fr/2027/01/01/coloros-17-oppo-reno12/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
